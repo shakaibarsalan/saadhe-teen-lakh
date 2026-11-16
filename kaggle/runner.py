@@ -57,14 +57,10 @@ try:
     if any(d in ("cpu", "meta") for d in devs):
         raise RuntimeError(f"model offloaded to {devs}; too big for this setup")
 
-    LLAMA3 = ("<|begin_of_text|><|start_header_id|>system<|end_header_id|>
-
-{s}<|eot_id|>"
-              "<|start_header_id|>user<|end_header_id|>
-
-{u}<|eot_id|><|start_header_id|>assistant<|end_header_id|>
-
-")
+    NL2 = chr(10) * 2
+    LLAMA3 = ("<|begin_of_text|><|start_header_id|>system<|end_header_id|>" + NL2 + "{s}<|eot_id|>"
+              "<|start_header_id|>user<|end_header_id|>" + NL2 + "{u}<|eot_id|>"
+              "<|start_header_id|>assistant<|end_header_id|>" + NL2)
     eos = [tok.eos_token_id]
     if not tok.chat_template:
         print("no chat_template: using Llama-3 format (base is Llama-3.1)", flush=True)
