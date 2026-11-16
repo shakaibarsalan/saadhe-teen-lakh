@@ -1,0 +1,318 @@
+items 750 gpus 2 2.11.0+cu130
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [01:10<04:42, 70.54s/it]Fetching 5 files: 100%|██████████| 5/5 [01:17<00:00, 11.92s/it]Fetching 5 files: 100%|██████████| 5/5 [01:17<00:00, 15.44s/it]
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:09<1:01:01,  9.20s/it]Loading weights:   1%|          | 2/399 [00:09<25:36,  3.87s/it]  Loading weights:  34%|███▍      | 136/399 [00:10<00:11, 22.19it/s]Loading weights:  37%|███▋      | 147/399 [00:12<00:13, 18.59it/s]Loading weights:  38%|███▊      | 150/399 [00:12<00:13, 18.66it/s]Loading weights:  40%|███▉      | 158/399 [00:12<00:12, 19.87it/s]Loading weights:  42%|████▏     | 169/399 [00:12<00:10, 22.67it/s]Loading weights:  45%|████▌     | 180/399 [00:13<00:08, 25.95it/s]Loading weights:  48%|████▊     | 191/399 [00:14<00:11, 17.34it/s]Loading weights:  49%|████▉     | 195/399 [00:14<00:11, 17.77it/s]Loading weights:  51%|█████     | 202/399 [00:14<00:09, 20.04it/s]Loading weights:  52%|█████▏    | 206/399 [00:15<00:16, 11.52it/s]Loading weights:  53%|█████▎    | 213/399 [00:16<00:16, 11.33it/s]Loading weights:  54%|█████▍    | 215/399 [00:16<00:17, 10.35it/s]Loading weights:  56%|█████▌    | 224/399 [00:17<00:14, 12.09it/s]Loading weights:  59%|█████▉    | 235/399 [00:17<00:09, 16.54it/s]Loading weights:  62%|██████▏   | 246/399 [00:17<00:06, 23.23it/s]Loading weights:  64%|██████▍   | 257/399 [00:18<00:05, 26.83it/s]Loading weights:  67%|██████▋   | 268/399 [00:18<00:04, 32.29it/s]Loading weights:  70%|██████▉   | 279/399 [00:18<00:03, 32.56it/s]Loading weights:  73%|███████▎  | 290/399 [00:18<00:02, 40.28it/s]Loading weights:  75%|███████▌  | 301/399 [00:19<00:04, 23.47it/s]Loading weights:  78%|███████▊  | 312/399 [00:20<00:04, 18.92it/s]Loading weights:  80%|████████  | 320/399 [00:20<00:03, 21.44it/s]Loading weights:  81%|████████  | 324/399 [00:22<00:06, 11.01it/s]Loading weights:  84%|████████▎ | 334/399 [00:23<00:07,  8.83it/s]Loading weights:  86%|████████▋ | 345/399 [00:25<00:06,  8.45it/s]Loading weights:  87%|████████▋ | 347/399 [00:25<00:06,  8.48it/s]Loading weights:  89%|████████▉ | 356/399 [00:26<00:05,  7.51it/s]Loading weights:  92%|█████████▏| 367/399 [00:28<00:04,  7.32it/s]Loading weights:  95%|█████████▍| 378/399 [00:29<00:02,  7.47it/s]Loading weights:  95%|█████████▍| 379/399 [00:29<00:02,  7.47it/s]Loading weights:  97%|█████████▋| 389/399 [00:31<00:01,  7.28it/s]Loading weights: 100%|██████████| 399/399 [00:31<00:00, 12.70it/s]
+== Qwen/Qwen3-8B loaded in 124s
+sample: {"name": "send_money", "arguments": {"recipient": "सारा", "amount": 150000}}
+Qwen/Qwen3-8B 24/750 batch 14.3s
+Qwen/Qwen3-8B 48/750 batch 14.4s
+Qwen/Qwen3-8B 72/750 batch 15.9s
+Qwen/Qwen3-8B 96/750 batch 17.3s
+Qwen/Qwen3-8B 120/750 batch 17.7s
+Qwen/Qwen3-8B 144/750 batch 18.8s
+Qwen/Qwen3-8B 168/750 batch 19.6s
+Qwen/Qwen3-8B 192/750 batch 18.3s
+Qwen/Qwen3-8B 216/750 batch 18.6s
+Qwen/Qwen3-8B 240/750 batch 17.7s
+Qwen/Qwen3-8B 264/750 batch 19.4s
+Qwen/Qwen3-8B 288/750 batch 18.1s
+Qwen/Qwen3-8B 312/750 batch 17.7s
+Qwen/Qwen3-8B 336/750 batch 17.8s
+Qwen/Qwen3-8B 360/750 batch 18.1s
+Qwen/Qwen3-8B 384/750 batch 18.1s
+Qwen/Qwen3-8B 408/750 batch 18.2s
+Qwen/Qwen3-8B 432/750 batch 17.9s
+Qwen/Qwen3-8B 456/750 batch 18.2s
+Qwen/Qwen3-8B 480/750 batch 18.2s
+Qwen/Qwen3-8B 504/750 batch 17.3s
+Qwen/Qwen3-8B 528/750 batch 18.1s
+Qwen/Qwen3-8B 552/750 batch 18.3s
+Qwen/Qwen3-8B 576/750 batch 18.4s
+Qwen/Qwen3-8B 600/750 batch 17.9s
+Qwen/Qwen3-8B 624/750 batch 17.7s
+Qwen/Qwen3-8B 648/750 batch 18.2s
+Qwen/Qwen3-8B 672/750 batch 18.4s
+Qwen/Qwen3-8B 696/750 batch 18.0s
+Qwen/Qwen3-8B 720/750 batch 17.5s
+Qwen/Qwen3-8B 744/750 batch 18.1s
+Qwen/Qwen3-8B 750/750 batch 5.5s
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:49<02:29, 49.92s/it]Fetching 4 files:  50%|█████     | 2/4 [01:18<01:14, 37.48s/it]Fetching 4 files: 100%|██████████| 4/4 [01:18<00:00, 19.68s/it]
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:10<50:52, 10.52s/it]Loading weights:   1%|          | 2/291 [00:10<21:59,  4.56s/it]Loading weights:  35%|███▌      | 103/291 [00:11<00:10, 18.04it/s]Loading weights:  44%|████▍     | 129/291 [00:14<00:12, 13.12it/s]Loading weights:  49%|████▉     | 144/291 [00:17<00:14, 10.04it/s]Loading weights:  53%|█████▎    | 153/291 [00:18<00:12, 10.62it/s]Loading weights:  55%|█████▍    | 160/291 [00:18<00:10, 11.93it/s]Loading weights:  57%|█████▋    | 167/291 [00:18<00:09, 12.73it/s]Loading weights:  60%|██████    | 175/291 [00:18<00:07, 15.27it/s]Loading weights:  62%|██████▏   | 181/291 [00:19<00:07, 15.35it/s]Loading weights:  64%|██████▍   | 186/291 [00:19<00:08, 12.60it/s]Loading weights:  66%|██████▋   | 193/291 [00:21<00:10,  9.44it/s]Loading weights:  67%|██████▋   | 196/291 [00:21<00:10,  9.35it/s]Loading weights:  69%|██████▉   | 202/291 [00:22<00:11,  7.56it/s]Loading weights:  70%|███████   | 204/291 [00:22<00:11,  7.54it/s]Loading weights:  73%|███████▎  | 211/291 [00:24<00:12,  6.36it/s]Loading weights:  76%|███████▌  | 220/291 [00:25<00:10,  6.53it/s]Loading weights:  76%|███████▋  | 222/291 [00:25<00:09,  7.02it/s]Loading weights:  79%|███████▊  | 229/291 [00:27<00:10,  5.99it/s]Loading weights:  79%|███████▉  | 230/291 [00:27<00:10,  5.97it/s]Loading weights:  82%|████████▏ | 238/291 [00:28<00:07,  7.36it/s]Loading weights:  82%|████████▏ | 240/291 [00:28<00:06,  7.99it/s]Loading weights:  85%|████████▍ | 247/291 [00:28<00:03, 11.26it/s]Loading weights:  88%|████████▊ | 257/291 [00:28<00:01, 18.16it/s]Loading weights:  91%|█████████ | 265/291 [00:28<00:01, 23.47it/s]Loading weights:  92%|█████████▏| 269/291 [00:30<00:02, 10.94it/s]Loading weights:  94%|█████████▍| 274/291 [00:30<00:01,  9.31it/s]Loading weights:  95%|█████████▌| 277/291 [00:31<00:01,  9.35it/s]Loading weights:  97%|█████████▋| 283/291 [00:32<00:01,  6.73it/s]Loading weights:  98%|█████████▊| 285/291 [00:32<00:00,  6.87it/s]Loading weights: 100%|██████████| 291/291 [00:32<00:00,  8.89it/s]
+Some parameters are on the meta device because they were offloaded to the cpu.
+Traceback (most recent call last):
+  File "/kaggle/src/script.py", line 36, in load
+    model = AutoModelForCausalLM.from_pretrained(mid, dtype=dt, device_map="auto")
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/auto/auto_factory.py", line 406, in from_pretrained
+    return model_class.from_pretrained(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path, *model_args, config=config, **hub_kwargs, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py", line 4468, in from_pretrained
+    loading_info = model.load_adapter(
+        _adapter_model_path,
+    ...<2 lines>...
+        adapter_kwargs=adapter_kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/transformers/integrations/peft.py", line 244, in load_adapter
+    inject_adapter_in_model(peft_config, self, adapter_name)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/peft/mapping.py", line 99, in inject_adapter_in_model
+    peft_model = tuner_cls(
+        model, peft_config, adapter_name=adapter_name, low_cpu_mem_usage=low_cpu_mem_usage, state_dict=state_dict
+    )
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py", line 344, in __init__
+    self.inject_adapter(self.model, adapter_name, low_cpu_mem_usage=low_cpu_mem_usage, state_dict=state_dict)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py", line 978, in inject_adapter
+    self._create_and_replace(
+    ~~~~~~~~~~~~~~~~~~~~~~~~^
+        peft_config, adapter_name, target, target_name, parent, current_key=key
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/model.py", line 389, in _create_and_replace
+    new_module = self._create_new_module(lora_config, adapter_name, target, device_map=device_map, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/model.py", line 552, in _create_new_module
+    new_module = dispatcher(target, adapter_name, config=lora_config, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/torchao.py", line 160, in dispatch_torchao
+    if not is_torchao_available():
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/peft/import_utils.py", line 162, in is_torchao_available
+    raise ImportError(
+    ...<2 lines>...
+    )
+ImportError: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/kaggle/src/script.py", line 64, in <module>
+    tok, model = load(mid, dtype)
+                 ~~~~^^^^^^^^^^^^
+  File "/kaggle/src/script.py", line 39, in load
+    model = AutoModelForImageTextToText.from_pretrained(mid, dtype=dt, device_map="auto")
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/auto/auto_factory.py", line 409, in from_pretrained
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Unrecognized configuration class <class 'transformers.models.llama.configuration_llama.LlamaConfig'> for this kind of AutoModel: AutoModelForImageTextToText.
+Model type should be one of AriaConfig, AyaVisionConfig, BlipConfig, Blip2Config, ChameleonConfig, Cohere2VisionConfig, CohereCompassConfig, Cosmos3EdgeConfig, Cosmos3OmniConfig, DeepseekOcr2Config, DeepseekVLConfig, DeepseekVLHybridConfig, DiffusionGemmaConfig, Dots3NoteConfig, Emu3Config, Ernie4_5_VLMoeConfig, EvollaConfig, Exaone4_5_Config, FastVlmConfig, Florence2Config, FuyuConfig, Gemma3Config, Gemma3nConfig, Gemma4Config, Gemma4UnifiedConfig, GitConfig, Glm46VConfig, Glm4vConfig, Glm4vMoeConfig, Glm5NextConfig, GlmOcrConfig, GlmgaConfig, GotOcr2Config, Granite4VisionConfig, GraniteDoclingConfig, HunYuanVLConfig, HyperCLOVAXVisionV2Config, IdeficsConfig, Idefics2Config, Idefics3Config, Inkling2Config, InklingConfig, InstructBlipConfig, InstructBlipVideoConfig, InternVLConfig, JanusConfig, Kimi_K25Config, Kosmos2Config, Kosmos2_5Config, Lfm2VlConfig, Lfm3VlConfig, LightOnOcrConfig, Llama4Config, LlavaConfig, LlavaNextConfig, LlavaNextVideoConfig, LlavaOnevisionConfig, MiniCPMOcrConfig, MiniCPMV4_6Config, MiniCPMV4_7Config, MiniMaxM3VLConfig, Mistral3Config, Mistral4Config, MistralLarge4Config, MllamaConfig, Molmo2Config, MuseGlimmerConfig, MuseSparkConfig, NemotronH_Omni_Reasoning_V3_Config, Ovis2Config, PaddleOCRVLConfig, PaliGemmaConfig, PerceptionLMConfig, PI0Config, Pix2StructConfig, PPChart2TableConfig, PPFormulaNetConfig, QianfanOCRConfig, Qwen2_5OmniThinkerConfig, Qwen2_5_VLConfig, Qwen2VLConfig, Qwen3_5Config, Qwen3_5MoeConfig, Qwen3OmniMoeThinkerConfig, Qwen3VLConfig, Qwen3VLMoeConfig, Qwen4ExpConfig, ShieldGemma2Config, SmolVLMConfig, Step3p7Config, T5Gemma2Config, UdopConfig, UnlimitedOcrConfig, VideoLlama3Config, VideoLlavaConfig, VipLlavaConfig, VisionEncoderDecoderConfig.
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [01:32<04:38, 92.68s/it]Fetching 4 files: 100%|██████████| 4/4 [01:32<00:00, 23.17s/it]
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:   0%|          | 1/427 [00:28<3:23:24, 28.65s/it]Loading weights:   0%|          | 2/427 [00:29<1:26:13, 12.17s/it]Loading weights:  24%|██▎       | 101/427 [00:29<00:48,  6.78it/s]Loading weights:  28%|██▊       | 121/427 [00:32<00:43,  7.06it/s]Loading weights:  31%|███       | 133/427 [00:33<00:41,  7.16it/s]Loading weights:  33%|███▎      | 141/427 [00:33<00:35,  8.04it/s]Loading weights:  35%|███▍      | 148/427 [00:35<00:38,  7.17it/s]Loading weights:  36%|███▌      | 153/427 [00:36<00:44,  6.22it/s]Loading weights:  39%|███▉      | 168/427 [00:37<00:29,  8.81it/s]Loading weights:  40%|████      | 172/427 [00:38<00:35,  7.23it/s]Loading weights:  41%|████      | 175/427 [00:38<00:34,  7.28it/s]Loading weights:  44%|████▎     | 186/427 [00:40<00:32,  7.53it/s]Loading weights:  44%|████▍     | 188/427 [00:40<00:30,  7.76it/s]Loading weights:  46%|████▌     | 197/427 [00:40<00:20, 11.09it/s]Loading weights:  47%|████▋     | 200/427 [00:42<00:32,  6.88it/s]Loading weights:  47%|████▋     | 202/427 [00:42<00:31,  7.19it/s]Loading weights:  48%|████▊     | 205/427 [00:42<00:26,  8.44it/s]Loading weights:  48%|████▊     | 207/427 [00:43<00:43,  5.04it/s]Loading weights:  52%|█████▏    | 221/427 [00:44<00:21,  9.42it/s]Loading weights:  53%|█████▎    | 225/427 [00:45<00:27,  7.43it/s]Loading weights:  53%|█████▎    | 227/427 [00:45<00:30,  6.53it/s]Loading weights:  56%|█████▌    | 239/427 [00:47<00:25,  7.33it/s]Loading weights:  56%|█████▋    | 241/427 [00:47<00:24,  7.49it/s]Loading weights:  59%|█████▉    | 252/427 [00:47<00:14, 12.29it/s]Loading weights:  60%|█████▉    | 255/427 [00:49<00:23,  7.17it/s]Loading weights:  60%|██████    | 258/427 [00:49<00:21,  7.99it/s]Loading weights:  61%|██████    | 260/427 [00:50<00:33,  4.98it/s]Loading weights:  64%|██████▍   | 274/427 [00:51<00:15,  9.69it/s]Loading weights:  65%|██████▌   | 278/427 [00:52<00:20,  7.15it/s]Loading weights:  66%|██████▌   | 280/427 [00:52<00:21,  6.86it/s]Loading weights:  68%|██████▊   | 291/427 [00:52<00:11, 12.24it/s]Loading weights:  69%|██████▉   | 294/427 [00:54<00:19,  6.67it/s]Loading weights:  71%|███████▏  | 305/427 [00:54<00:11, 10.77it/s]Loading weights:  72%|███████▏  | 308/427 [00:56<00:17,  6.74it/s]Loading weights:  73%|███████▎  | 311/427 [00:56<00:15,  7.36it/s]Loading weights:  73%|███████▎  | 313/427 [00:57<00:24,  4.69it/s]Loading weights:  77%|███████▋  | 327/427 [00:57<00:09, 10.34it/s]Loading weights:  77%|███████▋  | 330/427 [00:58<00:08, 10.89it/s]Loading weights:  78%|███████▊  | 333/427 [00:59<00:15,  6.15it/s]Loading weights:  80%|████████  | 342/427 [00:59<00:08,  9.47it/s]Loading weights:  81%|████████  | 345/427 [01:00<00:12,  6.56it/s]Loading weights:  81%|████████▏ | 347/427 [01:01<00:12,  6.22it/s]Loading weights:  83%|████████▎ | 356/427 [01:01<00:06, 10.96it/s]Loading weights:  84%|████████▍ | 359/427 [01:02<00:10,  6.68it/s]Loading weights:  85%|████████▍ | 362/427 [01:03<00:09,  6.88it/s]Loading weights:  85%|████████▌ | 365/427 [01:04<00:12,  5.16it/s]Loading weights:  86%|████████▌ | 367/427 [01:04<00:11,  5.36it/s]Loading weights:  89%|████████▉ | 380/427 [01:04<00:04, 10.50it/s]Loading weights:  90%|████████▉ | 384/427 [01:06<00:05,  7.41it/s]Loading weights:  90%|█████████ | 386/427 [01:06<00:05,  7.01it/s]Loading weights:  93%|█████████▎| 397/427 [01:06<00:02, 12.86it/s]Loading weights:  94%|█████████▎| 400/427 [01:08<00:03,  6.96it/s]Loading weights:  96%|█████████▌| 409/427 [01:08<00:01, 10.85it/s]Loading weights:  96%|█████████▋| 412/427 [01:09<00:02,  6.42it/s]Loading weights:  97%|█████████▋| 415/427 [01:09<00:01,  7.21it/s]Loading weights:  98%|█████████▊| 417/427 [01:10<00:01,  7.90it/s]Loading weights:  98%|█████████▊| 419/427 [01:11<00:01,  5.02it/s]Loading weights: 100%|██████████| 427/427 [01:11<00:00,  6.01it/s]
+Some parameters are on the meta device because they were offloaded to the cpu.
+== Qwen/Qwen3.5-9B loaded in 168s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+Traceback (most recent call last):
+  File "/kaggle/src/script.py", line 77, in <module>
+    gen = model.generate(**enc, max_new_tokens=MAX_NEW, do_sample=False,
+                         pad_token_id=tok.pad_token_id)
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py", line 3007, in generate
+    result = decoding_method(
+        self,
+    ...<5 lines>...
+        **model_kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py", line 3207, in _sample
+    outputs = self._prefill(
+        input_ids,
+    ...<2 lines>...
+        is_first_iteration=not generation_config.is_assistant,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py", line 4319, in _prefill
+    return self(**model_inputs, return_dict=True)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/accelerate/hooks.py", line 192, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py", line 943, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1698, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ~~~~~~~~~~^
+        input_ids=input_ids,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/output_capturing.py", line 361, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1273, in forward
+    hidden_states = decoder_layer(
+        hidden_states,
+    ...<5 lines>...
+        **kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/accelerate/hooks.py", line 192, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/modeling_layers.py", line 121, in forward_with_checkpointing
+    return forward(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 882, in forward
+    hidden_states = self.linear_attn(
+        hidden_states=hidden_states,
+    ...<2 lines>...
+        **kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/accelerate/hooks.py", line 192, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/integrations/accelerate.py", line 1012, in wrapped
+    output = forward_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 632, in forward
+    core_attn_out, last_recurrent_state = torch_chunk_gated_delta_rule(
+                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        query,
+        ^^^^^^
+    ...<8 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/integrations/hub_kernels.py", line 1051, in wrapped
+    return implementation(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 403, in torch_chunk_gated_delta_rule
+    query = query * cum_decay.exp().unsqueeze(-1)
+            ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 128.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 86.81 MiB is free. Including non-PyTorch memory, this process has 14.47 GiB memory in use. Of the allocated memory 13.99 GiB is allocated by PyTorch, and 358.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:07<29:31,  2.63s/it]Loading weights:   1%|          | 6/677 [00:08<13:07,  1.17s/it]Loading weights:   1%|          | 7/677 [00:08<11:23,  1.02s/it]Loading weights:   1%|          | 8/677 [00:09<09:54,  1.13it/s]Loading weights:   2%|▏         | 12/677 [00:09<04:28,  2.48it/s]Loading weights:   2%|▏         | 16/677 [00:09<02:35,  4.25it/s]Loading weights:   3%|▎         | 20/677 [00:10<02:08,  5.13it/s]Loading weights:   3%|▎         | 22/677 [00:11<02:47,  3.92it/s]Loading weights:   4%|▍         | 27/677 [00:11<01:43,  6.26it/s]Loading weights:   4%|▍         | 30/677 [00:11<01:22,  7.87it/s]Loading weights:   5%|▌         | 34/677 [00:11<01:23,  7.73it/s]Loading weights:   5%|▌         | 36/677 [00:12<02:05,  5.09it/s]Loading weights:   6%|▌         | 41/677 [00:13<01:23,  7.65it/s]Loading weights:   6%|▋         | 44/677 [00:13<01:07,  9.32it/s]Loading weights:   7%|▋         | 48/677 [00:13<01:13,  8.61it/s]Loading weights:   7%|▋         | 50/677 [00:14<01:55,  5.44it/s]Loading weights:   8%|▊         | 55/677 [00:14<01:17,  8.03it/s]Loading weights:   9%|▊         | 58/677 [00:14<01:03,  9.73it/s]Loading weights:   9%|▉         | 62/677 [00:15<01:09,  8.85it/s]Loading weights:   9%|▉         | 64/677 [00:16<01:50,  5.53it/s]Loading weights:  10%|█         | 70/677 [00:16<01:14,  8.13it/s]Loading weights:  11%|█         | 76/677 [00:17<01:04,  9.26it/s]Loading weights:  12%|█▏        | 78/677 [00:18<01:37,  6.16it/s]Loading weights:  12%|█▏        | 84/677 [00:18<01:07,  8.79it/s]Loading weights:  13%|█▎        | 86/677 [00:18<01:08,  8.64it/s]Loading weights:  13%|█▎        | 88/677 [00:19<01:21,  7.25it/s]Loading weights:  13%|█▎        | 90/677 [00:20<01:58,  4.94it/s]Loading weights:  14%|█▍        | 97/677 [00:20<01:05,  8.89it/s]Loading weights:  15%|█▍        | 99/677 [00:20<00:59,  9.66it/s]Loading weights:  15%|█▌        | 103/677 [00:20<01:04,  8.91it/s]Loading weights:  16%|█▌        | 105/677 [00:21<01:42,  5.60it/s]Loading weights:  16%|█▌        | 110/677 [00:22<01:14,  7.63it/s]Loading weights:  17%|█▋        | 117/677 [00:22<00:59,  9.46it/s]Loading weights:  18%|█▊        | 119/677 [00:23<01:29,  6.24it/s]Loading weights:  18%|█▊        | 123/677 [00:23<01:06,  8.28it/s]Loading weights:  19%|█▉        | 127/677 [00:23<00:56,  9.70it/s]Loading weights:  19%|█▉        | 131/677 [00:24<00:58,  9.39it/s]Loading weights:  20%|█▉        | 133/677 [00:25<01:32,  5.89it/s]Loading weights:  20%|██        | 137/677 [00:25<01:06,  8.17it/s]Loading weights:  21%|██        | 141/677 [00:25<00:55,  9.63it/s]Loading weights:  21%|██▏       | 145/677 [00:26<00:57,  9.30it/s]Loading weights:  22%|██▏       | 147/677 [00:27<01:32,  5.74it/s]Loading weights:  23%|██▎       | 153/677 [00:27<00:58,  9.01it/s]Loading weights:  23%|██▎       | 155/677 [00:27<00:53,  9.76it/s]Loading weights:  23%|██▎       | 159/677 [00:27<00:58,  8.87it/s]Loading weights:  24%|██▍       | 161/677 [00:28<01:33,  5.53it/s]Loading weights:  24%|██▍       | 165/677 [00:29<01:12,  7.11it/s]Loading weights:  25%|██▍       | 169/677 [00:29<00:58,  8.75it/s]Loading weights:  25%|██▌       | 171/677 [00:29<01:09,  7.26it/s]Loading weights:  26%|██▌       | 173/677 [00:30<01:19,  6.32it/s]Loading weights:  26%|██▌       | 174/677 [00:30<01:40,  5.01it/s]Loading weights:  27%|██▋       | 180/677 [00:30<00:54,  9.09it/s]Loading weights:  27%|██▋       | 182/677 [00:31<00:49,  9.98it/s]Loading weights:  27%|██▋       | 186/677 [00:31<00:55,  8.91it/s]Loading weights:  28%|██▊       | 188/677 [00:32<01:31,  5.36it/s]Loading weights:  29%|██▊       | 194/677 [00:32<00:57,  8.47it/s]Loading weights:  29%|██▉       | 196/677 [00:32<00:52,  9.22it/s]Loading weights:  30%|██▉       | 200/677 [00:33<00:52,  9.02it/s]Loading weights:  30%|██▉       | 202/677 [00:34<01:26,  5.51it/s]Loading weights:  31%|███       | 208/677 [00:34<00:52,  8.87it/s]Loading weights:  31%|███       | 210/677 [00:34<00:48,  9.65it/s]Loading weights:  32%|███▏      | 214/677 [00:35<00:52,  8.81it/s]Loading weights:  32%|███▏      | 216/677 [00:36<01:24,  5.47it/s]Loading weights:  33%|███▎      | 222/677 [00:36<00:51,  8.78it/s]Loading weights:  33%|███▎      | 224/677 [00:36<00:47,  9.57it/s]Loading weights:  34%|███▎      | 228/677 [00:36<00:51,  8.76it/s]Loading weights:  34%|███▍      | 230/677 [00:37<01:21,  5.46it/s]Loading weights:  35%|███▍      | 234/677 [00:38<00:59,  7.43it/s]Loading weights:  35%|███▌      | 238/677 [00:38<00:43, 10.05it/s]Loading weights:  36%|███▌      | 242/677 [00:38<00:47,  9.07it/s]Loading weights:  36%|███▌      | 244/677 [00:39<01:16,  5.63it/s]Loading weights:  37%|███▋      | 250/677 [00:39<00:50,  8.47it/s]Loading weights:  37%|███▋      | 252/677 [00:40<00:51,  8.33it/s]Loading weights:  38%|███▊      | 255/677 [00:40<00:54,  7.73it/s]Loading weights:  38%|███▊      | 257/677 [00:41<01:23,  5.02it/s]Loading weights:  39%|███▉      | 263/677 [00:41<00:49,  8.30it/s]Loading weights:  39%|███▉      | 265/677 [00:41<00:47,  8.60it/s]Loading weights:  40%|███▉      | 269/677 [00:42<00:47,  8.63it/s]Loading weights:  40%|████      | 271/677 [00:43<01:15,  5.38it/s]Loading weights:  41%|████      | 275/677 [00:43<00:54,  7.35it/s]Loading weights:  41%|████      | 279/677 [00:43<00:39, 10.02it/s]Loading weights:  42%|████▏     | 283/677 [00:44<00:43,  9.01it/s]Loading weights:  42%|████▏     | 285/677 [00:45<01:10,  5.59it/s]Loading weights:  43%|████▎     | 291/677 [00:45<00:43,  8.87it/s]Loading weights:  43%|████▎     | 293/677 [00:45<00:39,  9.63it/s]Loading weights:  44%|████▍     | 297/677 [00:45<00:43,  8.80it/s]Loading weights:  44%|████▍     | 299/677 [00:46<01:08,  5.49it/s]Loading weights:  45%|████▌     | 305/677 [00:47<00:42,  8.79it/s]Loading weights:  45%|████▌     | 307/677 [00:47<00:41,  9.01it/s]Loading weights:  46%|████▌     | 311/677 [00:47<00:41,  8.91it/s]Loading weights:  46%|████▌     | 313/677 [00:48<01:06,  5.52it/s]Loading weights:  47%|████▋     | 318/677 [00:48<00:44,  8.15it/s]Loading weights:  47%|████▋     | 321/677 [00:49<00:36,  9.85it/s]Loading weights:  48%|████▊     | 325/677 [00:49<00:39,  8.94it/s]Loading weights:  48%|████▊     | 327/677 [00:50<01:03,  5.55it/s]Loading weights:  49%|████▉     | 332/677 [00:50<00:44,  7.78it/s]Loading weights:  49%|████▉     | 335/677 [00:51<00:40,  8.51it/s]Loading weights:  50%|████▉     | 338/677 [00:51<00:43,  7.85it/s]Loading weights:  50%|█████     | 340/677 [00:52<01:06,  5.07it/s]Loading weights:  51%|█████     | 346/677 [00:52<00:42,  7.73it/s]Loading weights:  52%|█████▏    | 352/677 [00:53<00:36,  8.85it/s]Loading weights:  52%|█████▏    | 354/677 [00:54<00:54,  5.89it/s]Loading weights:  53%|█████▎    | 359/677 [00:54<00:38,  8.20it/s]Loading weights:  53%|█████▎    | 361/677 [00:54<00:38,  8.11it/s]Loading weights:  54%|█████▎    | 363/677 [00:54<00:34,  9.06it/s]Loading weights:  54%|█████▍    | 366/677 [00:55<00:32,  9.50it/s]Loading weights:  54%|█████▍    | 368/677 [00:55<00:57,  5.39it/s]Loading weights:  55%|█████▍    | 372/677 [00:56<00:40,  7.57it/s]Loading weights:  56%|█████▌    | 376/677 [00:56<00:28, 10.43it/s]Loading weights:  56%|█████▌    | 380/677 [00:56<00:32,  9.23it/s]Loading weights:  56%|█████▋    | 382/677 [00:57<00:52,  5.60it/s]Loading weights:  57%|█████▋    | 387/677 [00:57<00:35,  8.28it/s]Loading weights:  58%|█████▊    | 390/677 [00:58<00:28,  9.99it/s]Loading weights:  58%|█████▊    | 394/677 [00:58<00:31,  9.01it/s]Loading weights:  58%|█████▊    | 396/677 [00:59<00:50,  5.57it/s]Loading weights:  59%|█████▉    | 402/677 [00:59<00:33,  8.20it/s]Loading weights:  60%|██████    | 408/677 [01:00<00:29,  9.18it/s]Loading weights:  61%|██████    | 410/677 [01:01<00:44,  6.04it/s]Loading weights:  61%|██████▏   | 416/677 [01:01<00:30,  8.58it/s]Loading weights:  62%|██████▏   | 418/677 [01:01<00:30,  8.42it/s]Loading weights:  62%|██████▏   | 421/677 [01:02<00:32,  7.82it/s]Loading weights:  62%|██████▏   | 423/677 [01:03<00:49,  5.13it/s]Loading weights:  63%|██████▎   | 428/677 [01:03<00:32,  7.68it/s]Loading weights:  64%|██████▎   | 431/677 [01:03<00:26,  9.36it/s]Loading weights:  64%|██████▍   | 435/677 [01:04<00:27,  8.65it/s]Loading weights:  65%|██████▍   | 437/677 [01:05<00:44,  5.45it/s]Loading weights:  65%|██████▌   | 442/677 [01:05<00:29,  8.06it/s]Loading weights:  66%|██████▌   | 445/677 [01:05<00:23,  9.75it/s]Loading weights:  66%|██████▋   | 449/677 [01:05<00:25,  8.87it/s]Loading weights:  67%|██████▋   | 451/677 [01:06<00:40,  5.53it/s]Loading weights:  67%|██████▋   | 456/677 [01:06<00:27,  8.15it/s]Loading weights:  68%|██████▊   | 458/677 [01:07<00:24,  9.00it/s]Loading weights:  68%|██████▊   | 463/677 [01:07<00:23,  9.16it/s]Loading weights:  69%|██████▊   | 465/677 [01:08<00:37,  5.67it/s]Loading weights:  69%|██████▉   | 470/677 [01:08<00:25,  8.26it/s]Loading weights:  70%|██████▉   | 472/677 [01:08<00:22,  9.06it/s]Loading weights:  70%|███████   | 477/677 [01:09<00:21,  9.23it/s]Loading weights:  71%|███████   | 479/677 [01:10<00:34,  5.71it/s]Loading weights:  71%|███████▏  | 484/677 [01:10<00:25,  7.67it/s]Loading weights:  73%|███████▎  | 491/677 [01:11<00:19,  9.42it/s]Loading weights:  73%|███████▎  | 493/677 [01:12<00:29,  6.18it/s]Loading weights:  74%|███████▎  | 498/677 [01:12<00:22,  8.11it/s]Loading weights:  74%|███████▍  | 501/677 [01:12<00:20,  8.77it/s]Loading weights:  74%|███████▍  | 504/677 [01:13<00:21,  8.03it/s]Loading weights:  75%|███████▍  | 506/677 [01:14<00:32,  5.22it/s]Loading weights:  76%|███████▌  | 512/677 [01:14<00:19,  8.42it/s]Loading weights:  76%|███████▌  | 514/677 [01:14<00:17,  9.22it/s]Loading weights:  76%|███████▋  | 517/677 [01:14<00:20,  7.84it/s]Loading weights:  77%|███████▋  | 519/677 [01:15<00:31,  5.04it/s]Loading weights:  78%|███████▊  | 526/677 [01:16<00:16,  9.02it/s]Loading weights:  78%|███████▊  | 528/677 [01:16<00:15,  9.76it/s]Loading weights:  79%|███████▊  | 532/677 [01:16<00:16,  8.89it/s]Loading weights:  79%|███████▉  | 534/677 [01:17<00:25,  5.53it/s]Loading weights:  80%|███████▉  | 539/677 [01:17<00:16,  8.16it/s]Loading weights:  80%|████████  | 542/677 [01:17<00:13,  9.85it/s]Loading weights:  81%|████████  | 546/677 [01:18<00:14,  8.93it/s]Loading weights:  81%|████████  | 548/677 [01:19<00:23,  5.55it/s]Loading weights:  82%|████████▏ | 554/677 [01:19<00:13,  8.85it/s]Loading weights:  82%|████████▏ | 556/677 [01:19<00:12,  9.62it/s]Loading weights:  83%|████████▎ | 560/677 [01:20<00:13,  8.81it/s]Loading weights:  83%|████████▎ | 562/677 [01:21<00:20,  5.48it/s]Loading weights:  84%|████████▍ | 567/677 [01:21<00:14,  7.50it/s]Loading weights:  85%|████████▍ | 574/677 [01:22<00:11,  9.30it/s]Loading weights:  85%|████████▌ | 576/677 [01:22<00:16,  6.11it/s]Loading weights:  86%|████████▌ | 581/677 [01:23<00:11,  8.03it/s]Loading weights:  86%|████████▋ | 584/677 [01:23<00:10,  8.72it/s]Loading weights:  87%|████████▋ | 587/677 [01:24<00:14,  6.09it/s]Loading weights:  87%|████████▋ | 589/677 [01:24<00:15,  5.64it/s]Loading weights:  88%|████████▊ | 595/677 [01:25<00:09,  8.97it/s]Loading weights:  88%|████████▊ | 597/677 [01:25<00:08,  9.75it/s]Loading weights:  89%|████████▉ | 601/677 [01:25<00:08,  8.86it/s]Loading weights:  89%|████████▉ | 603/677 [01:26<00:13,  5.50it/s]Loading weights:  90%|████████▉ | 608/677 [01:26<00:08,  8.12it/s]Loading weights:  90%|█████████ | 611/677 [01:26<00:06,  9.84it/s]Loading weights:  91%|█████████ | 615/677 [01:27<00:06,  8.93it/s]Loading weights:  91%|█████████ | 617/677 [01:28<00:10,  5.55it/s]Loading weights:  92%|█████████▏| 622/677 [01:28<00:06,  8.16it/s]Loading weights:  92%|█████████▏| 625/677 [01:28<00:05,  9.87it/s]Loading weights:  93%|█████████▎| 629/677 [01:29<00:05,  8.95it/s]Loading weights:  93%|█████████▎| 631/677 [01:30<00:08,  5.56it/s]Loading weights:  94%|█████████▍| 637/677 [01:30<00:04,  8.84it/s]Loading weights:  94%|█████████▍| 639/677 [01:30<00:03,  9.62it/s]Loading weights:  95%|█████████▍| 643/677 [01:31<00:03,  8.79it/s]Loading weights:  95%|█████████▌| 645/677 [01:32<00:05,  5.48it/s]Loading weights:  96%|█████████▌| 651/677 [01:32<00:02,  8.78it/s]Loading weights:  96%|█████████▋| 653/677 [01:32<00:02,  9.55it/s]Loading weights:  97%|█████████▋| 657/677 [01:32<00:02,  8.76it/s]Loading weights:  97%|█████████▋| 659/677 [01:33<00:03,  5.46it/s]Loading weights:  98%|█████████▊| 665/677 [01:34<00:01,  7.20it/s]Loading weights:  99%|█████████▉| 670/677 [01:34<00:00,  9.56it/s]Loading weights: 100%|██████████| 677/677 [01:34<00:00,  7.16it/s]
+== google/gemma-4-12B-it loaded in 217s
+Traceback (most recent call last):
+  File "/kaggle/src/script.py", line 77, in <module>
+    gen = model.generate(**enc, max_new_tokens=MAX_NEW, do_sample=False,
+                         pad_token_id=tok.pad_token_id)
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py", line 3007, in generate
+    result = decoding_method(
+        self,
+    ...<5 lines>...
+        **model_kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py", line 3207, in _sample
+    outputs = self._prefill(
+        input_ids,
+    ...<2 lines>...
+        is_first_iteration=not generation_config.is_assistant,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py", line 4319, in _prefill
+    return self(**model_inputs, return_dict=True)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/accelerate/hooks.py", line 192, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py", line 943, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/gemma4_unified/modeling_gemma4_unified.py", line 1409, in forward
+    outputs = self.model(
+        input_ids=input_ids,
+    ...<17 lines>...
+        **kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py", line 943, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/gemma4_unified/modeling_gemma4_unified.py", line 1186, in forward
+    outputs = self.language_model(
+        attention_mask=causal_mask_mapping,
+    ...<5 lines>...
+        **kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/output_capturing.py", line 361, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/gemma4_unified/modeling_gemma4_unified.py", line 659, in forward
+    hidden_states = decoder_layer(
+        hidden_states,
+    ...<5 lines>...
+        **kwargs,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/accelerate/hooks.py", line 192, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/modeling_layers.py", line 121, in forward_with_checkpointing
+    return forward(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/gemma4_unified/modeling_gemma4_unified.py", line 489, in forward
+    hidden_states, _ = self.self_attn(
+                       ~~~~~~~~~~~~~~^
+        hidden_states=hidden_states,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/accelerate/hooks.py", line 192, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/models/gemma4_unified/modeling_gemma4_unified.py", line 425, in forward
+    attn_output, attn_weights = attention_interface(
+                                ~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<7 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/integrations/sdpa_attention.py", line 193, in sdpa_attention_forward
+    attn_output = torch.nn.functional.scaled_dot_product_attention(
+        query,
+    ...<6 lines>...
+        **sdpa_kwargs,
+    )
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 160.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 92.81 MiB is free. Including non-PyTorch memory, this process has 14.47 GiB memory in use. Of the allocated memory 13.82 GiB is allocated by PyTorch, and 526.00 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+ALL DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 360182 bytes to __results__.html
