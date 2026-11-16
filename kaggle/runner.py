@@ -22,8 +22,10 @@ import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 
 mid, dtype, bs, budget, items_path, OUT = sys.argv[1], sys.argv[2], int(sys.argv[3]), float(sys.argv[4]), sys.argv[5], sys.argv[6]
+skip = set(json.loads(sys.argv[7])) if len(sys.argv) > 7 else set()
 MAX_NEW = 128
 items = [json.loads(l) for l in open(items_path, encoding="utf-8")]
+items = [it for it in items if it["id"] not in skip]
 log = open(f"{OUT}/run_log.txt", "a")
 dt = {"fp16": torch.float16, "bf16": torch.bfloat16, "fp32": torch.float32}[dtype]
 ngpu = torch.cuda.device_count()
@@ -55,7 +57,24 @@ try:
     if any(d in ("cpu", "meta") for d in devs):
         raise RuntimeError(f"model offloaded to {devs}; too big for this setup")
 
+    LLAMA3 = ("<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+{s}<|eot_id|>"
+              "<|start_header_id|>user<|end_header_id|>
+
+{u}<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+")
+    eos = [tok.eos_token_id]
+    if not tok.chat_template:
+        print("no chat_template: using Llama-3 format (base is Llama-3.1)", flush=True)
+        eot = tok.convert_tokens_to_ids("<|eot_id|>")
+        if isinstance(eot, int) and eot >= 0:
+            eos.append(eot)
+
     def prompt(it):
+        if not tok.chat_template:
+            return LLAMA3.format(s=it["system"], u=it["user"])
         msgs = [{"role": "system", "content": it["system"]}, {"role": "user", "content": it["user"]}]
         try:
             return tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True, enable_thinking=False)
@@ -74,7 +93,7 @@ try:
             enc = tok([p for _, p in batch], return_tensors="pt", padding=True, add_special_tokens=False).to("cuda:0")
             tb = time.time()
             with torch.no_grad():
-                gen = model.generate(**enc, max_new_tokens=MAX_NEW, do_sample=False, pad_token_id=tok.pad_token_id)
+                gen = model.generate(**enc, max_new_tokens=MAX_NEW, do_sample=False, pad_token_id=tok.pad_token_id, eos_token_id=eos)
             texts = tok.batch_decode(gen[:, enc["input_ids"].shape[1]:], skip_special_tokens=True)
             for (it, _), txt in zip(batch, texts):
                 f.write(json.dumps({"id": it["id"], "model": mid, "dtype": dtype, "out": txt}, ensure_ascii=False) + "\n")
@@ -91,9 +110,12 @@ log.close()
 worker_path = f"{OUT}/worker.py"
 open(worker_path, "w", encoding="utf-8").write(WORKER)
 
-for mid, dtype, bs in MODELS:
+for entry in MODELS:
+    mid, dtype, bs = entry[:3]
+    budget = entry[3] if len(entry) > 3 else BUDGET_MIN
+    skip = entry[4] if len(entry) > 4 else []
     print(f"#### starting {mid}", flush=True)
-    subprocess.run([sys.executable, worker_path, mid, dtype, str(bs), str(BUDGET_MIN), items_path, OUT])
+    subprocess.run([sys.executable, worker_path, mid, dtype, str(bs), str(budget), items_path, OUT, json.dumps(skip)])
     subprocess.run("rm -rf ~/.cache/huggingface/hub/models--*", shell=True)
 
 os.remove(items_path)

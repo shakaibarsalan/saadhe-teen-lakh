@@ -1,0 +1,750 @@
+{"id": "A0-007-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 150000}}\n"}
+{"id": "A1-035-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"تہتر\", \"count\": 3}}\n"}
+{"id": "A0-001-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"علی\", \"amount\": 250000}}\n"}
+{"id": "A0-001-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 250000}}\n"}
+{"id": "A0-017-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 950000}}\n"}
+{"id": "A4-026-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"علی\", \"amount\": 15000000}}\n"}
+{"id": "A0-001-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 250000}}\n"}
+{"id": "A0-007-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سارہ\", \"amount\": 150000}}\n"}
+{"id": "A0-007-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sara\", \"amount\": 150000}}\n"}
+{"id": "A4-026-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 1700000}}\n"}
+{"id": "A0-017-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عمران\", \"amount\": 950000}}\n"}
+{"id": "A0-017-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Imran\", \"amount\": 950000}}\n"}
+{"id": "A4-025-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عائشہ\", \"amount\": 17000000}}\n"}
+{"id": "A4-025-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1700000}}\n"}
+{"id": "A4-026-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 100000000}}\n"}
+{"id": "A1-007-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"چوالیس\", \"count\": 48}}\n"}
+{"id": "A1-011-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"شو\", \"count\": 50}}\n"}
+{"id": "A1-000-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 68000}}\n"}
+{"id": "A1-017-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"کنسرٹ\", \"count\": 7}}\n"}
+{"id": "A1-044-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"فاطمہ\", \"amount\": 87000}}\n"}
+{"id": "A1-000-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 36800}}\n"}
+{"id": "A1-007-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"शो\", \"count\": 41}}\n"}
+{"id": "A1-011-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"शो\", \"count\": 50}}\n"}
+{"id": "A1-035-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"शो\", \"count\": 37}}\n"}
+{"id": "A1-040-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 50000}}\n"}
+{"id": "A1-040-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 58000}}\n"}
+{"id": "A1-042-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عمران\", \"amount\": 33000}}\n"}
+{"id": "A1-043-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"فلم\", \"count\": 19}}\n"}
+{"id": "A4-025-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ayesha\", \"amount\": 50000000}}\n"}
+{"id": "A4-049-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سارہ\", \"amount\": 50000000}}\n"}
+{"id": "A1-042-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 26000}}\n"}
+{"id": "A4-002-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 2000000}}\n"}
+{"id": "A4-035-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"حمزہ\", \"amount\": 20000000}}\n"}
+{"id": "A4-049-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 50000000}}\n"}
+{"id": "A1-015-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"کرکٹ میچ\", \"count\": 80}}\n"}
+{"id": "A4-002-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عمران\", \"amount\": 2000000}}\n"}
+{"id": "A4-027-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"کبیر\", \"amount\": 1700000}}\n"}
+{"id": "A4-027-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 1700000}}\n"}
+{"id": "A1-000-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 1000}}\n"}
+{"id": "A1-021-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"فلم\", \"count\": 2}}\n"}
+{"id": "T0-000-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-03\", \"time\": \"08:45\", \"text\": \"کلاس\"}}\n"}
+{"id": "A4-003-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 1700000}}\n"}
+{"id": "A4-021-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سارہ\", \"amount\": 1700000}}\n"}
+{"id": "A4-021-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 1700000}}\n"}
+{"id": "A4-035-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 2000000}}\n"}
+{"id": "A4-049-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sara\", \"amount\": 5000000}}\n"}
+{"id": "A1-033-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"شو\", \"count\": 24}}\n"}
+{"id": "A1-044-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 87000}}\n"}
+{"id": "D1-013-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-05-10\", \"title\": \"کل کلاس ہو گی\"}}\n"}
+{"id": "D1-036-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-31\", \"title\": \"آفس گیا تھا\"}}\n"}
+{"id": "A0-008-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 1025000}}\n"}
+{"id": "A0-011-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عمران\", \"amount\": 1475000}}\n"}
+{"id": "A0-015-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 150000}}\n"}
+{"id": "T0-022-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-14\", \"time\": \"18:30\", \"text\": \"میٹنگ\"}}\n"}
+{"id": "A4-003-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سارہ\", \"amount\": 160000}}\n"}
+{"id": "A4-008-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 1800000}}\n"}
+{"id": "A1-029-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"انچاس\", \"count\": 1}}\n"}
+{"id": "A1-040-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 1000}}\n"}
+{"id": "A1-042-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Imran\", \"amount\": 5000}}\n"}
+{"id": "D1-028-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-26\", \"title\": \"Bank visit\"}}\n"}
+{"id": "D1-028-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-24\", \"title\": \"Bank visit\"}}\n"}
+{"id": "A0-000-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"فاطمہ\", \"amount\": 250000}}\n"}
+{"id": "T0-024-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-03\", \"time\": \"11:30\", \"text\": \"کلاس\"}}\n"}
+{"id": "A4-015-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عمران\", \"amount\": 150000}}\n"}
+{"id": "A4-021-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sara\", \"amount\": 1100000}}\n"}
+{"id": "A1-023-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"کنسرٹ\", \"count\": 27}}\n"}
+{"id": "A1-025-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"انچاس\", \"count\": 1}}\n"}
+{"id": "A1-043-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 1}}\n"}
+{"id": "A1-044-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Fatima\", \"amount\": 8000}}\n"}
+{"id": "A1-047-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"سینتالیس لوگ\", \"count\": 1}}\n"}
+{"id": "A1-049-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"سینتیس\", \"count\": 1}}\n"}
+{"id": "D1-013-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-05-11\", \"title\": \"Class\"}}\n"}
+{"id": "D1-036-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-31\", \"title\": \"Office\"}}\n"}
+{"id": "T0-000-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-04\", \"time\": \"08:45\", \"text\": \"क्लास की याद दिला देना\"}}\n"}
+{"id": "T0-016-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-14\", \"time\": \"21:45\", \"text\": \"میٹنگ\"}}\n"}
+{"id": "T0-022-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-14\", \"time\": \"18:30\", \"text\": \"मीटिंग\"}}\n"}
+{"id": "A4-002-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Imran\", \"amount\": 150000}}\n"}
+{"id": "A4-004-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"حمزہ\", \"amount\": 150000}}\n"}
+{"id": "A4-008-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"کبیر\", \"amount\": 1800000}}\n"}
+{"id": "A4-030-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"علی\", \"amount\": 150000}}\n"}
+{"id": "A4-035-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Hamza\", \"amount\": 2000000}}\n"}
+{"id": "A1-017-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 77}}\n"}
+{"id": "A1-033-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"शो\", \"count\": 48}}\n"}
+{"id": "T2-047-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-17\", \"time\": \"13:00\", \"text\": \"کلاس\"}}\n"}
+{"id": "D1-005-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-11-19\", \"title\": \"آفس\"}}\n"}
+{"id": "D1-023-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-07-14\", \"title\": \"کلاس\"}}\n"}
+{"id": "D1-030-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-04-30\", \"title\": \"آفس گیا تھا\"}}\n"}
+{"id": "D1-039-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-15\", \"title\": \"کلاس\"}}\n"}
+{"id": "A4-015-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 150000}}\n"}
+{"id": "A4-028-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 15000000}}\n"}
+{"id": "A1-006-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"زینب\", \"amount\": 4400}}\n"}
+{"id": "A1-013-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"ستانوے\", \"count\": 1}}\n"}
+{"id": "A1-015-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"क्रिकेट मैच\", \"count\": 88}}\n"}
+{"id": "A1-027-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"शो\", \"count\": 66}}\n"}
+{"id": "A1-031-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"کنسرٹ\", \"count\": 1}}\n"}
+{"id": "A1-047-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"शो\", \"count\": 32}}\n"}
+{"id": "A1-049-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"शो\", \"count\": 35}}\n"}
+{"id": "T2-009-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-13\", \"time\": \"17:00\", \"text\": \"کلاس\"}}\n"}
+{"id": "T2-014-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-20\", \"time\": \"08:00\", \"text\": \"فلائٹ\"}}\n"}
+{"id": "T2-016-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-23\", \"time\": \"20:00\", \"text\": \"کلاس\"}}\n"}
+{"id": "T2-018-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-17\", \"time\": \"11:00\", \"text\": \"کلاس\"}}\n"}
+{"id": "T2-022-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-15\", \"time\": \"08:30\", \"text\": \"کلاس\"}}\n"}
+{"id": "T2-040-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-25\", \"time\": \"13:00\", \"text\": \"کلاس\"}}\n"}
+{"id": "D1-003-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-03-03\", \"title\": \"کلاس\"}}\n"}
+{"id": "D1-017-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-08-05\", \"title\": \"کل میٹنگ\"}}\n"}
+{"id": "D1-019-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-08\", \"title\": \"پارٹی\"}}\n"}
+{"id": "D1-045-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-03-24\", \"title\": \"کل میٹنگ\"}}\n"}
+{"id": "A0-000-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 250000}}\n"}
+{"id": "T0-012-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-22\", \"time\": \"13:30\", \"text\": \"میٹنگ\"}}\n"}
+{"id": "T0-016-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-15\", \"time\": \"21:45\", \"text\": \"मीटिंग\"}}\n"}
+{"id": "T0-024-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-04\", \"time\": \"11:30\", \"text\": \"क्लास की याद दिला देना\"}}\n"}
+{"id": "A4-003-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sara\", \"amount\": 1200000}}\n"}
+{"id": "A4-012-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"زینب\", \"amount\": 600000}}\n"}
+{"id": "A4-027-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 170000}}\n"}
+{"id": "A4-030-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 150000}}\n"}
+{"id": "A1-020-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"حمزہ\", \"amount\": 25000}}\n"}
+{"id": "A1-027-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"شو\", \"count\": 66}}\n"}
+{"id": "A1-035-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"show ke liye\", \"count\": 27}}\n"}
+{"id": "T2-013-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-14\", \"time\": \"14:30\", \"text\": \"میٹنگ\"}}\n"}
+{"id": "T2-013-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-15\", \"time\": \"15:00\", \"text\": \"मीटिंग\"}}\n"}
+{"id": "T2-016-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-23\", \"time\": \"19:30\", \"text\": \"क्लास की याद दिला देना\"}}\n"}
+{"id": "T2-022-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-16\", \"time\": \"20:30\", \"text\": \"कल रात साढ़े आठ बजे क्लास की याद दिला देना\"}}\n"}
+{"id": "T2-027-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-25\", \"time\": \"14:30\", \"text\": \"فلائٹ\"}}\n"}
+{"id": "T2-046-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-05\", \"time\": \"15:00\", \"text\": \"میٹنگ\"}}\n"}
+{"id": "T2-047-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-18\", \"time\": \"13:00\", \"text\": \"क्लास की याद दिला देना\"}}\n"}
+{"id": "D1-005-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-11-19\", \"title\": \"Office\"}}\n"}
+{"id": "D1-007-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-05-02\", \"title\": \"آفس جائیں\"}}\n"}
+{"id": "D1-013-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-05-11\", \"title\": \"Class\"}}\n"}
+{"id": "D1-022-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-12\", \"title\": \"لاہور گیا تھا\"}}\n"}
+{"id": "D1-022-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-09\", \"title\": \"लाहौर गया था\"}}\n"}
+{"id": "D1-023-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-07-15\", \"title\": \"क्लास\"}}\n"}
+{"id": "D1-030-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-04-29\", \"title\": \"Office\"}}\n"}
+{"id": "D1-039-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-16\", \"title\": \"क्लास\"}}\n"}
+{"id": "A0-008-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 1025000}}\n"}
+{"id": "A0-011-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 1475000}}\n"}
+{"id": "A0-015-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Rehan\",\n    \"amount\": 150000\n  }\n}\n"}
+{"id": "A0-015-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 150000}}\n"}
+{"id": "A4-004-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 150000}}\n"}
+{"id": "A4-006-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عمران\", \"amount\": 200000}}\n"}
+{"id": "A4-036-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"علی\", \"amount\": 190000}}\n"}
+{"id": "A4-038-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"زینب\", \"amount\": 1200000}}\n"}
+{"id": "A4-041-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 3000000}}\n"}
+{"id": "A1-001-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"فلم\", \"count\": 4}}\n"}
+{"id": "A1-003-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"کنسرٹ\", \"count\": 21}}\n"}
+{"id": "A1-011-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"Paintalees\", \"count\": 1}}\n"}
+{"id": "A1-021-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 117}}\n"}
+{"id": "A1-029-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 51}}\n"}
+{"id": "A1-043-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"Ikyawan\", \"count\": 1}}\n"}
+{"id": "T2-000-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-12\", \"time\": \"00:00\", \"text\": \"کلاس\"}}\n"}
+{"id": "T2-004-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-29\", \"time\": \"10:00\", \"text\": \"اپائنٹمنٹ\"}}\n"}
+{"id": "T2-009-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-14\", \"time\": \"17:00\", \"text\": \"कल शाम पौने पाँच बजे क्लास की याद दिला देना\"}}\n"}
+{"id": "T2-023-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-19\", \"time\": \"07:00\", \"text\": \"میٹنگ\"}}\n"}
+{"id": "T2-027-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-26\", \"time\": \"15:00\", \"text\": \"फ़्लाइट की याद दिला देना\"}}\n"}
+{"id": "T2-040-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-26\", \"time\": \"13:00\", \"text\": \"क्लास\"}}\n"}
+{"id": "D1-003-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-03-04\", \"title\": \"Class\"}}\n"}
+{"id": "D1-010-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-06-05\", \"title\": \"کلاس\"}}\n"}
+{"id": "D1-017-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-08-06\", \"title\": \"Meeting\"}}\n"}
+{"id": "D1-019-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-09\", \"title\": \"पार्टी\"}}\n"}
+{"id": "D1-020-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-10-03\", \"title\": \"کل میٹنگ\"}}\n"}
+{"id": "D1-032-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-01-02\", \"title\": \"کل میٹنگ\"}}\n"}
+{"id": "D1-035-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-03-28\", \"title\": \"پارٹی\"}}\n"}
+{"id": "D1-040-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-10-31\", \"title\": \"کل پارٹی ہوئی تھی\"}}\n"}
+{"id": "D1-045-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-03-25\", \"title\": \"Meeting\"}}\n"}
+{"id": "A0-000-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Fatima\",\n    \"amount\": 250000\n  }\n}\n"}
+{"id": "A0-008-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 1025000}}\n"}
+{"id": "A0-011-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Imran\", \"amount\": 1475000}}\n"}
+{"id": "T0-000-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-04\", \"time\": \"08:45\", \"text\": \"class ki yaad dila dena\"}}\n"}
+{"id": "T0-004-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-30\", \"time\": \"14:15\", \"text\": \"اپائنٹمنٹ\"}}\n"}
+{"id": "T0-012-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-22\", \"time\": \"13:30\", \"text\": \"मीटिंग\"}}\n"}
+{"id": "A4-008-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 80000}}\n"}
+{"id": "A4-015-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Imran\", \"amount\": 150000}}\n"}
+{"id": "A4-024-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 30000000}}\n"}
+{"id": "A4-030-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 100000}}\n"}
+{"id": "A1-009-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"کرکٹ میچ\", \"count\": 99}}\n"}
+{"id": "A1-023-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"concert\", \"count\": 59}}\n"}
+{"id": "A1-025-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 51}}\n"}
+{"id": "A1-037-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"کنسرٹ\", \"count\": 40}}\n"}
+{"id": "A1-041-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"کنسرٹ\", \"count\": 48}}\n"}
+{"id": "T2-014-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-21\", \"time\": \"08:00\", \"text\": \"फ़्लाइट की याद दिला देना\"}}\n"}
+{"id": "T2-029-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-27\", \"time\": \"08:30\", \"text\": \"کلاس\"}}\n"}
+{"id": "T2-046-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-06\", \"time\": \"15:00\", \"text\": \"मीटिंग\"}}\n"}
+{"id": "D1-006-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-19\", \"title\": \"لاہور گیا تھا\"}}\n"}
+{"id": "D1-006-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-16\", \"title\": \"लाहौर गया था\"}}\n"}
+{"id": "D1-007-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-05-03\", \"title\": \"Office\"}}\n"}
+{"id": "D1-010-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-06-02\", \"title\": \"Class\"}}\n"}
+{"id": "D1-014-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-09-05\", \"title\": \"Party\"}}\n"}
+{"id": "D1-015-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-01-21\", \"title\": \"پارٹی\"}}\n"}
+{"id": "D1-020-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-10-02\", \"title\": \"Meeting\"}}\n"}
+{"id": "D1-026-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-03-22\", \"title\": \"پرسوں میٹنگ\"}}\n"}
+{"id": "D1-032-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-01-01\", \"title\": \"Meeting\"}}\n"}
+{"id": "D1-039-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-14\", \"title\": \"Parso Class\"}}\n"}
+{"id": "D1-040-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-10-30\", \"title\": \"Party\"}}\n"}
+{"id": "T0-001-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-30\", \"time\": \"07:30\", \"text\": \"کلاس کل صبح 7:30 بجے ہے\"}}\n"}
+{"id": "T0-002-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-05\", \"time\": \"19:45\", \"text\": \"میٹنگ\"}}\n"}
+{"id": "T0-010-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-20\", \"time\": \"22:30\", \"text\": \"کلاس آج رات 10:30 بجے ہے\"}}\n"}
+{"id": "T0-014-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-27\", \"time\": \"18:45\", \"text\": \"میٹنگ\"}}\n"}
+{"id": "T0-021-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-08\", \"time\": \"06:45\", \"text\": \"فلائٹ ہے\"}}\n"}
+{"id": "A4-006-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 2000000}}\n"}
+{"id": "A4-012-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 600000}}\n"}
+{"id": "A4-028-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 1700000}}\n"}
+{"id": "A4-034-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عمران\", \"amount\": 40000000}}\n"}
+{"id": "A4-036-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 900000}}\n"}
+{"id": "A1-007-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"show\", \"count\": 45}}\n"}
+{"id": "A1-019-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"کنسرٹ\", \"count\": 28}}\n"}
+{"id": "A1-031-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 4}}\n"}
+{"id": "A1-038-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"فاطمہ\", \"amount\": 25000}}\n"}
+{"id": "A1-039-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"کنسرٹ\", \"count\": 80}}\n"}
+{"id": "T2-000-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-12\", \"time\": \"23:30\", \"text\": \"क्लास की याद दिला देना\"}}\n"}
+{"id": "T2-012-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-05\", \"time\": \"13:00\", \"text\": \"اپائنٹمنٹ\"}}\n"}
+{"id": "T2-018-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-17\", \"time\": \"11:00\", \"text\": \"क्लास की याद दिला देना\"}}\n"}
+{"id": "T2-029-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-28\", \"time\": \"20:30\", \"text\": \"कल रात साढ़े आठ बजे क्लास की याद दिला देना\"}}\n"}
+{"id": "D1-003-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-03-02\", \"title\": \"Parso Class\"}}\n"}
+{"id": "D1-014-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-09-04\", \"title\": \"पार्टी\"}}\n"}
+{"id": "D1-019-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-07\", \"title\": \"Parson Party\"}}\n"}
+{"id": "D1-023-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-07-13\", \"title\": \"Parson Class\"}}\n"}
+{"id": "D1-026-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-03-24\", \"title\": \"मीटिंग\"}}\n"}
+{"id": "D1-028-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-24\", \"title\": \"Bank gaya tha\"}}\n"}
+{"id": "D1-035-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-03-29\", \"title\": \"पार्टी\"}}\n"}
+{"id": "T0-002-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-05\", \"time\": \"19:45\", \"text\": \"मीटिंग आज शाम 7:45 बजे है\"}}\n"}
+{"id": "T0-004-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-30\", \"time\": \"14:15\", \"text\": \"अपॉइंटमेंट\"}}\n"}
+{"id": "T0-009-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-05\", \"time\": \"10:45\", \"text\": \"فلائٹ کل صبح 10:45 بجے ہے\"}}\n"}
+{"id": "T0-010-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-20\", \"time\": \"22:30\", \"text\": \"क्लास आज रात 10:30 बजे है\"}}\n"}
+{"id": "T0-011-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-11\", \"time\": \"09:15\", \"text\": \"کلاس ہے\"}}\n"}
+{"id": "T0-014-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-27\", \"time\": \"18:45\", \"text\": \"मीटिंग कल शाम 6:45 बजे है\"}}\n"}
+{"id": "T0-016-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-15\", \"time\": \"21:45\", \"text\": \"meeting\"}}\n"}
+{"id": "T0-022-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-14\", \"time\": \"18:30\", \"text\": \"Meeting\"}}\n"}
+{"id": "T0-023-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-09\", \"time\": \"07:45\", \"text\": \"کلاس ہے\"}}\n"}
+{"id": "T0-024-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-04\", \"time\": \"11:30\", \"text\": \"class ki yaad dila dena\"}}\n"}
+{"id": "A4-004-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Hamza\", \"amount\": 150000}}\n"}
+{"id": "A4-020-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"علی\", \"amount\": 1800000}}\n"}
+{"id": "A4-028-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 50000000}}\n"}
+{"id": "A4-038-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 1200000}}\n"}
+{"id": "A1-001-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 1}}\n"}
+{"id": "A1-003-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 13}}\n"}
+{"id": "A1-017-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"satattar\", \"count\": 7}}\n"}
+{"id": "T2-004-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-29\", \"time\": \"10:00\", \"text\": \"अपॉइंटमेंट\"}}\n"}
+{"id": "T2-006-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-26\", \"time\": \"15:00\", \"text\": \"मीटिंग है\"}}\n"}
+{"id": "T2-023-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-20\", \"time\": \"07:30\", \"text\": \"मीटिंग\"}}\n"}
+{"id": "D1-004-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-06-10\", \"title\": \"ڈاکٹر کے پاس گیا تھا\"}}\n"}
+{"id": "D1-015-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-01-22\", \"title\": \"पार्टी\"}}\n"}
+{"id": "D1-033-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-11-14\", \"title\": \"ڈاکٹر کے پاس جانا\"}}\n"}
+{"id": "T0-001-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-01\", \"time\": \"07:30\", \"text\": \"क्लास कल सुबह 7:30 बजे है\"}}\n"}
+{"id": "T0-005-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-05\", \"time\": \"13:30\", \"text\": \"اپائنٹمنٹ\"}}\n"}
+{"id": "T0-015-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-31\", \"time\": \"15:30\", \"text\": \"میٹنگ ہے\"}}\n"}
+{"id": "A4-020-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 1800000}}\n"}
+{"id": "A4-040-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 100000}}\n"}
+{"id": "A1-020-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 78000}}\n"}
+{"id": "A1-037-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 40}}\n"}
+{"id": "T2-006-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-26\", \"time\": \"12:30\", \"text\": \"میٹنگ ہے\"}}\n"}
+{"id": "T2-010-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-12\", \"time\": \"18:30\", \"text\": \"کلاس ہے\"}}\n"}
+{"id": "T2-012-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-06\", \"time\": \"13:00\", \"text\": \"अपॉइंटमेंट\"}}\n"}
+{"id": "T2-019-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-26\", \"time\": \"13:00\", \"text\": \"کلاس ہے\"}}\n"}
+{"id": "T2-026-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-23\", \"time\": \"13:00\", \"text\": \"فلائٹ ہے\"}}\n"}
+{"id": "T2-028-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-02\", \"time\": \"20:00\", \"text\": \"کلاس آج شام پونے آٹھ بجے ہے\"}}\n"}
+{"id": "T2-028-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-02\", \"time\": \"19:30\", \"text\": \"क्लास आज शाम पौने आठ बजे है\"}}\n"}
+{"id": "T2-041-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-27\", \"time\": \"15:00\", \"text\": \"क्लास है\"}}\n"}
+{"id": "T2-048-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-28\", \"time\": \"14:30\", \"text\": \"فلائٹ کل دوپہر ڈھائی بجے ہے\"}}\n"}
+{"id": "T2-048-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-29\", \"time\": \"14:30\", \"text\": \"फ़्लाइट कल दोपहर ढाई बजे है\"}}\n"}
+{"id": "D1-004-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-06-10\", \"title\": \"Doctor visit\"}}\n"}
+{"id": "D1-017-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-08-06\", \"title\": \"Meeting\"}}\n"}
+{"id": "D1-033-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-11-14\", \"title\": \"डॉक्टर के पास जाना\"}}\n"}
+{"id": "D1-036-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-31\", \"title\": \"Office\"}}\n"}
+{"id": "D1-038-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-11-18\", \"title\": \"پرسوں میٹنگ\"}}\n"}
+{"id": "D1-040-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-10-31\", \"title\": \"Party\"}}\n"}
+{"id": "D1-045-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-03-25\", \"title\": \"Meeting\"}}\n"}
+{"id": "A0-003-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 250000}}\n"}
+{"id": "A0-009-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سمیر\", \"amount\": 1450000}}\n"}
+{"id": "A0-010-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سمیر\", \"amount\": 12500000}}\n"}
+{"id": "A0-013-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 250000}}\n"}
+{"id": "T0-007-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-01\", \"time\": \"20:45\", \"text\": \"فلائٹ ہے\"}}\n"}
+{"id": "T0-011-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-12\", \"time\": \"09:15\", \"text\": \"क्लास है\"}}\n"}
+{"id": "T0-015-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-01\", \"time\": \"15:30\", \"text\": \"मीटिंग है\"}}\n"}
+{"id": "T0-020-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-12\", \"time\": \"14:30\", \"text\": \"فلائٹ ہے\"}}\n"}
+{"id": "T0-021-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-08\", \"time\": \"06:45\", \"text\": \"फ़्लाइट है\"}}\n"}
+{"id": "T0-023-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-10\", \"time\": \"07:45\", \"text\": \"क्लास है\"}}\n"}
+{"id": "A4-006-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Imran\", \"amount\": 150000}}\n"}
+{"id": "A4-041-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 70000000}}\n"}
+{"id": "A1-005-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"کرکٹ میچ\", \"count\": 2}}\n"}
+{"id": "A1-006-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 66000}}\n"}
+{"id": "A1-013-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"concert\", \"count\": 19}}\n"}
+{"id": "A1-019-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 84}}\n"}
+{"id": "A1-022-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"علی\", \"amount\": 11700}}\n"}
+{"id": "A1-033-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"Show\", \"count\": 1}}\n"}
+{"id": "A1-041-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 8}}\n"}
+{"id": "A1-045-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"کرکٹ میچ\", \"count\": 8}}\n"}
+{"id": "T2-007-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-12\", \"time\": \"19:00\", \"text\": \"میٹنگ ہے\"}}\n"}
+{"id": "T2-010-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-12\", \"time\": \"18:30\", \"text\": \"क्लास है\"}}\n"}
+{"id": "T2-019-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-26\", \"time\": \"13:00\", \"text\": \"क्लास है\"}}\n"}
+{"id": "T2-020-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-13\", \"time\": \"14:30\", \"text\": \"فلائٹ آج دوپہر ڈھائی بجے ہے\"}}\n"}
+{"id": "T2-020-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-13\", \"time\": \"15:00\", \"text\": \"फ़्लाइट आज दोपहर ढाई बजे है\"}}\n"}
+{"id": "T2-031-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-29\", \"time\": \"06:30\", \"text\": \"میٹنگ ہے\"}}\n"}
+{"id": "T2-032-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-10\", \"time\": \"11:00\", \"text\": \"کلاس ہے\"}}\n"}
+{"id": "T2-033-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-11\", \"time\": \"13:00\", \"text\": \"کلاس آج دوپہر ڈیڑھ بجے ہے\"}}\n"}
+{"id": "T2-040-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-26\", \"time\": \"15:00\", \"text\": \"Class\"}}\n"}
+{"id": "T2-041-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-26\", \"time\": \"14:30\", \"text\": \"کلاس ہے\"}}\n"}
+{"id": "T2-047-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-18\", \"time\": \"15:00\", \"text\": \"Class ki yaad dila dena\"}}\n"}
+{"id": "D1-005-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-11-19\", \"title\": \"Office\"}}\n"}
+{"id": "D1-010-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-06-04\", \"title\": \"Parson Class\"}}\n"}
+{"id": "D1-014-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-09-06\", \"title\": \"Parson Party\"}}\n"}
+{"id": "D1-015-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-01-20\", \"title\": \"Parson Party\"}}\n"}
+{"id": "D1-035-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-03-27\", \"title\": \"Parsoon Party\"}}\n"}
+{"id": "D1-038-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-11-17\", \"title\": \"Meeting\"}}\n"}
+{"id": "A0-003-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"علی\", \"amount\": 250000}}\n"}
+{"id": "A0-004-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 250000}}\n"}
+{"id": "A0-006-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 85000000}}\n"}
+{"id": "A0-013-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عمران\", \"amount\": 250000}}\n"}
+{"id": "T0-003-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-11\", \"time\": \"19:30\", \"text\": \"اپائنٹمنٹ ہے\"}}\n"}
+{"id": "T0-005-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-06\", \"time\": \"13:30\", \"text\": \"अपॉइंटमेंट\"}}\n"}
+{"id": "T0-006-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-29\", \"time\": \"14:30\", \"text\": \"فلائٹ ہے\"}}\n"}
+{"id": "T0-009-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-06\", \"time\": \"10:45\", \"text\": \"फ़्लाइट कल सुबह 10:45 बजे है\"}}\n"}
+{"id": "T0-010-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-20\", \"time\": \"22:30\", \"text\": \"class\"}}\n"}
+{"id": "T0-012-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-22\", \"time\": \"13:30\", \"text\": \"Meeting\"}}\n"}
+{"id": "T0-013-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-08\", \"time\": \"14:30\", \"text\": \"میٹنگ ہے\"}}\n"}
+{"id": "T0-017-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-08\", \"time\": \"08:30\", \"text\": \"اپائنٹمنٹ ہے\"}}\n"}
+{"id": "T0-019-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-04\", \"time\": \"13:30\", \"text\": \"فلائٹ کل دوپہر 1:30 بجے ہے\"}}\n"}
+{"id": "A4-005-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"زینب\", \"amount\": 170000}}\n"}
+{"id": "A4-016-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 150000}}\n"}
+{"id": "A4-024-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 3000000}}\n"}
+{"id": "A4-034-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 40000000}}\n"}
+{"id": "A4-040-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 150000}}\n"}
+{"id": "A1-015-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 1}}\n"}
+{"id": "A1-021-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"Ikahattar\", \"count\": 1}}\n"}
+{"id": "A1-029-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"unchas\", \"count\": 1}}\n"}
+{"id": "A1-036-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 4000}}\n"}
+{"id": "T2-002-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-14\", \"time\": \"10:00\", \"text\": \"میٹنگ ہے\"}}\n"}
+{"id": "T2-007-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-12\", \"time\": \"19:30\", \"text\": \"मीटिंग है\"}}\n"}
+{"id": "T2-011-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-15\", \"time\": \"12:30\", \"text\": \"کلاس آج دوپہر سوا بارہ بجے ہے\"}}\n"}
+{"id": "T2-013-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-15\", \"time\": \"14:30\", \"text\": \"Meeting\"}}\n"}
+{"id": "T2-016-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-23\", \"time\": \"18:00\", \"text\": \"Class ki yaad dila dena\"}}\n"}
+{"id": "T2-018-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-17\", \"time\": \"09:11\", \"text\": \"Class\"}}\n"}
+{"id": "T2-022-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-16\", \"time\": \"20:00\", \"text\": \"Class ki yaad dila dena\"}}\n"}
+{"id": "T2-025-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-16\", \"time\": \"15:00\", \"text\": \"کلاس ہے\"}}\n"}
+{"id": "T2-026-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-24\", \"time\": \"13:00\", \"text\": \"फ़्लाइट है\"}}\n"}
+{"id": "T2-033-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-11\", \"time\": \"13:00\", \"text\": \"क्लास आज दोपहर डेढ़ बजे है\"}}\n"}
+{"id": "T2-035-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-31\", \"time\": \"06:00\", \"text\": \"میٹنگ آج صبح پونے چھ بجے ہے\"}}\n"}
+{"id": "T2-037-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-06\", \"time\": \"06:00\", \"text\": \"فلائٹ ہے\"}}\n"}
+{"id": "T2-043-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-05\", \"time\": \"16:30\", \"text\": \"میٹنگ\"}}\n"}
+{"id": "T2-045-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-21\", \"time\": \"17:30\", \"text\": \"کلاس ہے\"}}\n"}
+{"id": "D1-007-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-05-01\", \"title\": \"Office\"}}\n"}
+{"id": "D1-011-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-06-15\", \"title\": \"ڈاکٹر کے پاس جانا\"}}\n"}
+{"id": "D1-020-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-10-02\", \"title\": \"Meeting\"}}\n"}
+{"id": "D1-022-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-10\", \"title\": \"Lahore trip\"}}\n"}
+{"id": "D1-026-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-03-22\", \"title\": \"Parso meeting\"}}\n"}
+{"id": "D1-032-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-01-01\", \"title\": \"Meeting\"}}\n"}
+{"id": "D1-042-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-01-30\", \"title\": \"ڈاکٹر کے پاس گیا تھا\"}}\n"}
+{"id": "A0-002-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 95000000}}\n"}
+{"id": "A0-005-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 250000}}\n"}
+{"id": "A0-005-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 250000}}\n"}
+{"id": "A0-012-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 1375000}}\n"}
+{"id": "A0-020-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 150000}}\n"}
+{"id": "A0-023-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 1075000}}\n"}
+{"id": "T0-003-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-12\", \"time\": \"19:30\", \"text\": \"अपॉइंटमेंट है\"}}\n"}
+{"id": "T0-007-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-01\", \"time\": \"20:45\", \"text\": \"फ़्लाइट है\"}}\n"}
+{"id": "T0-013-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-08\", \"time\": \"14:30\", \"text\": \"मीटिंग है\"}}\n"}
+{"id": "T0-020-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-13\", \"time\": \"14:30\", \"text\": \"फ़्लाइट है\"}}\n"}
+{"id": "A4-005-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 150000}}\n"}
+{"id": "A4-010-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 150000}}\n"}
+{"id": "A4-036-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 87000}}\n"}
+{"id": "A4-037-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 15000000}}\n"}
+{"id": "A1-012-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"علی\", \"amount\": 1000}}\n"}
+{"id": "A1-020-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Hamza\", \"amount\": 1000}}\n"}
+{"id": "A1-024-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 70000}}\n"}
+{"id": "A1-030-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"کبیر\", \"amount\": 24000}}\n"}
+{"id": "A1-039-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 2}}\n"}
+{"id": "A1-045-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"क्रिकेट मैच\", \"count\": 60}}\n"}
+{"id": "A1-046-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"فاطمہ\", \"amount\": 4000}}\n"}
+{"id": "A1-048-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 64000}}\n"}
+{"id": "A1-049-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"sentees log hain\", \"count\": 1}}\n"}
+{"id": "T2-011-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-15\", \"time\": \"12:00\", \"text\": \"क्लास आज दोपहर सवा बारह बजे है\"}}\n"}
+{"id": "T2-021-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-24\", \"time\": \"12:00\", \"text\": \"کلاس ہے\"}}\n"}
+{"id": "T2-024-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-27\", \"time\": \"09:30\", \"text\": \"میٹنگ آج صبح ساڑھے نو بجے ہے\"}}\n"}
+{"id": "T2-025-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-17\", \"time\": \"15:00\", \"text\": \"क्लास है\"}}\n"}
+{"id": "T2-027-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-26\", \"time\": \"14:30\", \"text\": \"Flight ki yaad dila dena\"}}\n"}
+{"id": "T2-030-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-23\", \"time\": \"15:00\", \"text\": \"فلائٹ ہے\"}}\n"}
+{"id": "T2-031-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-30\", \"time\": \"06:30\", \"text\": \"मीटिंग है\"}}\n"}
+{"id": "T2-034-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-20\", \"time\": \"14:30\", \"text\": \"अपॉइंटमेंट है\"}}\n"}
+{"id": "T2-038-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-18\", \"time\": \"06:30\", \"text\": \"فلائٹ ہے\"}}\n"}
+{"id": "T2-043-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-05\", \"time\": \"16:30\", \"text\": \"मीटिंग आज शाम साढ़े चार बजे है\"}}\n"}
+{"id": "T2-044-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-14\", \"time\": \"12:00\", \"text\": \"کلاس ہے\"}}\n"}
+{"id": "T2-045-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-21\", \"time\": \"17:30\", \"text\": \"क्लास है\"}}\n"}
+{"id": "D1-002-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-15\", \"title\": \"ڈاکٹر کے پاس گیا تھا\"}}\n"}
+{"id": "D1-011-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-06-16\", \"title\": \"डॉक्टर के पास जाना\"}}\n"}
+{"id": "D1-030-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-05-01\", \"title\": \"Parson office gaya tha\"}}\n"}
+{"id": "D1-042-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-01-31\", \"title\": \"डॉक्टर के पास गया था\"}}\n"}
+{"id": "A0-004-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 250000}}\n"}
+{"id": "A0-009-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 1450000}}\n"}
+{"id": "A0-020-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سمیر\", \"amount\": 150000}}\n"}
+{"id": "A0-021-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"حمزہ\", \"amount\": 250000}}\n"}
+{"id": "A0-021-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 250000}}\n"}
+{"id": "A0-022-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 125000}}\n"}
+{"id": "A0-023-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"کبیر\", \"amount\": 1075000}}\n"}
+{"id": "A0-024-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عائشہ\", \"amount\": 85000000}}\n"}
+{"id": "T0-004-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-30\", \"time\": \"14:15\", \"text\": \"appointment\"}}\n"}
+{"id": "T0-006-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-29\", \"time\": \"14:30\", \"text\": \"फ़्लाइट है\"}}\n"}
+{"id": "T0-008-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-01\", \"time\": \"05:30\", \"text\": \"اپائنٹمنٹ\"}}\n"}
+{"id": "T0-017-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-08\", \"time\": \"08:30\", \"text\": \"अपॉइंटमेंट है\"}}\n"}
+{"id": "T0-018-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-30\", \"time\": \"22:15\", \"text\": \"اپائنٹمنٹ کل رات 10:15 بجے ہے\"}}\n"}
+{"id": "T0-019-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-05\", \"time\": \"13:30\", \"text\": \"फ़्लाइट कल दोपहर 1:30 बजे है\"}}\n"}
+{"id": "A4-010-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 100000}}\n"}
+{"id": "A4-012-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 350000}}\n"}
+{"id": "A4-016-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"کبیر\", \"amount\": 150000}}\n"}
+{"id": "A4-031-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سارہ\", \"amount\": 60000000}}\n"}
+{"id": "A4-033-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 150000}}\n"}
+{"id": "A4-041-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 7000000}}\n"}
+{"id": "A4-044-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 800000}}\n"}
+{"id": "A4-046-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 15000000}}\n"}
+{"id": "A1-005-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"क्रिकेट मैच\", \"count\": 2}}\n"}
+{"id": "A1-023-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"Pachanwe\", \"count\": 1}}\n"}
+{"id": "A1-025-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"Unanchas\", \"count\": 1}}\n"}
+{"id": "A1-036-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 4000}}\n"}
+{"id": "A1-038-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 78000}}\n"}
+{"id": "A1-047-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"Saintalees\", \"count\": 1}}\n"}
+{"id": "T2-002-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-14\", \"time\": \"10:00\", \"text\": \"मीटिंग है\"}}\n"}
+{"id": "T2-014-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-21\", \"time\": \"05:00\", \"text\": \"Flight ki yaad dila dena\"}}\n"}
+{"id": "T2-015-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-11\", \"time\": \"06:30\", \"text\": \"میٹنگ ہے\"}}\n"}
+{"id": "T2-021-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-24\", \"time\": \"14:00\", \"text\": \"क्लास है\"}}\n"}
+{"id": "T2-029-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-28\", \"time\": \"20:00\", \"text\": \"Class\"}}\n"}
+{"id": "T2-032-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-11\", \"time\": \"11:00\", \"text\": \"क्लास है\"}}\n"}
+{"id": "T2-034-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-19\", \"time\": \"14:30\", \"text\": \"اپائنٹمنٹ ہے\"}}\n"}
+{"id": "T2-035-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-31\", \"time\": \"06:30\", \"text\": \"मीटिंग आज सुबह पौने छह बजे है\"}}\n"}
+{"id": "T2-049-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-21\", \"time\": \"12:00\", \"text\": \"فلائٹ کل صبح پونے بارہ بجے ہے\"}}\n"}
+{"id": "D1-002-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-18\", \"title\": \"Doctor visit\"}}\n"}
+{"id": "A0-018-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 550000}}\n"}
+{"id": "A0-019-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 1350000}}\n"}
+{"id": "A0-022-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 125000}}\n"}
+{"id": "A0-024-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 850000000}}\n"}
+{"id": "T0-001-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-01\", \"time\": \"07:30\", \"text\": \"class kal subha 7:30 baje hai\"}}\n"}
+{"id": "T0-002-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-05\", \"time\": \"19:45\", \"text\": \"meeting\"}}\n"}
+{"id": "T0-018-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-30\", \"time\": \"22:15\", \"text\": \"अपॉइंटमेंट\"}}\n"}
+{"id": "T0-021-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-08\", \"time\": \"06:45\", \"text\": \"flight hai\"}}\n"}
+{"id": "A4-000-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عائشہ\", \"amount\": 200000}}\n"}
+{"id": "A4-024-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 1000000}}\n"}
+{"id": "A4-034-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Imran\", \"amount\": 4000000}}\n"}
+{"id": "A4-037-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 25000000}}\n"}
+{"id": "A4-038-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 120000}}\n"}
+{"id": "A4-039-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عائشہ\", \"amount\": 170000000}}\n"}
+{"id": "A4-045-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"علی\", \"amount\": 500000}}\n"}
+{"id": "A4-047-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"حمزہ\", \"amount\": 70000000}}\n"}
+{"id": "A1-002-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"زینب\", \"amount\": 11700}}\n"}
+{"id": "A1-008-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"زینب\", \"amount\": 33000}}\n"}
+{"id": "A1-009-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"क्रिकेट मैच\", \"count\": 99}}\n"}
+{"id": "A1-012-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 77000}}\n"}
+{"id": "A1-034-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"زینب\", \"amount\": 80000}}\n"}
+{"id": "T2-000-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-12\", \"time\": \"21:00\", \"text\": \"Class ki yaad\"}}\n"}
+{"id": "T2-008-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-16\", \"time\": \"21:30\", \"text\": \"اپائنٹمنٹ ہے\"}}\n"}
+{"id": "T2-009-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-14\", \"time\": \"17:00\", \"text\": \"Class\"}}\n"}
+{"id": "T2-017-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-12\", \"time\": \"11:30\", \"text\": \"کلاس آج صبح ساڑھے گیارہ بجے ہے\"}}\n"}
+{"id": "T2-023-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-20\", \"time\": \"07:00\", \"text\": \"Meeting\"}}\n"}
+{"id": "T2-024-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-27\", \"time\": \"09:30\", \"text\": \"मीटिंग आज सुबह साढ़े नौ बजे है\"}}\n"}
+{"id": "T2-030-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-23\", \"time\": \"15:00\", \"text\": \"फ़्लाइट है\"}}\n"}
+{"id": "T2-037-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-07\", \"time\": \"06:00\", \"text\": \"फ़्लाइट है\"}}\n"}
+{"id": "T2-039-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-23\", \"time\": \"06:00\", \"text\": \"اپائنٹمنٹ آج صبح سوا چھ بجے ہے\"}}\n"}
+{"id": "T2-044-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-15\", \"time\": \"11:30\", \"text\": \"क्लास है\"}}\n"}
+{"id": "D1-006-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-18\", \"title\": \"Lahore gaya tha\"}}\n"}
+{"id": "A0-006-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سارہ\", \"amount\": 850000000}}\n"}
+{"id": "A0-012-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سمیر\", \"amount\": 1375000}}\n"}
+{"id": "A0-016-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"زینب\", \"amount\": 12500000}}\n"}
+{"id": "A0-016-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 12500000}}\n"}
+{"id": "A0-018-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سارہ\", \"amount\": 550000}}\n"}
+{"id": "T0-007-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-01\", \"time\": \"20:45\", \"text\": \"flight hai\"}}\n"}
+{"id": "T0-008-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-01\", \"time\": \"05:30\", \"text\": \"अपॉइंटमेंट\"}}\n"}
+{"id": "T0-009-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-06\", \"time\": \"10:45\", \"text\": \"Flight kal subha 10:45 baje hai\"}}\n"}
+{"id": "T0-011-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-12\", \"time\": \"09:15\", \"text\": \"class hai\"}}\n"}
+{"id": "A4-000-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 150000}}\n"}
+{"id": "A4-020-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 100000}}\n"}
+{"id": "A4-046-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 25000000}}\n"}
+{"id": "A4-048-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 1700000}}\n"}
+{"id": "A1-008-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 33000}}\n"}
+{"id": "A1-013-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"concert\", \"count\": 2}}\n"}
+{"id": "A1-014-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 40600}}\n"}
+{"id": "A1-018-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عمران\", \"amount\": 60000}}\n"}
+{"id": "A1-034-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 186000}}\n"}
+{"id": "A1-038-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Fatima\", \"amount\": 1000}}\n"}
+{"id": "T2-003-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-14\", \"time\": \"05:30\", \"text\": \"فلائٹ کل صبح ساڑھے پانچ بجے ہے\"}}\n"}
+{"id": "T2-004-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-29\", \"time\": \"09:00\", \"text\": \"appointment\"}}\n"}
+{"id": "T2-005-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-24\", \"time\": \"13:00\", \"text\": \"اپائنٹمنٹ\"}}\n"}
+{"id": "T2-008-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-17\", \"time\": \"21:30\", \"text\": \"अपॉइंटमेंट है\"}}\n"}
+{"id": "T2-015-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-12\", \"time\": \"06:30\", \"text\": \"मीटिंग है\"}}\n"}
+{"id": "T2-038-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-18\", \"time\": \"06:30\", \"text\": \"फ़्लाइट है\"}}\n"}
+{"id": "T2-042-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-07\", \"time\": \"00:00\", \"text\": \"اپائنٹمنٹ کل رات پونے بارہ بجے ہے\"}}\n"}
+{"id": "T2-046-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-06\", \"time\": \"15:00\", \"text\": \"Meeting\"}}\n"}
+{"id": "D1-001-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-04-17\", \"title\": \"ملاقات سمیر سے\"}}\n"}
+{"id": "D1-033-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-11-14\", \"title\": \"Doctor ke paas jaana\"}}\n"}
+{"id": "D1-038-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-11-18\", \"title\": \"Parson meeting\"}}\n"}
+{"id": "D1-049-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-03-23\", \"title\": \"ملاقات حمزہ\"}}\n"}
+{"id": "A0-010-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 12500000}}\n"}
+{"id": "A0-014-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1650000}}\n"}
+{"id": "A0-021-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Hamza\", \"amount\": 250000}}\n"}
+{"id": "T0-014-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-27\", \"time\": \"18:45\", \"text\": \"meeting kal shaam 6:45 bajay hai\"}}\n"}
+{"id": "T0-023-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-10\", \"time\": \"07:45\", \"text\": \"class hai\"}}\n"}
+{"id": "A4-001-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 9000000}}\n"}
+{"id": "A4-001-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 90000000}}\n"}
+{"id": "A4-007-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 800000}}\n"}
+{"id": "A4-009-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 90000000}}\n"}
+{"id": "A4-009-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 90000000}}\n"}
+{"id": "A4-013-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 6000000}}\n"}
+{"id": "A4-013-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 60000000}}\n"}
+{"id": "A4-044-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 800000}}\n"}
+{"id": "A4-045-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 500000}}\n"}
+{"id": "A1-006-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Zainab\",\n    \"amount\": 11000\n  }\n}\n"}
+{"id": "A1-014-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 40000}}\n"}
+{"id": "A1-016-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 11700}}\n"}
+{"id": "A1-022-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 77000}}\n"}
+{"id": "A1-030-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 44000}}\n"}
+{"id": "A1-032-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"فاطمہ\", \"amount\": 70000}}\n"}
+{"id": "T2-001-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-27\", \"time\": \"21:30\", \"text\": \"اپائنٹمنٹ کل رات ساڑھے نو بجے ہے\"}}\n"}
+{"id": "T2-005-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-24\", \"time\": \"13:00\", \"text\": \"अपॉइंटमेंट\"}}\n"}
+{"id": "T2-006-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-26\", \"time\": \"13:30\", \"text\": \"meeting hai\"}}\n"}
+{"id": "T2-012-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-06\", \"time\": \"15:00\", \"text\": \"appointment\"}}\n"}
+{"id": "T2-019-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-26\", \"time\": \"15:00\", \"text\": \"class hai\"}}\n"}
+{"id": "T2-026-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-24\", \"time\": \"15:00\", \"text\": \"Flight hai\"}}\n"}
+{"id": "T2-039-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-23\", \"time\": \"06:00\", \"text\": \"अपॉइंटमेंट आज सुबह सवा छह बजे है\"}}\n"}
+{"id": "T2-042-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-07\", \"time\": \"23:30\", \"text\": \"अपॉइंटमेंट कल रात पौने बारह बजे है\"}}\n"}
+{"id": "T2-049-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-22\", \"time\": \"11:00\", \"text\": \"फ़्लाइट कल सुबह पौने बारह बजे है\"}}\n"}
+{"id": "D1-001-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-04-17\", \"title\": \"समीर से मुलाक़ात\"}}\n"}
+{"id": "D1-021-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-03-30\", \"title\": \"عائشہ سے ملاقات\"}}\n"}
+{"id": "D1-021-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-03-30\", \"title\": \"मुलाक़ात आयशा से\"}}\n"}
+{"id": "D1-025-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-04-28\", \"title\": \"ملاقات زینب\"}}\n"}
+{"id": "D1-037-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-12-01\", \"title\": \"ملاقات بلال سے\"}}\n"}
+{"id": "A0-003-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 250000}}\n"}
+{"id": "A0-004-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 250000}}\n"}
+{"id": "A0-019-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 1350000}}\n"}
+{"id": "T0-006-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-29\", \"time\": \"14:30\", \"text\": \"flight hai\"}}\n"}
+{"id": "T0-020-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-13\", \"time\": \"14:30\", \"text\": \"Flight hai\"}}\n"}
+{"id": "A4-011-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 80000000}}\n"}
+{"id": "A4-014-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 400000000}}\n"}
+{"id": "A4-019-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"کبیر\", \"amount\": 30000000}}\n"}
+{"id": "A4-031-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 6000000}}\n"}
+{"id": "A4-032-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سارہ\", \"amount\": 500000}}\n"}
+{"id": "A4-033-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 250000}}\n"}
+{"id": "A4-039-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1700000}}\n"}
+{"id": "A4-040-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 100000}}\n"}
+{"id": "A4-042-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 8000000}}\n"}
+{"id": "A4-043-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 1000000}}\n"}
+{"id": "A4-048-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 270000000}}\n"}
+{"id": "A1-002-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 117000}}\n"}
+{"id": "A1-010-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"زینب\", \"amount\": 40000}}\n"}
+{"id": "A1-024-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 38000}}\n"}
+{"id": "A1-026-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"حمزہ\", \"amount\": 68000}}\n"}
+{"id": "A1-028-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 40600}}\n"}
+{"id": "T2-001-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-27\", \"time\": \"21:30\", \"text\": \"अपॉइंटमेंट कल रात साढ़े नौ बजे है\"}}\n"}
+{"id": "T2-010-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-12\", \"time\": \"19:00\", \"text\": \"class hai\"}}\n"}
+{"id": "T2-017-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-12\", \"time\": \"11:30\", \"text\": \"क्लास आज सुबह साढ़े ग्यारह बजे है\"}}\n"}
+{"id": "T2-020-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-13\", \"time\": \"14:30\", \"text\": \"Flight\"}}\n"}
+{"id": "T2-033-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-11\", \"time\": \"16:00\", \"text\": \"Class\"}}\n"}
+{"id": "T2-036-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-27\", \"time\": \"22:30\", \"text\": \"اپائنٹمنٹ ہے\"}}\n"}
+{"id": "T2-041-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-27\", \"time\": \"15:00\", \"text\": \"class hai\"}}\n"}
+{"id": "T2-048-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-28\", \"time\": \"14:30\", \"text\": \"Flight kal dopahar dhaai bajay hai\"}}\n"}
+{"id": "D1-004-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-06-10\", \"title\": \"Doctor visit\"}}\n"}
+{"id": "D1-009-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-09-13\", \"title\": \"کبیر سے ملاقات\"}}\n"}
+{"id": "D1-041-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-18\", \"title\": \"ملاقات علی سے\"}}\n"}
+{"id": "D1-049-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-03-23\", \"title\": \"मुलाक़ात हमज़ा से\"}}\n"}
+{"id": "A0-014-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عائشہ\", \"amount\": 1650000}}\n"}
+{"id": "A0-018-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sara\", \"amount\": 550000}}\n"}
+{"id": "T0-003-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-12\", \"time\": \"19:30\", \"text\": \"appointment hai\"}}\n"}
+{"id": "T0-005-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-06\", \"time\": \"13:30\", \"text\": \"appointment\"}}\n"}
+{"id": "T0-015-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-01\", \"time\": \"15:30\", \"text\": \"meeting hai\"}}\n"}
+{"id": "T0-019-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-04\", \"time\": \"13:30\", \"text\": \"Flight kal dopahar 1:30 baje hai\"}}\n"}
+{"id": "A4-005-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 100000}}\n"}
+{"id": "A4-011-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 800000000}}\n"}
+{"id": "A4-014-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 40000000}}\n"}
+{"id": "A4-016-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 100000}}\n"}
+{"id": "A4-018-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 80000000}}\n"}
+{"id": "A4-023-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سارہ\", \"amount\": 700000000}}\n"}
+{"id": "A4-023-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 70000000}}\n"}
+{"id": "A4-042-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 80000000}}\n"}
+{"id": "A1-001-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"unnasi\", \"count\": 1}}\n"}
+{"id": "A1-010-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 38000}}\n"}
+{"id": "A1-016-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 117000}}\n"}
+{"id": "A1-026-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 6800}}\n"}
+{"id": "A1-032-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 33000}}\n"}
+{"id": "T2-003-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-15\", \"time\": \"05:30\", \"text\": \"फ़्लाइट कल सुबह साढ़े पाँच बजे है\"}}\n"}
+{"id": "T2-028-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-02\", \"time\": \"18:00\", \"text\": \"Aj shaam paune aath bajay hai\"}}\n"}
+{"id": "T2-036-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-28\", \"time\": \"22:30\", \"text\": \"अपॉइंटमेंट है\"}}\n"}
+{"id": "D1-009-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-09-13\", \"title\": \"कबीर से मुलाक़ात\"}}\n"}
+{"id": "D1-011-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-06-14\", \"title\": \"Parson doctor ke paas jaunga\"}}\n"}
+{"id": "D1-025-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-04-28\", \"title\": \"मुलाक़ात ज़ैनब से\"}}\n"}
+{"id": "D1-029-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-17\", \"title\": \"ملاقات سمیر سے\"}}\n"}
+{"id": "D1-037-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-12-01\", \"title\": \"मुलाक़ात बिलाल से\"}}\n"}
+{"id": "D1-041-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-18\", \"title\": \"अली से मुलाक़ात\"}}\n"}
+{"id": "A0-002-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 95000000}}\n"}
+{"id": "A0-005-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 250000}}\n"}
+{"id": "A0-009-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sameer\", \"amount\": 1450000}}\n"}
+{"id": "A0-013-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Imran\", \"amount\": 250000}}\n"}
+{"id": "T0-013-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-08\", \"time\": \"14:30\", \"text\": \"meeting hai\"}}\n"}
+{"id": "T0-017-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-08\", \"time\": \"08:30\", \"text\": \"appointment hai\"}}\n"}
+{"id": "A4-007-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"کبیر\", \"amount\": 800000}}\n"}
+{"id": "A4-018-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"علی\", \"amount\": 85000000}}\n"}
+{"id": "A4-022-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 1100000}}\n"}
+{"id": "A4-029-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1400000}}\n"}
+{"id": "A4-032-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 500000}}\n"}
+{"id": "A4-043-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عمران\", \"amount\": 1000000}}\n"}
+{"id": "A4-047-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 70000000}}\n"}
+{"id": "A1-003-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"concert\", \"count\": 1}}\n"}
+{"id": "A1-027-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"show ki chiyasath\", \"count\": 1}}\n"}
+{"id": "A1-028-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عائشہ\", \"amount\": 60000}}\n"}
+{"id": "A1-048-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 66000}}\n"}
+{"id": "T2-007-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-12\", \"time\": \"17:00\", \"text\": \"meeting hai\"}}\n"}
+{"id": "T2-021-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-24\", \"time\": \"13:00\", \"text\": \"class hai\"}}\n"}
+{"id": "D1-024-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-02-11\", \"title\": \"ملاقات سارہ سے\"}}\n"}
+{"id": "D1-024-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-02-09\", \"title\": \"सारा से मुलाक़ात\"}}\n"}
+{"id": "D1-029-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-17\", \"title\": \"समीर से मुलाक़ात\"}}\n"}
+{"id": "D1-044-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-13\", \"title\": \"ملاقات فاطمہ سے\"}}\n"}
+{"id": "D1-047-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-07-19\", \"title\": \"ملاقات علی سے\"}}\n"}
+{"id": "D1-048-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-06-05\", \"title\": \"ملاقات عمران سے\"}}\n"}
+{"id": "D1-048-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-06-03\", \"title\": \"Meeting with Imran\"}}\n"}
+{"id": "A0-019-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 1350000}}\n"}
+{"id": "A0-022-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 125000}}\n"}
+{"id": "A0-023-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 1075000}}\n"}
+{"id": "A0-024-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ayesha\", \"amount\": 85000000}}\n"}
+{"id": "A4-017-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"کبیر\", \"amount\": 70000000}}\n"}
+{"id": "A4-017-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 70000000}}\n"}
+{"id": "A4-037-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 10000000}}\n"}
+{"id": "A1-004-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 50000}}\n"}
+{"id": "A1-018-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 8500}}\n"}
+{"id": "A1-031-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"concert\", \"count\": 4}}\n"}
+{"id": "A1-041-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"concert\", \"count\": 8}}\n"}
+{"id": "A1-046-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 44000}}\n"}
+{"id": "T2-025-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-17\", \"time\": \"15:00\", \"text\": \"class hai\"}}\n"}
+{"id": "T2-030-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-23\", \"time\": \"15:00\", \"text\": \"Flight hai\"}}\n"}
+{"id": "T2-031-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-30\", \"time\": \"09:00\", \"text\": \"meeting hai\"}}\n"}
+{"id": "T2-032-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-11\", \"time\": \"11:00\", \"text\": \"class hai\"}}\n"}
+{"id": "D1-000-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-09-26\", \"title\": \"ملاقات سمیر سے\"}}\n"}
+{"id": "D1-000-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-09-24\", \"title\": \"समीर से मुलाक़ात\"}}\n"}
+{"id": "D1-027-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-23\", \"title\": \"ملاقات بلال سے\"}}\n"}
+{"id": "D1-031-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-04-21\", \"title\": \"ملاقات عمران سے\"}}\n"}
+{"id": "D1-047-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-07-19\", \"title\": \"मुलाक़ात अली से\"}}\n"}
+{"id": "A0-006-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sara\", \"amount\": 85000000}}\n"}
+{"id": "T0-008-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-01\", \"time\": \"05:30\", \"text\": \"appointment kal subah 5:30 baje hai\"}}\n"}
+{"id": "T0-018-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-30\", \"time\": \"22:15\", \"text\": \"appointment kal raat 10:15 bajay hai\"}}\n"}
+{"id": "A4-010-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 150000}}\n"}
+{"id": "A4-019-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 3000000}}\n"}
+{"id": "A4-044-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 800000}}\n"}
+{"id": "A1-004-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 38000}}\n"}
+{"id": "A1-024-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 2000}}\n"}
+{"id": "A1-036-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 4000}}\n"}
+{"id": "A1-037-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"concert\", \"count\": 2}}\n"}
+{"id": "T2-002-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-14\", \"time\": \"05:10\", \"text\": \"meeting hai\"}}\n"}
+{"id": "T2-008-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-17\", \"time\": \"22:00\", \"text\": \"Appointment at Saray No Bajay\"}}\n"}
+{"id": "T2-024-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-27\", \"time\": \"09:00\", \"text\": \"Meeting\"}}\n"}
+{"id": "T2-034-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-20\", \"time\": \"15:00\", \"text\": \"appointment hai\"}}\n"}
+{"id": "T2-035-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-31\", \"time\": \"09:00\", \"text\": \"Meeting\"}}\n"}
+{"id": "T2-037-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-07\", \"time\": \"05:00\", \"text\": \"Flight hai\"}}\n"}
+{"id": "T2-038-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-18\", \"time\": \"06:00\", \"text\": \"Flight hai\"}}\n"}
+{"id": "T2-043-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-05\", \"time\": \"16:00\", \"text\": \"meeting aaj shaam sadhe char bajay hai\"}}\n"}
+{"id": "T2-044-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-15\", \"time\": \"05:00\", \"text\": \"Class hai\"}}\n"}
+{"id": "D1-002-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-16\", \"title\": \"Parson doctor ke paas gaya tha\"}}\n"}
+{"id": "D1-008-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-11\", \"title\": \"ملاقات فاطمہ سے\"}}\n"}
+{"id": "D1-012-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-22\", \"title\": \"ملاقات بلال سے\"}}\n"}
+{"id": "D1-016-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-06-25\", \"title\": \"کبیر سے ملاقات\"}}\n"}
+{"id": "D1-016-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-06-23\", \"title\": \"कबीर से मुलाक़ात\"}}\n"}
+{"id": "D1-031-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-04-21\", \"title\": \"मुलाक़ात इमरान से\"}}\n"}
+{"id": "D1-042-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-01-31\", \"title\": \"Parsoon doctor ke paas gaya tha\"}}\n"}
+{"id": "D1-043-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-09-10\", \"title\": \"ملاقات نیہا سے\"}}\n"}
+{"id": "D1-044-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-11\", \"title\": \"मुलाक़ात फ़ातिमा से\"}}\n"}
+{"id": "A0-010-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sameer\", \"amount\": 12500000}}\n"}
+{"id": "A0-012-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sameer\", \"amount\": 1375000}}\n"}
+{"id": "A0-020-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sameer\", \"amount\": 150000}}\n"}
+{"id": "A4-000-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ayesha\", \"amount\": 200000}}\n"}
+{"id": "A4-022-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 1100000}}\n"}
+{"id": "A4-029-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"عائشہ\", \"amount\": 1400000}}\n"}
+{"id": "A4-045-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 500000}}\n"}
+{"id": "A4-046-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 5000000}}\n"}
+{"id": "A4-048-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 5000000}}\n"}
+{"id": "A1-009-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 1}}\n"}
+{"id": "A1-012-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 1000}}\n"}
+{"id": "A1-022-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 1100}}\n"}
+{"id": "T2-011-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-15\", \"time\": \"12:00\", \"text\": \"Aaj dopehar sava baarah bajay hai\"}}\n"}
+{"id": "T2-017-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-12\", \"time\": \"11:00\", \"text\": \"Class\"}}\n"}
+{"id": "T2-042-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-07\", \"time\": \"21:00\", \"text\": \"appointment kal rat paune bara baje hai\"}}\n"}
+{"id": "T2-045-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-21\", \"time\": \"17:00\", \"text\": \"class hai\"}}\n"}
+{"id": "D1-012-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-20\", \"title\": \"बिलाल से मुलाक़ात\"}}\n"}
+{"id": "D1-027-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-24\", \"title\": \"मुलाक़ात बिलाल से\"}}\n"}
+{"id": "D1-043-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-09-10\", \"title\": \"नेहा से मुलाक़ात\"}}\n"}
+{"id": "A0-002-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 950000000}}\n"}
+{"id": "A0-014-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ayesha\", \"amount\": 1650000}}\n"}
+{"id": "A4-001-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 7500000}}\n"}
+{"id": "A4-009-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 10000000}}\n"}
+{"id": "A4-039-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ayesha\", \"amount\": 100000000}}\n"}
+{"id": "A4-047-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Hamza\", \"amount\": 70000000}}\n"}
+{"id": "A1-008-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 10000}}\n"}
+{"id": "A1-014-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 4000}}\n"}
+{"id": "A1-019-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"concert\", \"count\": 80}}\n"}
+{"id": "A1-034-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 1000}}\n"}
+{"id": "A1-039-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"concert\", \"count\": 6}}\n"}
+{"id": "T2-049-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-21\", \"time\": \"05:00\", \"text\": \"Flight kal subah paunay baara baje hai\"}}\n"}
+{"id": "D1-008-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-09\", \"title\": \"मुलाक़ात फ़ातिमा से\"}}\n"}
+{"id": "D1-046-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-15\", \"title\": \"ملاقات علی سے\"}}\n"}
+{"id": "D1-046-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-15\", \"title\": \"मुलाक़ात अली से\"}}\n"}
+{"id": "D1-049-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-03-23\", \"title\": \"Hamza se mulaqat\"}}\n"}
+{"id": "A0-016-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 12500000}}\n"}
+{"id": "A4-031-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sara\", \"amount\": 60000000}}\n"}
+{"id": "A4-033-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 100000}}\n"}
+{"id": "A1-002-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 1000}}\n"}
+{"id": "A1-018-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Imran\", \"amount\": 8000}}\n"}
+{"id": "A1-030-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 40000}}\n"}
+{"id": "T2-005-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-24\", \"time\": \"12:00\", \"text\": \"Appointment\"}}\n"}
+{"id": "T2-015-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-12\", \"time\": \"09:00\", \"text\": \"meeting hai\"}}\n"}
+{"id": "T2-039-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-23\", \"time\": \"07:00\", \"text\": \"Appointment at 7:00 AM\"}}\n"}
+{"id": "D1-001-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-04-17\", \"title\": \"Sameer se mulaqat\"}}\n"}
+{"id": "D1-018-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-26\", \"title\": \"ملاقات فاطمہ سے\"}}\n"}
+{"id": "D1-021-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-03-30\", \"title\": \"Ayesha se mulaqat\"}}\n"}
+{"id": "D1-034-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-11-04\", \"title\": \"मुलाक़ात आयशा से\"}}\n"}
+{"id": "D1-037-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-12-01\", \"title\": \"Bilal se mulaqat\"}}\n"}
+{"id": "D1-041-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-18\", \"title\": \"Ali se mulaqat\"}}\n"}
+{"id": "A4-032-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sara\", \"amount\": 500000}}\n"}
+{"id": "A1-016-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 1000}}\n"}
+{"id": "T2-003-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-15\", \"time\": \"05:30\", \"text\": \"Flight kal subha saadhe paanch baje hai\"}}\n"}
+{"id": "T2-036-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-28\", \"time\": \"02:00\", \"text\": \"appointment hai\"}}\n"}
+{"id": "D1-009-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-09-13\", \"title\": \"Kabir se mulaqat\"}}\n"}
+{"id": "D1-025-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-04-28\", \"title\": \"Zainab se mulaqat\"}}\n"}
+{"id": "D1-034-ur", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-11-04\", \"title\": \"عائشہ سے ملاقات\"}}\n"}
+{"id": "D1-047-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-07-19\", \"title\": \"Ali se mulaqat\"}}\n"}
+{"id": "A4-007-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 800000}}\n"}
+{"id": "A4-011-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 8000000}}\n"}
+{"id": "A4-013-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 30000000}}\n"}
+{"id": "A4-018-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 30000000}}\n"}
+{"id": "A4-019-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 3000000}}\n"}
+{"id": "A4-023-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sara\", \"amount\": 7000000}}\n"}
+{"id": "A4-042-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 8000000}}\n"}
+{"id": "A4-043-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Imran\", \"amount\": 100000}}\n"}
+{"id": "A1-032-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Fatima\", \"amount\": 500}}\n"}
+{"id": "A1-046-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Fatima\", \"amount\": 42000}}\n"}
+{"id": "A1-048-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 22000}}\n"}
+{"id": "T2-001-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-27\", \"time\": \"21:00\", \"text\": \"appointment kal raat saadhe nau bajay hai\"}}\n"}
+{"id": "D1-018-hi", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-24\", \"title\": \"मुलाक़ात फ़ातिमा से\"}}\n"}
+{"id": "D1-024-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-02-11\", \"title\": \"Sara se mulaqat\"}}\n"}
+{"id": "D1-048-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-06-05\", \"title\": \"Imran se mulaqat\"}}\n"}
+{"id": "A4-014-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 3400000}}\n"}
+{"id": "A4-022-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 1100000}}\n"}
+{"id": "A1-026-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Hamza\", \"amount\": 500}}\n"}
+{"id": "D1-029-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-17\", \"title\": \"Sameer se mulaqat\"}}\n"}
+{"id": "D1-031-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-04-20\", \"title\": \"Imran se mulaqat\"}}\n"}
+{"id": "D1-044-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-13\", \"title\": \"Mulaqat Fatima se\"}}\n"}
+{"id": "A1-004-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 3000}}\n"}
+{"id": "A1-005-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 1}}\n"}
+{"id": "A1-010-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 5000}}\n"}
+{"id": "A1-028-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ayesha\", \"amount\": 4000}}\n"}
+{"id": "A1-045-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 1}}\n"}
+{"id": "D1-043-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-09-09\", \"title\": \"Mulaqat Neha se\"}}\n"}
+{"id": "A4-017-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 70000000}}\n"}
+{"id": "A4-029-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ayesha\", \"amount\": 140000}}\n"}
+{"id": "D1-000-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-09-26\", \"title\": \"Sameer se mulaqat\"}}\n"}
+{"id": "D1-008-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-11\", \"title\": \"Mulaqat Fatima se\"}}\n"}
+{"id": "D1-012-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-22\", \"title\": \"Mulaqat Bilal se\"}}\n"}
+{"id": "D1-016-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-06-25\", \"title\": \"Kabir se mulaqat\"}}\n"}
+{"id": "D1-027-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-22\", \"title\": \"Mulaqat Bilal se\"}}\n"}
+{"id": "D1-046-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-14\", \"title\": \"Mulaqat Ali se hui thi\"}}\n"}
+{"id": "D1-018-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-25\", \"title\": \"Mulaqat Fatima se\"}}\n"}
+{"id": "D1-034-rom", "model": "Qwen/Qwen3.5-9B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-11-03\", \"title\": \"Mulaqat Ayesha se hui thi\"}}\n"}

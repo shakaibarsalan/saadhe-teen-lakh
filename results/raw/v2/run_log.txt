@@ -1,0 +1,19 @@
+large-traversaal/Alif-1.0-8B-Instruct	FAILED	utils_base.py", line 3126, in apply_chat_template
+    chat_template = self.get_chat_template(chat_template, tools)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/tokenization_utils_base.py", line 3364, in get_chat_template
+    raise ValueError(
+    ...<4 lines>...
+    )
+ValueError: Cannot use chat template functions because tokenizer.chat_template is not set and no template argument was passed! For information about writing templates and setting the tokenizer.chat_template attribute, please see the documentation at https://huggingface.co/docs/transformers/main/en/chat_templating
+
+Qwen/Qwen3.5-9B	fp16	884s
+google/gemma-4-12B-it	bf16	2716s
+google/gemma-4-E4B-it	bf16	1594s
+enstazao/Qalb-1.0-8B-Instruct	FAILED	utils_base.py", line 3126, in apply_chat_template
+    chat_template = self.get_chat_template(chat_template, tools)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/tokenization_utils_base.py", line 3364, in get_chat_template
+    raise ValueError(
+    ...<4 lines>...
+    )
+ValueError: Cannot use chat template functions because tokenizer.chat_template is not set and no template argument was passed! For information about writing templates and setting the tokenizer.chat_template attribute, please see the documentation at https://huggingface.co/docs/transformers/main/en/chat_templating
+
