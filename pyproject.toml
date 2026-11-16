@@ -1,0 +1,13 @@
+[project]
+name = "saadhe-teen-lakh"
+version = "0.1.0"
+description = "Grammar-generated benchmark: Hindustani numbers, money and clock times as LLM tool-call arguments (Urdu, Roman Urdu, Hindi)"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
