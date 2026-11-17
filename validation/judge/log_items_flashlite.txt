@@ -1,2 +1,7 @@
 50/507 $0.079
 100/507 $0.161
+150/507 $0.238
+gave up T2-0220-rom
+gave up T3-0094-rom
+gave up T3-0117-rom
+gave up D1-0024-rom

@@ -14,6 +14,7 @@ import os
 import sys
 import threading
 import time
+import hashlib
 import urllib.error
 from concurrent.futures import ThreadPoolExecutor
 
@@ -49,17 +50,21 @@ roman_missing: at most 3 very common Roman Urdu spellings that are missing.
 main_form_comment: say if a variant is clearly more common than the listed main form in that script (empty if the main form is fine)."""
 
 RULES = [
-    "subah = 5 to 11 o'clock; dopahar = 12, 1, 2, 3 o'clock; shaam = 4 to 7; raat = 8 to 11 (raat 12 baje is not used).",
+    "We only generate unambiguous day-part + hour combinations: subah with 5-11, dopahar with 12, 1, 2, 3, shaam with 4-7, raat with 8-11 (raat 12 / midnight is left out on purpose). Within these, the 24-hour reading is clear.",
     "paune X baje = (X-1):45. Example: shaam paune saat baje = 18:45.",
-    "saadhe is used only with 3 and above (1:30 = derh, 2:30 = dhai).",
+    "For 1:30 and 2:30 the benchmark always uses derh and dhai (never saadhe ek / saadhe do); saadhe is used with 3 and above.",
     "'sawa lakh' (no number) = 1,25,000; 'sawa do lakh' = 2,25,000.",
-    "'pandrah sau' = 1,500; 'X sau' with X from 11 to 99 is common for amounts.",
+    "'pandrah sau' = 1,500; amounts like 'X sau' with X from 11 to 49 (e.g. 'pachchees sau' = 2,500) are normal everyday speech.",
     "kal + past tense (tha/thi/gaya) = yesterday; kal + future (ga/gi/hogi) = tomorrow. parson likewise = 2 days before/after.",
     "In 'X bajne mein Y minute', the time is (X-1):(60-Y). Example: teen bajne mein das minute = 2:50.",
 ]
 RULE_SYS = """You are an expert in how Urdu and Hindi speakers in Pakistan and India say clock times, money and days.
 For each convention below, say whether it matches normal usage. Reply with ONLY JSON: {"rules": [{"i": <index>, "agree": true | false, "note": "..."}]}.
 Mark agree=false if a substantial share of native speakers would understand it differently; explain in note."""
+
+
+def fingerprint(text: str) -> str:
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
 
 
 def item_prompt(it):
@@ -90,7 +95,7 @@ def main():
     out_path = f"validation/judge/{a.task}__{a.model}.jsonl"
     done = set()
     if os.path.exists(out_path):
-        done = {json.loads(l)["key"] for l in open(out_path, encoding="utf-8")}
+        done = {(json.loads(l)["key"], json.loads(l).get("fp")) for l in open(out_path, encoding="utf-8")}
 
     jobs = []
     if a.task == "items":
@@ -102,7 +107,8 @@ def main():
     elif a.task == "lexicon":
         jobs = [(k, LEX_SYS, p) for k, p in lex_batches()]
         jobs.append(("rules", RULE_SYS, json.dumps([{"i": i, "rule": r} for i, r in enumerate(RULES)])))
-    jobs = [j for j in jobs if j[0] not in done]
+    # a job is done only if the same key was judged on the same prompt text (fingerprint)
+    jobs = [j for j in jobs if (j[0], fingerprint(j[2])) not in done]
 
     pin, pout = run_api.PRICES[(a.provider, a.model)]
     lock = threading.Lock()
@@ -132,7 +138,7 @@ def main():
         with lock:
             st["cost"] += tin / 1e6 * pin + tout / 1e6 * pout
             st["n"] += 1
-            f.write(json.dumps({"key": key, "model": a.model, "parsed": parsed, "raw": text if parsed is None else "",
+            f.write(json.dumps({"key": key, "fp": fingerprint(user), "model": a.model, "parsed": parsed, "raw": text if parsed is None else "",
                                 "tin": tin, "tout": tout}, ensure_ascii=False) + "\n")
             f.flush()
             if st["n"] % 50 == 0:

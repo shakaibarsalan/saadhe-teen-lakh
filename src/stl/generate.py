@@ -86,8 +86,16 @@ def spec_compose_small(rng):
     return compose(n)
 
 
+_SAU_DRAW = [k for k in range(11, 100) if k % 10]   # draw list kept fixed so the RNG stream never changes
+_SAU_OK = [k for k in range(11, 50) if k % 10]
+
+
 def spec_sau_over_ten(rng):
-    x = rng.choice([k for k in range(11, 100) if k % 10])
+    # 11-49 only: "pandrah sau" is everyday speech, "pachaasi sau" (8,500) is not (validation, 18 Nov).
+    # Values >= 50 are mapped deterministically into 11-49.
+    x = rng.choice(_SAU_DRAW)
+    if x >= 50:
+        x = _SAU_OK[_SAU_DRAW.index(x) % len(_SAU_OK)]
     return (("num", x), ("scale", "sau"))
 
 
@@ -190,6 +198,7 @@ class Builder:
                 minute = rng.choice([5, 10, 15, 20, 25, 35, 40, 45, 50, 55, rng.randint(1, 59)])
             elif kind == "bajne_mein":
                 minute = rng.choice([5, 10, 15, 20, 25])
+                minute = {15: 10, 25: 20}.get(minute, minute)  # 15 is normally "paune"; 25 is rare
             try:
                 gold_t = clock_value(dp, kind, hour, minute)
                 break
@@ -209,7 +218,7 @@ class Builder:
                 tstr = f"{realize_tokens([dp], sc, rng, pc)} {h12}:{mm} {realize_tokens(['baje'], sc, rng, pc)}"
             else:
                 tstr = realize_tokens(toks, sc, rng, pc)
-            tp = tstr + (f" {T.PAR[sc]}" if kind in ("bajkar", "bajne_mein") else "")
+            tp = tstr + (f" {T.PAR[sc]}" if kind == "bajkar" else "")  # "bajne mein ... par" is unnatural
             dword = realize_tokens([day], sc, rng, pc)
             users[sc] = T.T_REMIND[sc][ti].format(DAY=dword, TIME=tstr, TIME_P=tp, TASK=T.pick(task, sc))
             users[f"q_{sc}"] = tstr

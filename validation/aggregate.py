@@ -20,11 +20,15 @@ PRIMARY = ["gpt-5.4", "gemini-3.5-flash-lite"]
 TIEBREAK = "gpt-5.5"
 
 
-def load(task):
+def load(task, current_fp=None):
+    """Latest judgment per (model, key); with current_fp, judgments made on a
+    different prompt text (stale) are ignored."""
     out = defaultdict(dict)
     for p in glob.glob(f"validation/judge/{task}__*.jsonl"):
         for l in open(p, encoding="utf-8"):
             r = json.loads(l)
+            if current_fp is not None and r.get("fp") != current_fp.get(r["key"]):
+                continue
             out[r["model"]][r["key"]] = r["parsed"]
     return out
 
@@ -52,8 +56,9 @@ def judge_value(it, j):
 
 
 def items():
-    J = load("items")
+    from judge import fingerprint, item_prompt
     sample = validation_sample()
+    J = load("items", {it.id: fingerprint(item_prompt(it)) for it in sample})
     rows = []
     for it in sample:
         js = {m: J.get(m, {}).get(it.id) for m in PRIMARY + [TIEBREAK]}
@@ -126,6 +131,15 @@ if __name__ == "__main__":
             nat[(r["template"], r["script"])].append(v)
     low = sorted(((sum(v) / len(v), k, len(v)) for k, v in nat.items()), key=lambda x: x[0])[:12]
     print("lowest naturalness (template, script):", [(round(a, 2), k, n) for a, k, n in low])
+    # up to 4 template x script cells below 2.5 (Urdu/Roman only: the reviewer reads those), one example each
+    lows = []
+    for a, (tpl, sc), n in low:
+        if a < 2.5 and sc in ("ur", "rom") and len(lows) < 4:
+            ex = next(r for r in rows if r["template"] == tpl and r["script"] == sc)
+            lows.append({"template": tpl, "script": sc, "mean": a, "n": n, "example": ex["user"]})
+    json.dump(lows, open("validation/low_templates.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    from judge import RULES
+    json.dump(RULES, open("validation/rules_text.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     flags, rules = lexicon()
     json.dump({"flags": {k: dict(v) for k, v in flags.items()}, "rules": dict(rules)},
               open("validation/agg_lexicon.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

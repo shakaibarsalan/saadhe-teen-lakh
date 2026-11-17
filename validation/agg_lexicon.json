@@ -1,0 +1,1213 @@
+{
+ "flags": {
+  "11": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "giarah"
+    ]
+   ]
+  },
+  "12": {
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "bara"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "'bara' is commonly read as بڑا/बड़ा ('big') as well as 12."
+    ]
+   ]
+  },
+  "13": {
+   "roman_bad": [
+    [
+     "gpt-5.4",
+     "tairah"
+    ]
+   ],
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "tera"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "teirah"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "'tera' is very commonly read as تیرا/तेरा ('your')."
+    ]
+   ]
+  },
+  "14": {
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "choda"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chowdah"
+    ],
+    [
+     "gpt-5.4",
+     "chouda"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "'choda' is easily read as a different common word/slang, not just 14."
+    ]
+   ]
+  },
+  "20": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "beesh"
+    ]
+   ]
+  },
+  "1": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "eik"
+    ]
+   ]
+  },
+  "6": {
+   "hindi_bad": [
+    [
+     "gpt-5.4",
+     "छै"
+    ]
+   ],
+   "roman_bad": [
+    [
+     "gpt-5.4",
+     "chhah"
+    ]
+   ],
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "chay"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chey"
+    ]
+   ],
+   "main_form_comment": [
+    [
+     "gpt-5.4",
+     "For Roman, \"chay\"/\"che\" are more common in Pakistan than the listed main form \"chhe\"; Urdu and Hindi main forms are fine."
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "Urdu \"چھے\" is a colloquial/phonetic variant; Roman \"chay\" is easily read as چائے (tea)."
+    ]
+   ]
+  },
+  "7": {
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "sat"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "\"sat\" can be read as the English abbreviation \"Sat\" (Saturday) in booking/date contexts."
+    ]
+   ]
+  },
+  "9": {
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "no"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "now"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "\"no\" is very easily read as the English word \"no\"."
+    ]
+   ]
+  },
+  "21": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "ikkis"
+    ]
+   ]
+  },
+  "23": {
+   "urdu_bad": [
+    [
+     "gpt-5.4",
+     "تیئس"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "tayis"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "تئیس is the standard Urdu spelling here."
+    ]
+   ]
+  },
+  "24": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chaubis"
+    ]
+   ]
+  },
+  "25": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "pachchis"
+    ],
+    [
+     "gpt-5.4",
+     "pacchis"
+    ]
+   ]
+  },
+  "26": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chhabbis"
+    ]
+   ]
+  },
+  "27": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "satais"
+    ]
+   ]
+  },
+  "28": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "atthais"
+    ]
+   ]
+  },
+  "31": {
+   "roman_bad": [
+    [
+     "gpt-5.4",
+     "ikattees"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "ektees"
+    ],
+    [
+     "gpt-5.4",
+     "ektis"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "Standard form is iktees/iktis; doubled -tt- is not usual for 31."
+    ]
+   ]
+  },
+  "33": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "taintis"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "Both Urdu-leaning ten- and Hindi-leaning tain- Roman spellings are used."
+    ]
+   ]
+  },
+  "34": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chauntis"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "Both chaun- and reduced chon- type Roman spellings are plausible."
+    ]
+   ]
+  },
+  "35": {
+   "note": [
+    [
+     "gpt-5.4",
+     "Urdu/Hindi nasal vowel is often reflected as pen-/pain- in Roman."
+    ]
+   ]
+  },
+  "36": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chhattis"
+    ]
+   ]
+  },
+  "37": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "sentis"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "Both Urdu-leaning sen- and Hindi-leaning sain- Roman spellings occur."
+    ]
+   ]
+  },
+  "38": {
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "artis"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "adtis"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "For ڑ/ड़, Roman writers often use r or d."
+    ]
+   ]
+  },
+  "39": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "untaalis"
+    ]
+   ]
+  },
+  "40": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chaalis"
+    ]
+   ]
+  },
+  "41": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "iktaalis"
+    ],
+    [
+     "gpt-5.4",
+     "iktaalees"
+    ]
+   ]
+  },
+  "42": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "bayaalis"
+    ],
+    [
+     "gpt-5.4",
+     "byaalis"
+    ]
+   ]
+  },
+  "43": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "taintalis"
+    ],
+    [
+     "gpt-5.4",
+     "taintaalis"
+    ]
+   ]
+  },
+  "44": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chawaalis"
+    ]
+   ]
+  },
+  "45": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "paitalis"
+    ],
+    [
+     "gpt-5.4",
+     "paitaalis"
+    ]
+   ]
+  },
+  "46": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chhiyaalis"
+    ],
+    [
+     "gpt-5.4",
+     "chiyalis"
+    ]
+   ]
+  },
+  "47": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "saintaalis"
+    ],
+    [
+     "gpt-5.4",
+     "sentaalis"
+    ]
+   ]
+  },
+  "48": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "artaalis"
+    ],
+    [
+     "gpt-5.4",
+     "adtalis"
+    ]
+   ]
+  },
+  "49": {
+   "roman_bad": [
+    [
+     "gpt-5.4",
+     "unanchas"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "oonchaas"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "'unchaas'/'unchas' are the usual Roman forms for انچاس / उनचास."
+    ]
+   ]
+  },
+  "52": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "baavan"
+    ]
+   ]
+  },
+  "53": {
+   "roman_bad": [
+    [
+     "gpt-5.4",
+     "tarpan"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "terpan"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "तिरपन/ترپن are the standard forms; तिरेपन/تریپن are colloquial but attested variants."
+    ]
+   ]
+  },
+  "54": {
+   "hindi_bad": [
+    [
+     "gpt-5.4",
+     "चौव्वन"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chauvan"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "In Urdu, plain چون is seen in typing, though چوّن/چَوَن is a less ambiguous spelling."
+    ]
+   ]
+  },
+  "57": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "satavan"
+    ]
+   ]
+  },
+  "58": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "atthavan"
+    ]
+   ]
+  },
+  "60": {
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "saath"
+    ],
+    [
+     "gpt-5.4",
+     "sath"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "Roman saath/sath are common for 60 but are also very easily read as the common word saath/sath ‘with/together’."
+    ]
+   ]
+  },
+  "61": {
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "iksath"
+    ],
+    [
+     "gpt-5.4",
+     "iksaath"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "eksath"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "The Roman forms are plausible for 61, but they can also be read as ‘ik saath/ek saath’ = together."
+    ]
+   ]
+  },
+  "63": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "tersath"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "ترسٹھ / तिरसठ is the standard form; تریسٹھ / तिरेसठ is a less standard but attested variant."
+    ]
+   ]
+  },
+  "64": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chausath"
+    ]
+   ]
+  },
+  "65": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "paisath"
+    ]
+   ]
+  },
+  "66": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chiasath"
+    ]
+   ]
+  },
+  "67": {
+   "note": [
+    [
+     "gpt-5.4",
+     "d-based Roman spellings for ڑ/ड़ are informal but still plausible."
+    ]
+   ]
+  },
+  "68": {
+   "note": [
+    [
+     "gpt-5.4",
+     "d-based Roman spellings for ڑ/ड़ are informal but still plausible."
+    ]
+   ]
+  },
+  "71": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "ekhattar"
+    ],
+    [
+     "gpt-5.4",
+     "ekahattar"
+    ]
+   ]
+  },
+  "72": {
+   "note": [
+    [
+     "gpt-5.4",
+     "Urdu بہتر is also the usual spelling of the adjective 'better/behtar', but it is also the standard numeral spelling for 72."
+    ]
+   ]
+  },
+  "75": {
+   "note": [
+    [
+     "gpt-5.4",
+     "پچھتر is the more usual Urdu spelling; پچہتر is an attested variant."
+    ]
+   ]
+  },
+  "76": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chihattar"
+    ]
+   ]
+  },
+  "77": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "satahattar"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "ستتر is the more usual compact Urdu spelling; ستہتر is also used."
+    ]
+   ]
+  },
+  "78": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "atthattar"
+    ]
+   ]
+  },
+  "79": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "unyasi"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "Both y-less and y-inserting forms are attested: اناسی/انیاسی and उनासी/उन्यासी."
+    ]
+   ]
+  },
+  "81": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "ikiyasi"
+    ]
+   ]
+  },
+  "82": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "bayasi"
+    ],
+    [
+     "gpt-5.4",
+     "byaasi"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "Roman usage varies between bayasi- and beyasi-type spellings."
+    ]
+   ]
+  },
+  "84": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "choraasi"
+    ]
+   ]
+  },
+  "86": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chhiyasi"
+    ]
+   ]
+  },
+  "87": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "satasi"
+    ]
+   ]
+  },
+  "88": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "atthasi"
+    ],
+    [
+     "gpt-5.4",
+     "atthaasi"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "Hindi-influenced Roman spelling often keeps the tt(h) sound explicitly."
+    ]
+   ]
+  },
+  "90": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "navay"
+    ],
+    [
+     "gpt-5.4",
+     "nabbe"
+    ]
+   ],
+   "main_form_comment": [
+    [
+     "gpt-5.4",
+     "In Roman, nawwe/navve are more common than the listed main form nawway."
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "Urdu and Hindi differ here: Urdu نوے is usually navve/navay-type, while Hindi नब्बे is nabbe."
+    ]
+   ]
+  },
+  "91": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "ikyanve"
+    ],
+    [
+     "gpt-5.4",
+     "ikyanvey"
+    ]
+   ],
+   "main_form_comment": [
+    [
+     "gpt-5.4",
+     "In Urdu, اکیانوے is more common than اکانوے."
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "اکانوے is seen informally, but standard Urdu/Hindi usually keeps the y-sound: اکیانوے / इक्यानवे."
+    ]
+   ]
+  },
+  "92": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "baanve"
+    ],
+    [
+     "gpt-5.4",
+     "banve"
+    ]
+   ]
+  },
+  "93": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "tiranve"
+    ]
+   ]
+  },
+  "94": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chauranve"
+    ]
+   ]
+  },
+  "95": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "pachanve"
+    ],
+    [
+     "gpt-5.4",
+     "panchanve"
+    ],
+    [
+     "gpt-5.4",
+     "panchanway"
+    ]
+   ],
+   "main_form_comment": [
+    [
+     "gpt-5.4",
+     "In Hindi, पंचानवे is more common than पचानवे."
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "Hindi often shows the nasal cluster in this number: पंचानवे / पंचानबे, while Urdu commonly writes پچانوے."
+    ]
+   ]
+  },
+  "96": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "chhiyanve"
+    ],
+    [
+     "gpt-5.4",
+     "chhianwe"
+    ]
+   ]
+  },
+  "97": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "sattaanve"
+    ],
+    [
+     "gpt-5.4",
+     "sattanve"
+    ]
+   ]
+  },
+  "98": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "atthanve"
+    ],
+    [
+     "gpt-5.4",
+     "atthanway"
+    ]
+   ]
+  },
+  "99": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "ninyanwe"
+    ],
+    [
+     "gpt-5.4",
+     "ninyanve"
+    ],
+    [
+     "gpt-5.4",
+     "ninyanway"
+    ]
+   ]
+  },
+  "sau": {
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "so"
+    ],
+    [
+     "gpt-5.4",
+     "saw"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "so/saw are used online for سو/सौ, but they are highly ambiguous in Latin script."
+    ]
+   ]
+  },
+  "hazaar": {
+   "roman_bad": [
+    [
+     "gpt-5.4",
+     "hajar"
+    ]
+   ],
+   "main_form_comment": [
+    [
+     "gpt-5.4",
+     "In Hindi, 'हजार' is more common than the listed main form 'हज़ार'."
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "'हज़ार' is valid, but everyday Hindi often drops the nukta."
+    ]
+   ]
+  },
+  "lakh": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "lak"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "'lac' is a common English/financial spelling for this amount."
+    ]
+   ]
+  },
+  "crore": {
+   "roman_bad": [
+    [
+     "gpt-5.4",
+     "caror"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "kror"
+    ],
+    [
+     "gpt-5.4",
+     "krore"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "'karor' and 'karod' are both widely used Roman spellings."
+    ]
+   ]
+  },
+  "sawa": {
+   "roman_bad": [
+    [
+     "gpt-5.4",
+     "swa"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "'swa' is usually read as स्व/swa, not सवा."
+    ]
+   ]
+  },
+  "saadhe": {
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "saray"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "saade"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "'saray' is more likely to be read as 'saarey/सारे' than as 'साढ़े'."
+    ]
+   ]
+  },
+  "paune": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "pauney"
+    ],
+    [
+     "gpt-5.4",
+     "paunay"
+    ]
+   ]
+  },
+  "dhai": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "dhayi"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "'اڑھائی/अढ़ाई' are valid alternate forms of the same number."
+    ]
+   ]
+  },
+  "rupay": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "rupey"
+    ]
+   ],
+   "main_form_comment": [
+    [
+     "gpt-5.4",
+     "In Hindi, 'रुपए' is more common than the listed main form 'रुपये'."
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "'rupees' is an English plural rather than Roman Urdu, but it is common in payment requests."
+    ]
+   ]
+  },
+  "baje": {
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "bajay"
+    ]
+   ],
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "bajey"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "'bajay' is also the common spelling of 'बजाय/بجائے' ('instead of'), so it can be ambiguous."
+    ]
+   ]
+  },
+  "bajkar": {
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "baj ke"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "‘baj ke’ is common in time expressions, but it is a different phrase (بج کے / बज के), not the same spelling as ‘bajkar’."
+    ]
+   ]
+  },
+  "minute": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "min"
+    ],
+    [
+     "gpt-5.4",
+     "mnt"
+    ]
+   ]
+  },
+  "dopahar": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "dupahar"
+    ]
+   ]
+  },
+  "raat": {
+   "roman_confusable": [
+    [
+     "gpt-5.4",
+     "rat"
+    ]
+   ]
+  },
+  "kal": {
+   "roman_missing": [
+    [
+     "gpt-5.4",
+     "kl"
+    ]
+   ],
+   "note": [
+    [
+     "gpt-5.4",
+     "The Roman form is fine, but the word itself is context-dependent and can mean either yesterday or tomorrow in Urdu/Hindi."
+    ]
+   ]
+  },
+  "parson": {
+   "note": [
+    [
+     "gpt-5.4",
+     "This word is also context-dependent in Urdu/Hindi and can mean either the day before yesterday or the day after tomorrow."
+    ]
+   ]
+  }
+ },
+ "rules": {
+  "0": [
+   [
+    "gpt-5.4",
+    true,
+    "Broadly natural: subah 5-11, dopahar around 12-3, shaam around 4-7, raat 8-11 are commonly understood that way. Edge hours like 4, 7, or 11 can vary by speaker/context, but these pairings are generally unambiguous."
+   ]
+  ],
+  "1": [
+   [
+    "gpt-5.4",
+    true,
+    "Yes. paune X baje means a quarter to X, i.e. (X-1):45. Example: paune saat = 6:45."
+   ]
+  ],
+  "2": [
+   [
+    "gpt-5.4",
+    false,
+    "Derh (1:30) and dhai (2:30) are very common and often preferred, but many speakers also say saadhe ek and saadhe do. So 'always/never' is too strong."
+   ]
+  ],
+  "3": [
+   [
+    "gpt-5.4",
+    true,
+    "Yes. sawa lakh = 1,25,000, and sawa do lakh = 2,25,000 in normal usage."
+   ]
+  ],
+  "4": [
+   [
+    "gpt-5.4",
+    true,
+    "Yes. pandrah sau = 1,500, and forms like pachchees sau = 2,500 are common everyday speech for amounts."
+   ]
+  ],
+  "5": [
+   [
+    "gpt-5.4",
+    true,
+    "Yes. kal is resolved by tense/context as yesterday or tomorrow; parson similarly means two days before or after depending on context."
+   ]
+  ],
+  "6": [
+   [
+    "gpt-5.4",
+    true,
+    "Yes. X bajne mein Y minute means Y minutes until X o'clock, so the time is (X-1):(60-Y). teen bajne mein das minute = 2:50."
+   ]
+  ]
+ }
+}
