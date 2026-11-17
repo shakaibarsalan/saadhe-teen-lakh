@@ -1,0 +1,3 @@
+large-traversaal/Alif-1.0-8B-Instruct	fp16	829s
+enstazao/Qalb-1.0-8B-Instruct	fp16	639s
+google/gemma-4-12B-it	bf16	4853s
