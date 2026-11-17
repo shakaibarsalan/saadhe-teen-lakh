@@ -49,9 +49,11 @@ def call(provider, model, system, user):
         elif "gpt-oss" in model:
             body["reasoning_effort"] = "low"
             body["temperature"] = 0
+            body["max_tokens"] = 512  # Groq counts requested max_tokens against rate limits
         elif "qwen" in model:
             body["reasoning_effort"] = "none"
             body["temperature"] = 0
+            body["max_tokens"] = 150
         else:
             body["temperature"] = 0
         d = _post(f"{base}/chat/completions", {"Authorization": f"Bearer {key}"}, body)
@@ -106,7 +108,7 @@ def main():
     def work(it):
         if state["stop"]:
             return
-        for attempt in range(8):
+        for attempt in range(30):
             with lock:
                 wait = state["last"] + a.min_interval - time.time()
                 state["last"] = max(time.time(), state["last"] + a.min_interval)

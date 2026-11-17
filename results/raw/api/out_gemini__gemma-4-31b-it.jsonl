@@ -1,0 +1,4 @@
+{"id": "A4-000-ur", "model": "gemini:gemma-4-31b-it", "out": "```json\n{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Aisha\", \"amount\": 175000}}\n```", "tin": 452, "tout": 377, "sec": 27.89}
+{"id": "A4-000-rom", "model": "gemini:gemma-4-31b-it", "out": "```json\n{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ayesha\", \"amount\": 175000}}\n```", "tin": 448, "tout": 179, "sec": 16.7}
+{"id": "A4-000-hi", "model": "gemini:gemma-4-31b-it", "out": "```json\n{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Aisha\", \"amount\": 175000}}\n```", "tin": 449, "tout": 246, "sec": 29.34}
+{"id": "A4-001-ur", "model": "gemini:gemma-4-31b-it", "out": "```json\n{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 92500000}}\n```", "tin": 451, "tout": 344, "sec": 53.4}

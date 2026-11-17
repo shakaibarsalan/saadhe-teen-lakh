@@ -52,3 +52,35 @@ Accuracy by script (word items, all 4 hard categories pooled, n=200 per cell unl
 - Thinking mode, 4-bit, and API models not yet run.
 - His validation of the lexicon/items is still pending: a lexicon error would show as a model
   "error". All failures shown above use standard, unambiguous forms.
+
+## Frontier API comparison (17 Nov, laptop, $0.78 total)
+
+Same 750 prompts, same system prompt. gpt-5.4-mini (reasoning low) and Gemini 3.5 Flash-Lite.
+
+| Model | Valid JSON | Word items | Digit controls | Gap |
+|---|---|---|---|---|
+| gpt-5.4-mini | 100% | 91.7% | 100.0% | +8.3 |
+| gemini-3.5-flash-lite | 99.5% | 91.5% | 99.3% | +7.8 |
+
+**Framing consequence:** the headline is not "LLMs can't do Hindustani numbers". Small open models
+that people deploy locally (8-12B) score 10-58%; cheap frontier APIs score ~92%. The paper is about
+the on-device/open-model gap, plus where frontier models still fail.
+
+Where the ~50 frontier errors per model concentrate (error rate per construction):
+
+| Construction | gpt-5.4-mini | Flash-Lite |
+|---|---|---|
+| paune × lakh | 40% (12/30) | 33% (10/30) |
+| paune × crore | 22% (4/18) | 22% (4/18) |
+| sawa × crore | 11% (2/18) | 44% (8/18) |
+| irregular 30-99 (money / count) | 12% / 12% | 5% / 16% |
+| saadhe × lakh/crore | 7-8% | 7-8% |
+| fraction clock (saadhe / paune) | 7% / 4% | 7% / 4% |
+| past-tense kal | 3% (1/39) | 0% |
+| parson (past / future) | 11% / 0% | 3% / 8% |
+| by script: Roman / Urdu / Devanagari | 9% / 8% / 3% | 12% / 5% / 3% |
+
+So: **paune (and sawa) with big scales, irregular numerals and Roman Urdu** remain frontier
+problems. Past-tense *kal* is a small-model problem only. Pure lakh/crore magnitude errors (×10)
+are rare for frontier models (1 case); the errors are in the fraction arithmetic
+(पौने बीस लाख → 19,25,000; saray chaar crore → 4 crore).
