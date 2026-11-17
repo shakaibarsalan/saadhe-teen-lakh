@@ -49,7 +49,7 @@ Accuracy by script (word items, all 4 hard categories pooled, n=200 per cell unl
 - Qalb and Alif digit controls are weaker (59-81%), so part of their gap is general tool-calling
   weakness; report gap and absolute numbers together.
 - 50 paired specs per category: CIs are wide (±~14 points per cell). The full benchmark has 250.
-- Thinking mode, 4-bit, and API models not yet run.
+- Thinking mode and 4-bit not yet run (API models: see below).
 - His validation of the lexicon/items is still pending: a lexicon error would show as a model
   "error". All failures shown above use standard, unambiguous forms.
 
