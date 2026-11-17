@@ -25,6 +25,10 @@ PRICES = {
     ("openai", "gpt-5.4-nano"): (0.20, 1.25),
     ("openai", "gpt-4.1-mini"): (0.40, 1.60),
     ("gemini", "gemini-3.8-flash"): (0.75, 3.75),
+    ("gemini", "gemini-3.1-pro-preview"): (2.00, 12.00),
+    ("gemini", "gemini-3-flash-preview"): (0.50, 3.00),
+    ("openai", "gpt-5.4"): (2.50, 15.00),
+    ("openai", "gpt-5.5"): (5.00, 30.00),
     ("gemini", "gemini-3.5-flash-lite"): (0.30, 2.50),
     ("gemini", "gemma-4-31b-it"): (0.0, 0.0),   # free tier only
     ("groq", "openai/gpt-oss-120b"): (0.0, 0.0),  # free tier
@@ -32,20 +36,20 @@ PRICES = {
 }
 
 
-def _post(url, headers, body, timeout=120):
+def _post(url, headers, body, timeout=200):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={**headers, "Content-Type": "application/json", "User-Agent": "research-client"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.load(r)
 
 
-def call(provider, model, system, user):
+def call(provider, model, system, user, effort="low", max_out=None):
     """Returns (text, in_tokens, out_tokens)."""
     if provider in ("openai", "groq"):
         base = "https://api.openai.com/v1" if provider == "openai" else "https://api.groq.com/openai/v1"
         key = os.environ["OPENAI_API_KEY" if provider == "openai" else "GROQ_API_KEY"]
         body = {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
         if provider == "openai" and model.startswith("gpt-5"):
-            body["reasoning_effort"] = "low"
+            body["reasoning_effort"] = effort
         elif "gpt-oss" in model:
             body["reasoning_effort"] = "low"
             body["temperature"] = 0
@@ -68,7 +72,7 @@ def call(provider, model, system, user):
         else:
             body = {"systemInstruction": {"parts": [{"text": system}]},
                     "contents": [{"role": "user", "parts": [{"text": user}]}],
-                    "generationConfig": {"temperature": 0, "thinkingConfig": {"thinkingLevel": "low"}}}
+                    "generationConfig": {"temperature": 0, "thinkingConfig": {"thinkingLevel": effort}}}
         d = _post(url, {"x-goog-api-key": key}, body)
         parts = d.get("candidates", [{}])[0].get("content", {}).get("parts", [])
         text = "".join(p.get("text", "") for p in parts if not p.get("thought"))

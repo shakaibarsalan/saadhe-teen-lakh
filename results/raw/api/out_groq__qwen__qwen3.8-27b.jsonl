@@ -569,3 +569,13 @@
 {"id": "D1-039-rom", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-15\", \"title\": \"Class\"}}", "tin": 447, "tout": 33, "sec": 0.31}
 {"id": "D1-039-hi", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-12-16\", \"title\": \"Class\"}}", "tin": 456, "tout": 33, "sec": 0.77}
 {"id": "D1-040-ur", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-10-31\", \"title\": \"Party\"}}", "tin": 455, "tout": 33, "sec": 0.77}
+{"id": "D1-040-rom", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-10-30\", \"title\": \"Party\"}}", "tin": 447, "tout": 33, "sec": 0.96}
+{"id": "D1-040-hi", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-10-30\", \"title\": \"Party\"}}", "tin": 453, "tout": 33, "sec": 0.26}
+{"id": "D1-041-ur", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-18\", \"title\": \"Meeting with Ali\"}}", "tin": 460, "tout": 35, "sec": 0.25}
+{"id": "D1-041-rom", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-18\", \"title\": \"Mulaqat with Ali\"}}", "tin": 456, "tout": 38, "sec": 0.26}
+{"id": "D1-041-hi", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-02-18\", \"title\": \"Meeting with Ali\"}}", "tin": 464, "tout": 35, "sec": 0.27}
+{"id": "D1-042-ur", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-01-29\", \"title\": \"Doctor visit\"}}", "tin": 458, "tout": 34, "sec": 0.56}
+{"id": "D1-042-rom", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-01-30\", \"title\": \"Doctor visit\"}}", "tin": 451, "tout": 34, "sec": 0.91}
+{"id": "D1-042-hi", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-01-29\", \"title\": \"Doctor visit\"}}", "tin": 458, "tout": 34, "sec": 0.63}
+{"id": "D1-043-ur", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-09-11\", \"title\": \"Meeting with Neha\"}}", "tin": 463, "tout": 36, "sec": 0.25}
+{"id": "D1-043-rom", "model": "groq:qwen/qwen3.8-27b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-09-11\", \"title\": \"Mulaqat with Neha\"}}", "tin": 458, "tout": 39, "sec": 0.45}

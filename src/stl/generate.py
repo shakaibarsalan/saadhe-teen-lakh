@@ -22,6 +22,7 @@ from .lexicon import DAYPART_HOURS, DAY_OFFSET, SCRIPTS, canonical, fix_urdu, fo
 from .quantity import clock_tokens, clock_value, compose, realize, realize_tokens, value
 
 P_CANON_ROM = 0.5  # chance a Roman word keeps its canonical spelling
+COUNT_HOMOGRAPHS = {72: 73}  # counts whose Urdu-script word is also a common adjective
 
 
 @dataclass
@@ -158,6 +159,12 @@ class Builder:
                    {"spec": [list(t) for t in spec], "template": f"send{ti}"})
 
     def count_item(self, pair_id, cat, n):
+        # Urdu-script homograph: بہتر = 72 (bahattar) or "better" (behtar). Before a
+        # plural noun ("بہتر سیٹیں") the adjective reading wins, so the gold would be
+        # contestable (found by the validation judges, 18 Nov). Shift without using
+        # extra randomness so every other item stays identical.
+        if n in COUNT_HOMOGRAPHS:
+            n = COUNT_HOMOGRAPHS[n]
         rng = self.rng
         ref = _ref_date(rng)
         ev = rng.choice(T.EVENTS)
