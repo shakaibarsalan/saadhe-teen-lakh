@@ -4,3 +4,5 @@
 100/242 $0.157
 150/242 $0.233
 gave up A2-0041-ur
+200/242 $0.312
+DONE items gemini-3.5-flash-lite: calls=241 cost=$0.379

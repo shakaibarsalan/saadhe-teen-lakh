@@ -35,8 +35,11 @@ aborted partial run is kept in `validation/judge/aborted/` and not used.)
 - Each judge sees the request and today's date, **not the gold**, and returns the tool call it
   would make, a naturalness score (1-3), an ambiguity flag and notes. We compare afterwards.
 - Accepted automatically if both judges reproduce the gold and they do not both flag ambiguity.
-  If one or both differ, a third model (gpt-5.5, reasoning medium) judges blind; accepted if ≥2 of
-  3 reproduce the gold. Everything else goes to the native speaker.
+  If one or both differ, a third model (gemma-4-31b-it, Gemini API free tier) judges blind; accepted
+  if ≥2 of 3 reproduce the gold. Everything else goes to the native speaker. (gpt-5.5 was used on 3
+  items before the 18 Nov no-paid-spend rule; those judgments are not used in any decision.)
+- Every judgment stores a fingerprint of the exact prompt; when generator fixes changed an item,
+  its old judgments were ignored and the item was re-judged.
 - Naturalness is averaged per template × script; low-scoring templates were rewritten.
 
 ## 4. Native-speaker review (the user, ~15-20 min)

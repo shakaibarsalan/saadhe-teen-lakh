@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 from fractions import Fraction
 
-from .lexicon import DAYPART_HOURS, NUM, WORD, fix_urdu, nfc
+from .lexicon import DAYPART_HOURS, EXTRA_ROMAN, NUM, WORD, fix_urdu, nfc
 
 _DELTA = {"sawa": Fraction(1, 4), "saadhe": Fraction(1, 2), "paune": Fraction(-1, 4)}
 _ABS = {"derh": Fraction(3, 2), "dhai": Fraction(5, 2)}
@@ -26,6 +26,11 @@ def _build_reverse():
                     if f in rev and rev[f] != key:
                         raise ValueError(f"lexicon collision: {f!r} -> {rev[f]} and {key}")
                     rev[f] = key
+    for key, extra in EXTRA_ROMAN.items():
+        for f in extra:
+            if f in rev and rev[f] != key:
+                raise ValueError(f"extra form collision: {f!r}")
+            rev[f] = key
     return rev
 
 

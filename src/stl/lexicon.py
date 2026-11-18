@@ -21,7 +21,7 @@ _NUM = {
     3: ("تین", "teen tin", "तीन"),
     4: ("چار", "chaar char", "चार"),
     5: ("پانچ", "paanch panch", "पाँच पांच"),
-    6: ("چھ|چھے", "chhe chay chhay che chhah", "छह छः छै"),
+    6: ("چھ|چھے", "chhe chay chhay che chhah", "छह छः छे"),
     7: ("سات", "saat sat", "सात"),
     8: ("آٹھ", "aath aat ath", "आठ"),
     9: ("نو", "nau no naw", "नौ"),
@@ -29,7 +29,7 @@ _NUM = {
     11: ("گیارہ", "gyarah gyara giyarah gyaarah", "ग्यारह"),
     12: ("بارہ", "barah bara baarah baara", "बारह"),
     13: ("تیرہ", "terah tera tairah", "तेरह"),
-    14: ("چودہ", "chaudah chauda chodah choda", "चौदह"),
+    14: ("چودہ", "chaudah chauda chodah chowdah", "चौदह"),
     15: ("پندرہ", "pandrah pandra", "पंद्रह पन्द्रह"),
     16: ("سولہ", "solah sola", "सोलह"),
     17: ("سترہ", "satrah satra sattrah", "सत्रह"),
@@ -53,7 +53,7 @@ _NUM = {
     35: ("پینتیس", "paintees pentees paintis", "पैंतीस"),
     36: ("چھتیس", "chhattees chattees chattis", "छत्तीस"),
     37: ("سینتیس", "saintees sentees saintis", "सैंतीस"),
-    38: ("اڑتیس", "artees adtees artis", "अड़तीस"),
+    38: ("اڑتیس", "artees adtees arhtees", "अड़तीस"),
     39: ("انتالیس", "untalees untalis untaalees", "उनतालीस"),
     40: ("چالیس", "chaalees chalees chalis", "चालीस"),
     41: ("اکتالیس", "iktalees iktalis", "इकतालीस"),
@@ -68,7 +68,7 @@ _NUM = {
     50: ("پچاس", "pachaas pachas", "पचास"),
     51: ("اکیاون", "ikyawan ikiawan ikyavan", "इक्यावन"),
     52: ("باون", "bawan baawan bavan", "बावन"),
-    53: ("ترپن تریپن", "tirpan tarpan tripan", "तिरपन तिरेपन"),
+    53: ("ترپن تریپن", "tirpan terpan tripan", "तिरपन तिरेपन"),
     54: ("چون", "chauwan chawan chovan", "चौवन चौव्वन"),
     55: ("پچپن", "pachpan", "पचपन"),
     56: ("چھپن", "chhappan chappan", "छप्पन"),
@@ -121,7 +121,7 @@ _NUM = {
 # key: (urdu forms, roman forms, hindi forms)
 _WORDS = {
     # scales
-    "sau": ("سو", "sau so saw", "सौ"),
+    "sau": ("سو", "sau so sou", "सौ"),
     "hazaar": ("ہزار", "hazaar hazar hajar", "हज़ार हजार"),
     "lakh": ("لاکھ", "lakh lac laakh", "लाख"),
     "crore": ("کروڑ", "crore karor karod caror", "करोड़"),
@@ -148,6 +148,18 @@ _WORDS = {
     "kal": ("کل", "kal", "कल"),
     "parson": ("پرسوں", "parson parsoon parso", "परसों"),
 }
+
+# Extra spellings accepted by the parser only (never generated). Added from the
+# validation judges' "missing spelling" lists (both judges agreed), 18 Nov 2026.
+# Kept separate so generation (and every validated item) stays unchanged.
+EXTRA_ROMAN = {
+    57: ["satavan"], 82: ["bayasi"], 87: ["satasi"], 88: ["atthaasi"], 90: ["nabbe"],
+    91: ["ikyanve"], 92: ["banve", "baanve"], 93: ["tiranve"], 95: ["pachanve", "panchanve"],
+    96: ["chhiyanve"], 97: ["sattanve"], 98: ["atthanve"], 99: ["ninyanve"], 71: ["ekhattar"],
+    77: ["satahattar"], 31: ["ektees"], "baje": ["bajey"],
+}
+# Generation rule (validation, 18 Nov): edit variant lists IN PLACE only (same length,
+# same order of entries) so the random stream, and therefore every other item, is unchanged.
 
 SCRIPTS = ("ur", "rom", "hi")
 
