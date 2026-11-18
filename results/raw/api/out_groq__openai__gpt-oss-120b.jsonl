@@ -663,3 +663,5 @@
 {"id": "A0-020-hi", "model": "groq:openai/gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Samir\", \"amount\": 150000}}", "tin": 499, "tout": 57, "sec": 0.83}
 {"id": "A0-021-ur", "model": "groq:openai/gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"حمزہ\",\n    \"amount\": 250000\n  }\n}", "tin": 503, "tout": 67, "sec": 0.83}
 {"id": "A0-021-rom", "model": "groq:openai/gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Hamza\",\n    \"amount\": 250000\n  }\n}", "tin": 503, "tout": 61, "sec": 0.62}
+{"id": "A0-021-hi", "model": "groq:openai/gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Hamza\", \"amount\": 250000}}", "tin": 502, "tout": 57, "sec": 0.76}
+{"id": "A0-022-ur", "model": "groq:openai/gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 125000}}", "tin": 500, "tout": 56, "sec": 0.53}

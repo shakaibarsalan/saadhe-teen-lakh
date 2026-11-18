@@ -84,3 +84,13 @@ So: **paune (and sawa) with big scales, irregular numerals and Roman Urdu** rema
 problems. Past-tense *kal* is a small-model problem only. Pure lakh/crore magnitude errors (×10)
 are rare for frontier models (1 case); the errors are in the fraction arithmetic
 (पौने बीस लाख → 19,25,000; saray chaar crore → 4 crore).
+
+## Size-scaling view (18 Nov)
+
+Full table: `scaling_table.md` (Qwen3.8-27B and gpt-oss-120b via Groq free tier, Gemma-4-31B via the
+Gemini free tier, same prompts). Word-item accuracy: Urdu 8B models 9-11% · Qwen3/3.5 8-9B 22% ·
+Gemma-4-E4B 37% · Qwen3.8-27B 46% · gpt-oss-120b (reasoning low) 53% · Gemma-4-12B 58% ·
+**Gemma-4-31B 90.5%** · Flash-Lite / gpt-5.4-mini ~92%. Digit controls are 93-100% for all of them.
+Within one family the jump is steep (Gemma 4: E4B 37% → 12B 58% → 31B 90.5%; Qwen: 9B 22% → 27B
+46%). Roman Urdu is the lowest script for every model, and the gap persists at 31B and frontier
+(83-89% vs 96-99% Devanagari). Figure F2 in the paper: words vs digits by model size.
