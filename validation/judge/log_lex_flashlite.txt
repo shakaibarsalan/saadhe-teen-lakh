@@ -3,3 +3,4 @@ gave up lex020
 gave up lex030
 gave up lex040
 DONE lexicon gemini-3.5-flash-lite: calls=9 cost=$0.082
+DONE lexicon gemini-3.5-flash-lite: calls=4 cost=$0.036

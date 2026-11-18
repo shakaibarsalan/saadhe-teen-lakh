@@ -33,7 +33,14 @@ PRICES = {
     ("gemini", "gemma-4-31b-it"): (0.0, 0.0),   # free tier only
     ("groq", "openai/gpt-oss-120b"): (0.0, 0.0),  # free tier
     ("groq", "qwen/qwen3.8-27b"): (0.0, 0.0),
+    # Kaggle Benchmarks proxy (free daily quota); exact per-call cost comes back in usage.cost
+    ("kaggle", "google/gemini-3.6-flash"): (0.0, 0.0),
+    ("kaggle", "google/gemini-3.5-flash-lite"): (0.0, 0.0),
+    ("kaggle", "gpt-oss-120b"): (0.0, 0.0),
 }
+
+
+LAST_COST_USD: dict = {}  # thread id -> exact cost of the last Kaggle-proxy call
 
 
 def _post(url, headers, body, timeout=200):
@@ -66,6 +73,20 @@ def call(provider, model, system, user, effort="low", max_out=None):
         d = _post(f"{base}/chat/completions", {"Authorization": f"Bearer {key}"}, body)
         u = d.get("usage", {})
         return d["choices"][0]["message"].get("content") or "", u.get("prompt_tokens", 0), u.get("completion_tokens", 0)
+    if provider == "kaggle":  # Kaggle Benchmarks model proxy: free quota ($10/day); exact cost returned per call
+        base = os.environ["MODEL_PROXY_URL"].rstrip("/")
+        for suf in ("/openapi", "/genai"):
+            if base.endswith(suf):
+                base = base[: -len(suf)]
+        body = {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+        if max_out:
+            body["max_tokens"] = max_out
+        d = _post(f"{base}/openapi/chat/completions", {"Authorization": f"Bearer {os.environ['MODEL_PROXY_API_KEY']}"}, body)
+        u = d.get("usage") or {}
+        cost_nd = sum(v for v in (u.get("cost") or {}).values() if isinstance(v, (int, float)))
+        LAST_COST_USD[threading.get_ident()] = cost_nd / 1e9
+        msg = ((d.get("choices") or [{}])[0].get("message") or {})
+        return msg.get("content") or "", u.get("prompt_tokens", 0), u.get("completion_tokens", 0)
     if provider == "gemini":
         key = os.environ["GEMINI_API_KEY"]
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -99,8 +120,8 @@ def main():
     if a.limit:
         rng = random.Random(0)
         items = rng.sample(items, a.limit)
-    os.makedirs("results/raw/api", exist_ok=True)
-    out_path = f"results/raw/api/out_{a.provider}__{a.model.replace('/', '__')}.jsonl"
+    OUTDIR = os.environ.get("STL_API_OUTDIR", "results/raw/api"); os.makedirs(OUTDIR, exist_ok=True)
+    out_path = f"{OUTDIR}/out_{a.provider}__{a.model.replace('/', '__')}.jsonl"
     done = set()
     if os.path.exists(out_path):
         done = {json.loads(l)["id"] for l in open(out_path, encoding="utf-8")}
@@ -140,7 +161,7 @@ def main():
             print(f"gave up on {it['id']}", flush=True)
             return
         with lock:
-            state["cost"] += tin / 1e6 * pin + tout / 1e6 * pout
+            state["cost"] += LAST_COST_USD.pop(threading.get_ident(), None) or (tin / 1e6 * pin + tout / 1e6 * pout)
             state["n"] += 1
             state["tin"] += tin
             state["tout"] += tout
