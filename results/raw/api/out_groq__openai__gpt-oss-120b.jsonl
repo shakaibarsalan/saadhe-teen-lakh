@@ -693,3 +693,4 @@
 {"id": "T0-005-hi", "model": "groq:openai/gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-06\", \"time\": \"13:30\", \"text\": \"Appointment\"}}", "tin": 502, "tout": 95, "sec": 0.68}
 {"id": "T0-006-ur", "model": "groq:openai/gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-29\", \"time\": \"14:30\", \"text\": \"فلائٹ\"}}", "tin": 506, "tout": 78, "sec": 0.52}
 {"id": "T0-006-rom", "model": "groq:openai/gpt-oss-120b", "out": "{\n  \"name\": \"set_reminder\",\n  \"arguments\": {\n    \"date\": \"2027-04-29\",\n    \"time\": \"14:30\",\n    \"text\": \"flight\"\n  }\n}", "tin": 499, "tout": 112, "sec": 0.71}
+{"id": "T0-006-hi", "model": "groq:openai/gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-29\", \"time\": \"14:30\", \"text\": \"फ़्लाइट\"}}", "tin": 505, "tout": 78, "sec": 0.61}

@@ -17,7 +17,7 @@ from stl.lexicon import NUM, WORD  # noqa: E402
 from stl.score import date_value, num_value, time_value  # noqa: E402
 
 PRIMARY = ["gpt-5.4", "gemini-3.5-flash-lite"]
-TIEBREAK = "gpt-5.5"
+TIEBREAK = "gemma-4-31b-it"  # free (Gemini API free tier); gpt-5.5 dropped on 18 Nov: no paid spend
 
 
 def load(task, current_fp=None):
