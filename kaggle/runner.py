@@ -23,6 +23,7 @@ from transformers import AutoTokenizer, AutoModelForCausalLM
 
 mid, dtype, bs, budget, items_path, OUT = sys.argv[1], sys.argv[2], int(sys.argv[3]), float(sys.argv[4]), sys.argv[5], sys.argv[6]
 skip = set(json.loads(sys.argv[7])) if len(sys.argv) > 7 else set()
+FMT = sys.argv[8] if len(sys.argv) > 8 else "chat"   # "chat" | "alpaca" (Alif)
 MAX_NEW = 128
 items = [json.loads(l) for l in open(items_path, encoding="utf-8")]
 items = [it for it in items if it["id"] not in skip]
@@ -68,7 +69,13 @@ try:
         if isinstance(eot, int) and eot >= 0:
             eos.append(eot)
 
+    ALPACA = ("Below is an instruction that describes a task, paired with an input that provides further context. "
+              "Write a response that appropriately completes the request." + chr(10) * 2 +
+              "### Instruction:" + chr(10) + "{s}" + chr(10) * 2 + "### Input:" + chr(10) + "{u}" + chr(10) * 2 + "### Response:" + chr(10))
+
     def prompt(it):
+        if FMT == "alpaca":
+            return (tok.bos_token or "") + ALPACA.format(s=it["system"], u=it["user"])
         if not tok.chat_template:
             return LLAMA3.format(s=it["system"], u=it["user"])
         msgs = [{"role": "system", "content": it["system"]}, {"role": "user", "content": it["user"]}]
@@ -110,8 +117,9 @@ for entry in MODELS:
     mid, dtype, bs = entry[:3]
     budget = entry[3] if len(entry) > 3 else BUDGET_MIN
     skip = entry[4] if len(entry) > 4 else []
-    print(f"#### starting {mid}", flush=True)
-    subprocess.run([sys.executable, worker_path, mid, dtype, str(bs), str(budget), items_path, OUT, json.dumps(skip)])
+    fmt = entry[5] if len(entry) > 5 else "chat"
+    print(f"#### starting {mid} ({fmt})", flush=True)
+    subprocess.run([sys.executable, worker_path, mid, dtype, str(bs), str(budget), items_path, OUT, json.dumps(skip), fmt])
     subprocess.run("rm -rf ~/.cache/huggingface/hub/models--*", shell=True)
 
 os.remove(items_path)
