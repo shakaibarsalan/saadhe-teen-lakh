@@ -19,11 +19,11 @@ from .generate import build_full
 from .lexicon import NUM
 
 # items the judges disputed and the short list asks him about (gold check)
-GOLD_DISPUTE = {"A2-0116-rom", "A5-0045-rom"}
+GOLD_DISPUTE: set = set()  # resolved 19 Nov: both golds re-derived and kept (see validation/CHHOTI_LIST.xlsx)
 # Urdu main spellings he is asked to choose (both are CLDR/attested; surface only)
-UR_PENDING = {NUM[n]["ur"][0] for n in (53, 63, 75, 77, 78, 79, 91)}
+UR_PENDING: set = set()  # resolved 19 Nov by Urdu Wikipedia frequency (63, 75, 91 switched)
 # Roman spellings he is asked keep/drop (surface only)
-ROM_PENDING = {"chay", "no", "saath"}
+ROM_PENDING: set = set()  # resolved 19 Nov: kept (attested Roman spellings)
 
 
 def tag(it) -> list[str]:
@@ -54,16 +54,16 @@ def main():
     commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
     cats = collections.Counter(it.category for it in items)
     manifest = {
-        "version": "v1-provisional",
+        "version": "v1",
         "frozen": "2026-11-19",
         "generator_commit": commit,
         "seed": 7, "per_category_pairs": 250,
         "n_items": len(items), "categories": dict(sorted(cats.items())),
         "sha256": sha,
         "pending_native": dict(cnt),
-        "note": ("Provisional: the native speaker's 13-row short list is pending. "
-                 "'gold_dispute' items are excluded from headline numbers; 'ur_spelling'/'rom_spelling' "
-                 "items may switch to another attested spelling (gold unchanged) and are reported with a sensitivity check."),
+        "note": ("Final v1. The 13 flagged validation decisions were resolved on 19 Nov 2026 by explicit rules "
+                 "(gold re-derived; Urdu main spelling = more frequent on Urdu Wikipedia; attested Roman spellings kept), "
+                 "not by a native-speaker review. See VALIDATION.md."),
     }
     json.dump(manifest, open("data/v1/MANIFEST.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps(manifest, ensure_ascii=False, indent=1))

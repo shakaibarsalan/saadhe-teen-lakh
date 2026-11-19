@@ -42,10 +42,19 @@ aborted partial run is kept in `validation/judge/aborted/` and not used.)
   its old judgments were ignored and the item was re-judged.
 - Naturalness is averaged per template × script; low-scoring templates were rewritten.
 
-## 4. Native-speaker review (the user, ~15-20 min)
-- Only the flagged subset (≤30 rows): disputed items, disputed Urdu main forms, disputed
-  conventions, lowest-naturalness templates. Devanagari rows are not shown to him (he reads Urdu
-  and Roman Urdu); Hindi relies on CLDR + judges.
+## 4. Flagged residue (13 decisions) - NO native-speaker review
+- Planned: the user (native speaker) reviews only the flagged rows (`validation/CHHOTI_LIST.xlsx`).
+- What actually happened (19 Nov 2026): the user asked Claude to fill the sheet. So these 13
+  decisions were made by explicit rules, **not** by a native speaker:
+  - 2 disputed items: gold re-derived from the lexicon/CLDR (baasath = 62, adtalees = 48) -> kept.
+  - 7 Urdu main spellings: the form with more exact-phrase hits on Urdu Wikipedia (19 Nov) is the
+    main form (`validation/urdu_spelling_wiki_hits.json`): 63 تریسٹھ, 75 پچہتر, 91 اکیانوے switched;
+    53, 77, 78, 79 kept. Both forms stay accepted by the parser.
+  - 1 convention (derh/dhai for 1:30/2:30): kept as a design choice.
+  - 3 Roman spellings (chay 6, no 9, saath 60): kept as attested usage; homographs noted.
+- Effect on v1: 32 Urdu-script items changed surface spelling only (gold unchanged); 1 of them is in
+  the 507 sample and was re-checked by the two free judges (Flash-Lite agrees; Gemma-4-31B does not).
+- The paper must say: no native-speaker review; flagged decisions resolved by these rules.
 
 ## Numbers (filled in when done)
 See `validation/REPORT.md`.
