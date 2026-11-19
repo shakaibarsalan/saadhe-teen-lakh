@@ -13,8 +13,9 @@ models = [
     ["Qwen/Qwen3.5-9B", "fp16", 16],
     ["google/gemma-4-12B-it", "bf16", 12],
 ]
-if len(sys.argv) > 3:
-    models = json.loads(sys.argv[3])
+if len(sys.argv) > 3:   # JSON text, or a path to a JSON file (long skip lists exceed the Windows command-line limit)
+    arg = sys.argv[3]
+    models = json.load(open(arg, encoding="utf-8")) if os.path.isfile(arg) else json.loads(arg)
 budget = 45
 
 raw = open(src, "rb").read()

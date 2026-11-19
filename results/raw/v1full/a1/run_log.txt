@@ -1,0 +1,1 @@
+Qwen/Qwen3-8B	fp16	3914s
