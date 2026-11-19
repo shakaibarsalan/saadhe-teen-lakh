@@ -14,7 +14,14 @@ subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U",
                 "transformers==5.23.0", "accelerate", "torchao>=0.16"], check=False)
 
 items_path = f"{OUT}/items.jsonl"
-open(items_path, "wb").write(gzip.decompress(base64.b64decode(ITEMS_B64)))
+if ITEMS_B64:
+    open(items_path, "wb").write(gzip.decompress(base64.b64decode(ITEMS_B64)))
+else:  # items come from an attached private dataset (large benchmark)
+    import glob
+    src = sorted(glob.glob("/kaggle/input/**/items.jsonl*", recursive=True))
+    print("dataset items:", src, flush=True)
+    data = open(src[0], "rb").read()
+    open(items_path, "wb").write(gzip.decompress(data) if src[0].endswith(".gz") else data)
 
 WORKER = r'''
 import gc, json, os, sys, time, traceback
