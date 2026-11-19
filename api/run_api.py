@@ -111,12 +111,16 @@ def main():
     ap.add_argument("model")
     ap.add_argument("items")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--ids", default="", help="file with item ids to run (one per line)")
     ap.add_argument("--cap-usd", type=float, default=3.0)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--min-interval", type=float, default=0.0, help="seconds between request starts")
     a = ap.parse_args()
 
     items = [json.loads(l) for l in open(a.items, encoding="utf-8")]
+    if a.ids:
+        want = set(open(a.ids, encoding="utf-8").read().split())
+        items = [it for it in items if it["id"] in want]
     if a.limit:
         rng = random.Random(0)
         items = rng.sample(items, a.limit)
