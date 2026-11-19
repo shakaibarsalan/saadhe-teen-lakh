@@ -1,0 +1,310 @@
+"""Full-benchmark (v1, 9,750 items) analysis: accuracy tables, error taxonomy, scaling figure.
+
+usage (from the paper folder):
+    PYTHONIOENCODING=utf-8 PYTHONPATH=src uv run --with matplotlib python tools/analyze_v1.py
+writes:
+    results/v1/analysis.md         tables (main, category x script, error taxonomy)
+    results/v1/analysis.json       the same numbers, machine-readable
+    paper/figs/scaling_v1.pdf      word vs digit accuracy by model size
+Only complete runs (all 9,750 items) enter the full-v1 tables; frontier models ran the
+3,900-item frontier subset (300 per category), so every model is also scored on that subset.
+"""
+import collections
+import glob
+import gzip
+import json
+import math
+import os
+import sys
+from fractions import Fraction
+
+sys.path.insert(0, "src")
+from stl.score import score_one, wilson, num_value, time_value, date_value, WORD_CATS, DIGIT_CATS  # noqa: E402
+from stl.lexicon import FRACTIONS  # noqa: E402
+
+ITEMS = {json.loads(l)["id"]: json.loads(l) for l in gzip.open("data/v1/items.jsonl.gz", "rt", encoding="utf-8")}
+SUBSET = {l.strip() for l in open("data/v1/frontier_subset_ids.txt", encoding="utf-8") if l.strip()}
+CATS = sorted({it["category"] for it in ITEMS.values()})
+SCRIPTS = ("ur", "rom", "hi")
+# (display name, family, size in B params for the x axis; E2B/E4B = effective size as named by Google)
+META = {
+    "Qwen/Qwen3-1.7B": ("Qwen3 1.7B", "Qwen3", 1.7), "Qwen/Qwen3-4B": ("Qwen3 4B", "Qwen3", 4.0),
+    "Qwen/Qwen3-8B": ("Qwen3 8B", "Qwen3", 8.2),
+    "Qwen/Qwen3.5-2B": ("Qwen3.5 2B", "Qwen3.5", 2.0), "Qwen/Qwen3.5-4B": ("Qwen3.5 4B", "Qwen3.5", 4.0),
+    "Qwen/Qwen3.5-9B": ("Qwen3.5 9B", "Qwen3.5", 9.0),
+    "google/gemma-4-E2B-it": ("Gemma 4 E2B", "Gemma 4", 2.0), "google/gemma-4-E4B-it": ("Gemma 4 E4B", "Gemma 4", 4.0),
+    "google/gemma-4-12B-it": ("Gemma 4 12B", "Gemma 4", 12.0),
+    "enstazao/Qalb-1.0-8B-Instruct": ("Qalb-1.0 8B (Urdu)", "Urdu-tuned", 8.0),
+    "large-traversaal/Alif-1.0-8B-Instruct": ("Alif-1.0 8B (Urdu)", "Urdu-tuned", 8.0),
+}
+SCALE = {"sau": 100, "hazaar": 1000, "lakh": 100_000, "crore": 10_000_000}
+
+
+def load(paths):
+    """model -> {id: output text}; later files win (resumed runs)."""
+    out = collections.defaultdict(dict)
+    for p in paths:
+        for l in open(p, encoding="utf-8"):
+            if l.strip():
+                o = json.loads(l)
+                if o["id"] in ITEMS:
+                    out[o["model"]][o["id"]] = o["out"]
+    return out
+
+
+# ---------- error taxonomy ----------
+def amount_error(it, pred):
+    gold = it["gold"]["arguments"][it["target_field"]]
+    pv = num_value(pred)
+    if pred is None:
+        return "missing field"
+    if pv is None:
+        return "non-numeric (copied words)"
+    if pv == 0:
+        return "other"
+    r = Fraction(pv).limit_denominator(1000) / Fraction(gold)
+    for k in range(1, 9):
+        if r in (10 ** k, Fraction(1, 10 ** k)):
+            return "scale slip (x10^k)"
+    spec = it["meta"].get("spec") or []
+    fr = [v for t, v in spec if t == "frac"]
+    nums = [v for t, v in spec if t == "num"]
+    scs = [v for t, v in spec if t == "scale"]
+    if fr and scs:
+        s = SCALE[scs[-1]]
+        q = Fraction(pv).limit_denominator(1000) / s
+        if nums and q == nums[0]:
+            return "fraction dropped"
+        if q.denominator in (1, 2, 4):
+            return "fraction misread"
+    if nums and scs and len(scs) == 1 and not fr:
+        q = Fraction(pv).limit_denominator(1000) / SCALE[scs[0]]
+        if q.denominator == 1 and 1 <= q <= 99 and q != nums[0]:
+            return "numeral misread"
+    if it["target_field"] == "count" and pv == int(pv) and 1 <= pv <= 99:
+        return "numeral misread"
+    if not fr and spec and all(t in ("num", "scale") for t, _ in spec):   # compound: a1 S1 + a2 S2 + tail
+        parts, k = [], 0
+        while k < len(spec):
+            n = spec[k][1] if spec[k][0] == "num" else 1
+            sv = SCALE[spec[k + 1][1]] if k + 1 < len(spec) and spec[k + 1][0] == "scale" else 1
+            parts.append((n, sv))
+            k += 2 if sv != 1 else 1
+        if len(parts) > 1:
+            for n, sv in parts:
+                rest = Fraction(gold) - n * sv
+                q = (Fraction(pv).limit_denominator(1000) - rest) / sv
+                if q == 0:
+                    return "one component dropped"
+                if q.denominator == 1 and 1 <= q <= 99:
+                    return "one component misread"
+    return "other"
+
+
+def time_error(it, pred):
+    if pred is None:
+        return "missing field"
+    tv = time_value(pred)
+    if tv is None:
+        return "unparseable time"
+    g = it["gold"]["arguments"]["time"]
+    gh, gm = map(int, g.split(":"))
+    ph, pm = map(int, tv.split(":"))
+    if pm == gm and (ph - gh) % 24 == 12:
+        return "AM/PM (12 h)"
+    if pm == gm and (ph - gh) % 24 in (1, 23):
+        kind = it["meta"].get("kind")
+        return "paune hour not decremented" if kind == "paune" and (ph - gh) % 24 == 1 else "hour off by one"
+    if pm == gm and (ph - gh) % 12 in (1, 11):
+        return "hour off by one + AM/PM"
+    if ph == gh or (ph - gh) % 12 == 0:
+        return "minutes wrong"
+    kind, hh, mm = it["meta"].get("kind"), it["meta"].get("hour"), it["meta"].get("minute")
+    if kind == "bajne_mein" and pm == mm and (ph - gh) % 12 == 1:
+        return "'bajne mein' (to) read as past"
+    if pm == 0 and gm != 0:
+        return "minutes dropped (on the hour)"
+    if pm == gm:
+        return "hour misread"
+    return "other"
+
+
+def date_error(it, pred):
+    import datetime as dt
+    if pred is None:
+        return "missing field"
+    dv = date_value(pred)
+    if dv is None:
+        return "unparseable date"
+    ref = dt.date.fromisoformat(it["ref_date"])
+    gold = dt.date.fromisoformat(it["gold"]["arguments"]["date"])
+    d = (dt.date.fromisoformat(dv) - ref).days
+    g = (gold - ref).days
+    if abs(d) > 7:
+        return "ignored the stated today"
+    if d == -g and g != 0:
+        return "tense flipped (past<->future)"
+    if d == 0:
+        return "read as today"
+    if abs(d) in (1, 2) and abs(d) != abs(g):
+        return "kal<->parson confused"
+    return "other"
+
+
+def classify(it, text):
+    s = score_one(it, text)
+    if s["value_ok"]:
+        return None
+    if not s["valid_json"]:
+        return "no valid JSON call"
+    f = it["target_field"]
+    if f in ("amount", "count"):
+        return amount_error(it, s["pred"])
+    if f == "time":
+        return time_error(it, s["pred"])
+    return date_error(it, s["pred"])
+
+
+def pct(k, n):
+    return 100 * k / n if n else float("nan")
+
+
+def main():
+    full_paths = sorted(glob.glob("results/raw/v1full/*/out_*.jsonl"))
+    full_paths = [p for p in full_paths if "__recheck" not in p]
+    runs = load(full_paths)
+    api = load(sorted(glob.glob("results/raw/api/out_kaggle__*.jsonl")))
+    complete = {m: o for m, o in runs.items() if len(o) == len(ITEMS)}
+    partial = {m: len(o) for m, o in runs.items() if len(o) != len(ITEMS)}
+    frontier = {m: o for m, o in api.items() if SUBSET <= set(o)}
+
+    res = {"complete": {}, "subset": {}, "partial": partial}
+    lines = ["# v1 full-benchmark analysis", "",
+             f"Complete runs (all {len(ITEMS)} items): {len(complete)}. Partial (not in tables): "
+             + (", ".join(f"{m} {n}" for m, n in partial.items()) or "none") + ".",
+             f"Frontier models (3,900-item subset, 300 per category): {', '.join(sorted(frontier)) or 'none'}.", ""]
+
+    def scores(outs, ids):
+        rows = []
+        for i in ids:
+            it = ITEMS[i]
+            s = score_one(it, outs[i])
+            rows.append((it, s["value_ok"], s["valid_json"]))
+        return rows
+
+    def summary(rows):
+        w = [ok for it, ok, _ in rows if it["category"] in WORD_CATS]
+        d = [ok for it, ok, _ in rows if it["category"] in DIGIT_CATS]
+        by = {s: [ok for it, ok, _ in rows if it["category"] in WORD_CATS and it["script"] == s] for s in SCRIPTS}
+        cell = {(c, s): [ok for it, ok, _ in rows if it["category"] == c and it["script"] == s] for c in CATS for s in SCRIPTS}
+        return {
+            "n": len(rows), "valid_json": pct(sum(v for *_, v in rows), len(rows)),
+            "words": pct(sum(w), len(w)), "words_ci": [100 * x for x in wilson(sum(w), len(w))],
+            "digits": pct(sum(d), len(d)), "gap": pct(sum(d), len(d)) - pct(sum(w), len(w)),
+            "by_script": {s: pct(sum(v), len(v)) for s, v in by.items()},
+            "cells": {f"{c}|{s}": pct(sum(v), len(v)) for (c, s), v in cell.items()},
+        }
+
+    for m, o in complete.items():
+        res["complete"][m] = summary(scores(o, ITEMS))
+    for m, o in {**complete, **frontier}.items():
+        res["subset"][m] = summary(scores(o, sorted(SUBSET)))
+
+    def name(m):
+        return META.get(m, (m, "API", None))[0]
+
+    order = sorted(res["complete"], key=lambda m: (META.get(m, ("", "zz", 0))[1], META.get(m, ("", "", 0))[2]))
+    lines += ["## 1. Main result, full v1 (9,750 items)", "",
+              "| Model | Words (4 cats) [95% CI] | Urdu | Roman | Devanagari | Digits (2 cats) | Gap (pts) | Valid JSON |",
+              "|---|---|---|---|---|---|---|---|"]
+    for m in order:
+        r = res["complete"][m]
+        lines.append(f"| {name(m)} | {r['words']:.1f} [{r['words_ci'][0]:.1f}, {r['words_ci'][1]:.1f}] | "
+                     f"{r['by_script']['ur']:.1f} | {r['by_script']['rom']:.1f} | {r['by_script']['hi']:.1f} | "
+                     f"{r['digits']:.1f} | {r['gap']:+.1f} | {r['valid_json']:.1f} |")
+    lines += ["", "## 2. Frontier subset (3,900 items, 300 per category), all models", "",
+              "| Model | Words | Urdu | Roman | Devanagari | Digits | Gap |", "|---|---|---|---|---|---|---|"]
+    for m in order + sorted(frontier):
+        r = res["subset"][m]
+        lines.append(f"| {name(m)} | {r['words']:.1f} | {r['by_script']['ur']:.1f} | {r['by_script']['rom']:.1f} | "
+                     f"{r['by_script']['hi']:.1f} | {r['digits']:.1f} | {r['gap']:+.1f} |")
+
+    # category x script, mean over complete open models
+    lines += ["", "## 3. Accuracy by category and script (mean over the complete open-model runs)", "",
+              "| Category | Urdu | Roman | Devanagari | All | min model | max model |", "|---|---|---|---|---|---|---|"]
+    for c in CATS:
+        vals = {s: [res["complete"][m]["cells"][f"{c}|{s}"] for m in order] for s in SCRIPTS}
+        per_model = [sum(res["complete"][m]["cells"][f"{c}|{s}"] for s in SCRIPTS) / 3 for m in order]
+        mean = lambda xs: sum(xs) / len(xs) if xs else float("nan")
+        lines.append(f"| {c} | {mean(vals['ur']):.1f} | {mean(vals['rom']):.1f} | {mean(vals['hi']):.1f} | "
+                     f"{mean(per_model):.1f} | {min(per_model, default=float('nan')):.1f} | {max(per_model, default=float('nan')):.1f} |")
+
+    # error taxonomy over all complete open-model runs (+ frontier on the subset, separately)
+    def taxonomy(model_outs, ids):
+        t = collections.defaultdict(collections.Counter)
+        for o in model_outs:
+            for i in ids:
+                e = classify(ITEMS[i], o[i])
+                if e:
+                    t[ITEMS[i]["category"]][e] += 1
+        return t
+    tax_open = taxonomy([complete[m] for m in order], ITEMS)
+    tax_front = taxonomy(list(frontier.values()), sorted(SUBSET))
+    res["taxonomy_open"] = {c: dict(v) for c, v in tax_open.items()}
+    res["taxonomy_frontier"] = {c: dict(v) for c, v in tax_front.items()}
+    for title, tax in (("open models, full v1", tax_open), ("frontier models, subset", tax_front)):
+        lines += ["", f"## 4. Error taxonomy ({title}): share of errors per category", ""]
+        for c in CATS:
+            tot = sum(tax[c].values())
+            if tot:
+                lines.append(f"- **{c}** ({tot} errors): " + "; ".join(f"{e} {100*k/tot:.0f}%" for e, k in tax[c].most_common()))
+
+    os.makedirs("results/v1", exist_ok=True)
+    open("results/v1/analysis.md", "w", encoding="utf-8").write("\n".join(lines) + "\n")
+    json.dump(res, open("results/v1/analysis.json", "w", encoding="utf-8"), indent=1, default=str)
+    print("\n".join(lines))
+
+    # scaling figure
+    try:
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+    except ImportError:
+        print("matplotlib missing: figure skipped")
+        return
+    os.makedirs("paper/figs", exist_ok=True)
+    from matplotlib.lines import Line2D
+    from matplotlib.ticker import NullFormatter
+    fam_style = {"Qwen3": ("#1f77b4", "o"), "Qwen3.5": ("#ff7f0e", "s"), "Gemma 4": ("#2ca02c", "^"), "Urdu-tuned": ("#d62728", "D")}
+    fig, ax = plt.subplots(figsize=(4.4, 3.1))
+    handles = []
+    for fam, (col, mk) in fam_style.items():
+        ms = sorted((META[m][2], m) for m in order if META.get(m, (0, ""))[1] == fam)
+        if not ms:
+            continue
+        xs = [x * (1 + 0.04 * j) if fam == "Urdu-tuned" else x for j, (x, _) in enumerate(ms)]   # Qalb/Alif share 8B
+        ls_w = "-" if fam != "Urdu-tuned" else "none"
+        ax.plot(xs, [res["complete"][m]["words"] for _, m in ms], marker=mk, color=col, ls=ls_w)
+        ax.plot(xs, [res["complete"][m]["digits"] for _, m in ms], marker=mk, color=col, ls="--" if ls_w == "-" else "none",
+                alpha=0.5, mfc="none")
+        handles.append(Line2D([], [], color=col, marker=mk, ls="-" if ls_w == "-" else "none", label=fam))
+    for m, col in zip(sorted(frontier), ("#7f7f7f", "#9467bd", "#8c564b")):
+        ax.axhline(res["subset"][m]["words"], color=col, ls=":", lw=1)
+        handles.append(Line2D([], [], color=col, ls=":", label=m.split("/")[-1].replace("kaggle:", "") + " (subset)"))
+    handles += [Line2D([], [], color="k", ls="-", label="word items"), Line2D([], [], color="k", ls="--", alpha=0.5, mfc="none", marker="o", label="digit controls")]
+    ax.set_xscale("log")
+    ax.xaxis.set_minor_formatter(NullFormatter())
+    ax.set_xticks([2, 4, 8, 12])
+    ax.set_xticklabels(["2B", "4B", "8B", "12B"])
+    ax.set_xlabel("open model size (parameters, log scale)")
+    ax.set_ylabel("value accuracy (%)")
+    ax.set_ylim(0, 100)
+    ax.grid(alpha=0.3)
+    ax.legend(handles=handles, fontsize=5.5, ncol=2, loc="center right", framealpha=0.9)
+    fig.tight_layout()
+    fig.savefig("paper/figs/scaling_v1.pdf")
+    print("figure: paper/figs/scaling_v1.pdf")
+
+
+if __name__ == "__main__":
+    main()
