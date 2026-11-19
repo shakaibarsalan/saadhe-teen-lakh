@@ -866,3 +866,64 @@
 {"id": "A2-0022-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 36700}}", "tin": 505, "tout": 603, "sec": 2.98}
 {"id": "A3-0022-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Bilal\",\"amount\":174400000}}", "tin": 499, "tout": 389, "sec": 2.36}
 {"id": "A3-0022-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 174400000}}", "tin": 499, "tout": 248, "sec": 1.61}
+{"id": "A4-0022-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Fatima\", \"amount\": 35000000}}", "tin": 503, "tout": 192, "sec": 1.36}
+{"id": "A4-0022-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Fatima\", \"amount\": 30000000}}", "tin": 504, "tout": 213, "sec": 1.86}
+{"id": "A5-0022-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"حمزہ\", \"amount\": 1600}}", "tin": 500, "tout": 84, "sec": 0.91}
+{"id": "A4-0022-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Fatima\", \"amount\": 25000000}}", "tin": 501, "tout": 265, "sec": 1.69}
+{"id": "A5-0022-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Hamza\", \"amount\": 150}}", "tin": 502, "tout": 98, "sec": 0.97}
+{"id": "A5-0022-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Hamza\", \"amount\": 1600}}", "tin": 500, "tout": 107, "sec": 1.06}
+{"id": "A6-0022-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Sameer\",\"amount\":800000}}", "tin": 498, "tout": 106, "sec": 1.0}
+{"id": "A6-0022-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Samir\",\"amount\":850000}}", "tin": 503, "tout": 168, "sec": 1.62}
+{"id": "A6-0022-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 850000}}", "tin": 502, "tout": 161, "sec": 1.26}
+{"id": "T0-0022-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"set_reminder\",\"arguments\":{\"date\":\"2026-07-29\",\"time\":\"08:15\",\"text\":\"Appointment\"}}", "tin": 505, "tout": 206, "sec": 1.79}
+{"id": "T0-0022-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-29\", \"time\": \"08:15\", \"text\": \"Appointment\"}}", "tin": 499, "tout": 163, "sec": 1.16}
+{"id": "T0-0022-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"set_reminder\",\"arguments\":{\"date\":\"2026-07-29\",\"time\":\"08:15\",\"text\":\"Appointment\"}}", "tin": 505, "tout": 189, "sec": 1.43}
+{"id": "T1-0022-ur", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"set_reminder\",\n  \"arguments\": {\n    \"date\": \"2026-04-22\",\n    \"time\": \"20:00\",\n    \"text\": \"Appointment\"\n  }\n}", "tin": 502, "tout": 201, "sec": 1.43}
+{"id": "T1-0022-rom", "model": "kaggle:gpt-oss-120b", "out": "", "tin": 497, "tout": 174, "sec": 1.36}
+{"id": "T1-0022-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"set_reminder\",\"arguments\":{\"date\":\"2026-04-20\",\"time\":\"20:00\",\"text\":\"Appointment\"}}", "tin": 502, "tout": 203, "sec": 1.33}
+{"id": "T2-0022-ur", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"set_reminder\",\n  \"arguments\": {\n    \"date\": \"2026-05-19\",\n    \"time\": \"11:00\",\n    \"text\": \"کلاس\"\n  }\n}", "tin": 502, "tout": 133, "sec": 1.19}
+{"id": "T2-0022-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-19\", \"time\": \"11:30\", \"text\": \"Class\"}}", "tin": 503, "tout": 164, "sec": 1.25}
+{"id": "T2-0022-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"set_reminder\",\"arguments\":{\"date\":\"2026-05-19\",\"time\":\"07:30\",\"text\":\"Class\"}}", "tin": 498, "tout": 528, "sec": 2.45}
+{"id": "T3-0022-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-15\", \"time\": \"12:45\", \"text\": \"Appointment\"}}", "tin": 512, "tout": 110, "sec": 1.23}
+{"id": "T3-0022-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"set_reminder\",\"arguments\":{\"date\":\"2026-04-15\",\"time\":\"12:15\",\"text\":\"Appointment at 12:15\"}}", "tin": 501, "tout": 206, "sec": 1.38}
+{"id": "T3-0022-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-15\", \"time\": \"12:45\", \"text\": \"Appointment\"}}", "tin": 513, "tout": 156, "sec": 1.64}
+{"id": "D0-0022-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-06\", \"title\": \"Meeting\"}}", "tin": 498, "tout": 163, "sec": 1.67}
+{"id": "D0-0022-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"add_calendar_entry\",\"arguments\":{\"date\":\"2027-07-06\",\"title\":\"Meeting\"}}", "tin": 494, "tout": 154, "sec": 1.16}
+{"id": "D0-0022-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-06\", \"title\": \"Meeting\"}}", "tin": 499, "tout": 224, "sec": 1.4}
+{"id": "D1-0022-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-11-13\", \"title\": \"Class\"}}", "tin": 498, "tout": 197, "sec": 1.33}
+{"id": "D1-0022-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-11-10\", \"title\": \"Class\"}}", "tin": 494, "tout": 155, "sec": 1.46}
+{"id": "D1-0022-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"add_calendar_entry\",\"arguments\":{\"date\":\"2027-11-09\",\"title\":\"Class\"}}", "tin": 500, "tout": 196, "sec": 1.93}
+{"id": "A0-0023-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Bilal\",\"amount\":4956000}}", "tin": 501, "tout": 109, "sec": 1.31}
+{"id": "A0-0023-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Bilal\",\"amount\":4956000}}", "tin": 499, "tout": 215, "sec": 1.38}
+{"id": "A0-0023-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 4956000}}", "tin": 503, "tout": 175, "sec": 1.75}
+{"id": "A1-0023-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"Film\", \"count\": 77}}", "tin": 501, "tout": 125, "sec": 1.14}
+{"id": "A1-0023-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"book_tickets\",\"arguments\":{\"event\":\"Film\",\"count\":77}}", "tin": 499, "tout": 313, "sec": 1.75}
+{"id": "A1-0023-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"Film\", \"count\": 77}}", "tin": 499, "tout": 121, "sec": 1.12}
+{"id": "A2-0023-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 560}}", "tin": 500, "tout": 96, "sec": 1.16}
+{"id": "A2-0023-hi", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Ali\",\n    \"amount\": 568\n  }\n}", "tin": 501, "tout": 125, "sec": 1.37}
+{"id": "A2-0023-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Ali\",\"amount\":507}}", "tin": 496, "tout": 478, "sec": 2.36}
+{"id": "A3-0023-ur", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"حمزہ\",\n    \"amount\": 2768000\n  }\n}", "tin": 506, "tout": 181, "sec": 1.31}
+{"id": "A3-0023-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Hamza\", \"amount\": 7068000}}", "tin": 508, "tout": 213, "sec": 1.41}
+{"id": "A3-0023-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Humza\", \"amount\": 2768000}}", "tin": 508, "tout": 248, "sec": 1.6}
+{"id": "A4-0023-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 12500000}}", "tin": 501, "tout": 262, "sec": 1.51}
+{"id": "A4-0023-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 12500000}}", "tin": 499, "tout": 149, "sec": 1.19}
+{"id": "A4-0023-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 10000000}}", "tin": 496, "tout": 273, "sec": 1.99}
+{"id": "A5-0023-ur", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"ریحان\",\n    \"amount\": 3300\n  }\n}", "tin": 501, "tout": 102, "sec": 1.44}
+{"id": "A5-0023-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 300}}", "tin": 496, "tout": 115, "sec": 1.57}
+{"id": "A6-0023-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Fatima\", \"amount\": 35000000}}", "tin": 504, "tout": 203, "sec": 1.29}
+{"id": "A5-0023-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 3300}}", "tin": 501, "tout": 126, "sec": 1.46}
+{"id": "A6-0023-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Fatima\", \"amount\": 35000000}}", "tin": 504, "tout": 110, "sec": 1.07}
+{"id": "A6-0023-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Fatima\",\"amount\":35000000}}", "tin": 502, "tout": 163, "sec": 1.65}
+{"id": "T0-0023-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-18\", \"time\": \"13:30\", \"text\": \"کلاس ہے\"}}", "tin": 503, "tout": 148, "sec": 1.12}
+{"id": "T0-0023-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-18\", \"time\": \"13:30\", \"text\": \"class\"}}", "tin": 500, "tout": 160, "sec": 1.22}
+{"id": "T0-0023-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-18\", \"time\": \"13:30\", \"text\": \"Class\"}}", "tin": 504, "tout": 197, "sec": 1.51}
+{"id": "T1-0023-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"set_reminder\",\"arguments\":{\"date\":\"2026-06-06\",\"time\":\"06:00\",\"text\":\"Class at 6 AM\"}}", "tin": 500, "tout": 177, "sec": 1.27}
+{"id": "T1-0023-hi", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"set_reminder\",\n  \"arguments\": {\n    \"date\": \"2026-06-06\",\n    \"time\": \"06:00\",\n    \"text\": \"Class\"\n  }\n}", "tin": 500, "tout": 191, "sec": 1.35}
+{"id": "T1-0023-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-06\", \"time\": \"06:00\", \"text\": \"Class\"}}", "tin": 497, "tout": 252, "sec": 2.16}
+{"id": "T2-0023-ur", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"set_reminder\",\n  \"arguments\": {\n    \"date\": \"2026-12-08\",\n    \"time\": \"13:30\",\n    \"text\": \"Flight\"\n  }\n}", "tin": 505, "tout": 161, "sec": 1.16}
+{"id": "T2-0023-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-08\", \"time\": \"13:30\", \"text\": \"flight\"}}", "tin": 498, "tout": 118, "sec": 1.05}
+{"id": "T2-0023-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"set_reminder\",\"arguments\":{\"date\":\"2026-12-08\",\"time\":\"13:30\",\"text\":\"फ़्लाइट है\"}}", "tin": 503, "tout": 177, "sec": 1.28}
+{"id": "T3-0023-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-14\", \"time\": \"15:10\", \"text\": \"کلاس\"}}", "tin": 505, "tout": 153, "sec": 1.19}
+{"id": "T3-0023-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"set_reminder\",\"arguments\":{\"date\":\"2026-10-14\",\"time\":\"15:10\",\"text\":\"Class\"}}", "tin": 505, "tout": 186, "sec": 1.31}
+{"id": "T3-0023-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"set_reminder\",\"arguments\":{\"date\":\"2026-10-14\",\"time\":\"15:00\",\"text\":\"Class\"}}", "tin": 499, "tout": 500, "sec": 2.61}
+{"id": "D0-0023-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-07-27\", \"title\": \"Class\"}}", "tin": 497, "tout": 154, "sec": 1.25}
