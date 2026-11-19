@@ -1,0 +1,30 @@
+{
+ "version": "v1-provisional",
+ "frozen": "2026-11-19",
+ "generator_commit": "5268e57",
+ "seed": 7,
+ "per_category_pairs": 250,
+ "n_items": 9750,
+ "categories": {
+  "A0_digits": 750,
+  "A1_irregular": 750,
+  "A2_compose": 750,
+  "A3_lakh_crore": 750,
+  "A4_frac_scale": 750,
+  "A5_sau_over_ten": 750,
+  "A6_mixed": 750,
+  "D0_aaj": 750,
+  "D1_deixis_tense": 750,
+  "T0_digits": 750,
+  "T1_plain_clock": 750,
+  "T2_frac_clock": 750,
+  "T3_minutes": 750
+ },
+ "sha256": "05da39447386c3c122bca0750d47477051c9a55a2a71b793db3d0fe8b30cb6fd",
+ "pending_native": {
+  "rom_spelling": 51,
+  "ur_spelling": 72,
+  "gold_dispute": 2
+ },
+ "note": "Provisional: the native speaker's 13-row short list is pending. 'gold_dispute' items are excluded from headline numbers; 'ur_spelling'/'rom_spelling' items may switch to another attested spelling (gold unchanged) and are reported with a sensitivity check."
+}
