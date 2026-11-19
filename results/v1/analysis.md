@@ -1,7 +1,7 @@
 # v1 full-benchmark analysis
 
 Complete runs (all 9750 items): 7. Partial (not in tables): Qwen/Qwen3-8B 5040.
-Frontier models (3,900-item subset, 300 per category): kaggle:google/gemini-3.5-flash-lite, kaggle:gpt-oss-120b.
+Frontier models (subset: 3,900 items, 300 per category, minus 13 stale ids = 3887): kaggle:google/gemini-3.5-flash-lite, kaggle:gpt-oss-120b.
 
 ## 1. Main result, full v1 (9,750 items)
 
@@ -15,19 +15,19 @@ Frontier models (3,900-item subset, 300 per category): kaggle:google/gemini-3.5-
 | Qalb-1.0 8B (Urdu) | 11.8 [10.7, 13.0] | 13.5 | 2.8 | 19.2 | 78.7 | +66.8 | 99.3 |
 | Alif-1.0 8B (Urdu) | 11.5 [10.4, 12.7] | 10.7 | 4.9 | 19.0 | 81.7 | +70.1 | 100.0 |
 
-## 2. Frontier subset (3,900 items, 300 per category), all models
+## 2. Frontier subset (3887 items), all models
 
 | Model | Words | Urdu | Roman | Devanagari | Digits | Gap |
 |---|---|---|---|---|---|---|
-| Qwen3 1.7B | 4.5 | 3.5 | 2.0 | 8.0 | 83.7 | +79.2 |
-| Qwen3 4B | 10.5 | 11.5 | 6.0 | 14.0 | 83.8 | +73.3 |
-| Qwen3.5 2B | 3.2 | 1.2 | 3.2 | 5.2 | 92.5 | +89.2 |
-| Qwen3.5 4B | 10.0 | 11.0 | 7.5 | 11.5 | 88.5 | +78.5 |
-| Qwen3.5 9B | 23.3 | 23.8 | 14.0 | 32.2 | 93.8 | +70.5 |
-| Qalb-1.0 8B (Urdu) | 12.1 | 14.8 | 3.2 | 18.2 | 77.5 | +65.4 |
-| Alif-1.0 8B (Urdu) | 11.8 | 10.8 | 5.5 | 19.0 | 82.0 | +70.2 |
+| Qwen3 1.7B | 4.5 | 3.5 | 2.0 | 8.0 | 83.7 | +79.1 |
+| Qwen3 4B | 10.5 | 11.6 | 6.0 | 14.0 | 83.8 | +73.3 |
+| Qwen3.5 2B | 3.3 | 1.3 | 3.2 | 5.2 | 92.5 | +89.2 |
+| Qwen3.5 4B | 10.0 | 11.1 | 7.5 | 11.5 | 88.5 | +78.5 |
+| Qwen3.5 9B | 23.4 | 24.1 | 14.0 | 32.2 | 93.8 | +70.4 |
+| Qalb-1.0 8B (Urdu) | 12.1 | 14.9 | 3.2 | 18.2 | 77.5 | +65.4 |
+| Alif-1.0 8B (Urdu) | 11.8 | 10.9 | 5.5 | 19.0 | 82.0 | +70.2 |
 | kaggle:google/gemini-3.5-flash-lite | 91.0 | 92.2 | 82.8 | 98.0 | 99.2 | +8.2 |
-| kaggle:gpt-oss-120b | 55.5 | 60.0 | 37.5 | 69.0 | 96.8 | +41.3 |
+| kaggle:gpt-oss-120b | 55.5 | 60.0 | 37.5 | 69.0 | 96.8 | +41.4 |
 
 ## 3. Accuracy by category and script (mean over the complete open-model runs)
 
@@ -66,9 +66,9 @@ Frontier models (3,900-item subset, 300 per category): kaggle:google/gemini-3.5-
 ## 4. Error taxonomy (frontier models, subset): share of errors per category
 
 - **A0_digits** (18 errors): no valid JSON call 67%; scale slip (x10^k) 33%
-- **A1_irregular** (221 errors): numeral misread 90%; no valid JSON call 7%; other 2%
-- **A2_compose** (193 errors): one component misread 76%; other 16%; one component dropped 4%; no valid JSON call 4%; missing field 1%
-- **A3_lakh_crore** (238 errors): one component misread 37%; other 30%; numeral misread 23%; no valid JSON call 7%; scale slip (x10^k) 2%; missing field 1%; one component dropped 1%
+- **A1_irregular** (219 errors): numeral misread 90%; no valid JSON call 7%; other 2%
+- **A2_compose** (192 errors): one component misread 76%; other 16%; one component dropped 4%; no valid JSON call 4%; missing field 1%
+- **A3_lakh_crore** (234 errors): one component misread 37%; other 30%; numeral misread 22%; no valid JSON call 6%; scale slip (x10^k) 2%; missing field 1%; one component dropped 1%
 - **A4_frac_scale** (198 errors): fraction misread 52%; fraction dropped 35%; other 5%; no valid JSON call 5%; scale slip (x10^k) 4%
 - **A5_sau_over_ten** (135 errors): numeral misread 67%; other 24%; scale slip (x10^k) 4%; no valid JSON call 4%; missing field 1%
 - **A6_mixed** (65 errors): fraction misread 71%; no valid JSON call 17%; scale slip (x10^k) 12%

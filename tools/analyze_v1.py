@@ -24,6 +24,9 @@ from stl.lexicon import FRACTIONS  # noqa: E402
 
 ITEMS = {json.loads(l)["id"]: json.loads(l) for l in gzip.open("data/v1/items.jsonl.gz", "rt", encoding="utf-8")}
 SUBSET = {l.strip() for l in open("data/v1/frontier_subset_ids.txt", encoding="utf-8") if l.strip()}
+# 13 subset items whose Flash-Lite answers predate the v1 freeze (rerun pending); left out for every model
+STALE = {l.strip() for l in open("data/v1/frontier_rerun_ids.txt", encoding="utf-8") if l.strip()}
+SUBSET -= STALE
 CATS = sorted({it["category"] for it in ITEMS.values()})
 SCRIPTS = ("ur", "rom", "hi")
 # (display name, family, size in B params for the x axis; E2B/E4B = effective size as named by Google)
@@ -173,7 +176,7 @@ def main():
     full_paths = sorted(glob.glob("results/raw/v1full/*/out_*.jsonl"))
     full_paths = [p for p in full_paths if "__recheck" not in p]
     runs = load(full_paths)
-    api = load(sorted(glob.glob("results/raw/api/out_kaggle__*.jsonl")))
+    api = load(sorted(glob.glob("results/raw/api/out_kaggle__*.jsonl")) + sorted(glob.glob("results/raw/v1api/out_*.jsonl")))
     complete = {m: o for m, o in runs.items() if len(o) == len(ITEMS)}
     partial = {m: len(o) for m, o in runs.items() if len(o) != len(ITEMS)}
     frontier = {m: o for m, o in api.items() if SUBSET <= set(o)}
@@ -182,7 +185,7 @@ def main():
     lines = ["# v1 full-benchmark analysis", "",
              f"Complete runs (all {len(ITEMS)} items): {len(complete)}. Partial (not in tables): "
              + (", ".join(f"{m} {n}" for m, n in partial.items()) or "none") + ".",
-             f"Frontier models (3,900-item subset, 300 per category): {', '.join(sorted(frontier)) or 'none'}.", ""]
+             f"Frontier models (subset: 3,900 items, 300 per category, minus {len(STALE)} stale ids = {len(SUBSET)}): {', '.join(sorted(frontier)) or 'none'}.", ""]
 
     def scores(outs, ids):
         rows = []
@@ -222,7 +225,7 @@ def main():
         lines.append(f"| {name(m)} | {r['words']:.1f} [{r['words_ci'][0]:.1f}, {r['words_ci'][1]:.1f}] | "
                      f"{r['by_script']['ur']:.1f} | {r['by_script']['rom']:.1f} | {r['by_script']['hi']:.1f} | "
                      f"{r['digits']:.1f} | {r['gap']:+.1f} | {r['valid_json']:.1f} |")
-    lines += ["", "## 2. Frontier subset (3,900 items, 300 per category), all models", "",
+    lines += ["", f"## 2. Frontier subset ({len(SUBSET)} items), all models", "",
               "| Model | Words | Urdu | Roman | Devanagari | Digits | Gap |", "|---|---|---|---|---|---|---|"]
     for m in order + sorted(frontier):
         r = res["subset"][m]
