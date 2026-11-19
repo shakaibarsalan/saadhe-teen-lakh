@@ -18,6 +18,7 @@ import argparse, gzip, json, os, random, sys, time
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--model", required=True)
+ap.add_argument("--name", default="", help="model name for the output file/records (default: --model; set it when --model is a local folder)")
 ap.add_argument("--items", required=True)
 ap.add_argument("--out", required=True)
 ap.add_argument("--skip-done", nargs="*", default=[], help="output files whose ids are already answered")
@@ -36,7 +37,8 @@ done_elsewhere = set()
 for p in a.skip_done:
     done_elsewhere |= {json.loads(l)["id"] for l in open(p, encoding="utf-8") if l.strip()}
 os.makedirs(a.out, exist_ok=True)
-slug = a.model.replace("/", "__")
+name = a.name or a.model
+slug = name.replace("/", "__")
 label = f"{a.dtype}-mac-{a.backend}"
 
 
@@ -98,7 +100,7 @@ for path, todo in jobs:
             else:   # mlx-lm default sampler is greedy (temp 0)
                 texts = [generate(model, tok, prompt=batch[0][1], max_tokens=MAX_NEW, verbose=False)]
             for (it, _), txt in zip(batch, texts):
-                f.write(json.dumps({"id": it["id"], "model": a.model, "dtype": label, "out": txt}, ensure_ascii=False) + "\n")
+                f.write(json.dumps({"id": it["id"], "model": name, "dtype": label, "out": txt}, ensure_ascii=False) + "\n")
             f.flush()
             n = b + len(batch)
             if n % 200 < len(batch) or n == len(ps):
