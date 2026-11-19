@@ -38,31 +38,33 @@ def tax(which, c, e):
 
 
 print(f"complete open-model runs: {len(C)} ({', '.join(sorted(C))})")
-check("number of complete open models ('seven')", 7, len(C), 0.5)
+check("number of complete open models ('eight')", 8, len(C), 0.5)
 dig = [v["digits"] for v in C.values()]
 wor = [v["words"] for v in C.values()]
 gap = [v["gap"] for v in C.values()]
 check("digits min (79)", 79, round(min(dig)), 0.5); check("digits max (94)", 94, round(max(dig)), 0.5)
-check("words min (3)", 3, round(min(wor)), 0.5); check("words max (23)", 23, round(max(wor)), 0.5)
-check("gap min (67)", 67, round(min(gap)), 0.5); check("gap max (89)", 89, round(max(gap)), 0.5)
+check("words min (3)", 3, round(min(wor)), 0.5); check("words max (30)", 30, round(max(wor)), 0.5)
+check("gap min (63)", 63, round(min(gap)), 0.5); check("gap max (89)", 89, round(max(gap)), 0.5)
 urdu = [C[m]["words"] for m in C if m.startswith(("enstazao", "large-traversaal"))]
 check("Urdu-adapted min (11.5)", 11.5, round(min(urdu), 1)); check("Urdu-adapted max (11.8)", 11.8, round(max(urdu), 1))
 check("Urdu-adapted digits min (79)", 79, round(min(C[m]["digits"] for m in C if m.startswith(("enstazao", "large-traversaal")))), 0.5)
 check("Urdu-adapted digits max (82)", 82, round(max(C[m]["digits"] for m in C if m.startswith(("enstazao", "large-traversaal")))), 0.5)
 check("Qwen3.5-9B words (23.1)", 23.1, round(C["Qwen/Qwen3.5-9B"]["words"], 1))
+check("Gemma 4 E2B words (30.1)", 30.1, round(C["google/gemma-4-E2B-it"]["words"], 1))
+check("Gemma 4 E2B is the best complete model (1 = true)", 1, int(max(C, key=lambda m: C[m]["words"]) == "google/gemma-4-E2B-it"), 0.5)
 best_hi = sum(max(v["by_script"], key=v["by_script"].get) == "hi" for v in C.values())
 worst_rom = sum(min(v["by_script"], key=v["by_script"].get) == "rom" for v in C.values())
 check("Devanagari best for all", len(C), best_hi, 0.5)
-check("Roman worst for six", 6, worst_rom, 0.5)
-for c, p, nd in (("D0_aaj", 99, 0), ("T0_digits", 92, 0), ("T1_plain_clock", 62, 0), ("A1_irregular", 4, 0),
-                 ("T2_frac_clock", 5, 0), ("A3_lakh_crore", 6, 0), ("A4_frac_scale", 9.5, 1), ("A6_mixed", 37.5, 1), ("A0_digits", 80, 0)):
+check("Roman worst for seven", 7, worst_rom, 0.5)
+for c, p, nd in (("D0_aaj", 99, 0), ("T0_digits", 93, 0), ("T1_plain_clock", 65, 0), ("A1_irregular", 5, 0),
+                 ("T2_frac_clock", 10, 0), ("A3_lakh_crore", 7, 0), ("A4_frac_scale", 11.7, 1), ("A6_mixed", 37.4, 1), ("A0_digits", 81, 0)):
     check(f"category mean {c}", p, round(cat_mean(c), nd), 0.5 if nd == 0 else 0.051)
 check("A0 errors that are x10^k", 93, round(tax("taxonomy_open", "A0_digits", "scale slip (x10^k)")), 0.5)
 check("A1 numeral misread", 90, round(tax("taxonomy_open", "A1_irregular", "numeral misread")), 0.5)
-check("A4 fraction dropped", 33, round(tax("taxonomy_open", "A4_frac_scale", "fraction dropped")), 0.5)
-check("A4 fraction misread", 48, round(tax("taxonomy_open", "A4_frac_scale", "fraction misread")), 0.5)
+check("A4 fraction dropped", 32, round(tax("taxonomy_open", "A4_frac_scale", "fraction dropped")), 0.5)
+check("A4 fraction misread", 49, round(tax("taxonomy_open", "A4_frac_scale", "fraction misread")), 0.5)
 check("T2 minutes dropped", 45, round(tax("taxonomy_open", "T2_frac_clock", "minutes dropped (on the hour)")), 0.5)
-check("D1 read as today", 59, round(tax("taxonomy_open", "D1_deixis_tense", "read as today")), 0.5)
+check("D1 read as today", 58, round(tax("taxonomy_open", "D1_deixis_tense", "read as today")), 0.5)
 check("D1 tense flipped", 17, round(tax("taxonomy_open", "D1_deixis_tense", "tense flipped (past<->future)")), 0.5)
 check("frontier T3 'bajne mein' as past", 24, round(tax("taxonomy_frontier", "T3_minutes", "'bajne mein' (to) read as past")), 0.5)
 # gpt-oss real-date answers on D items of the subset

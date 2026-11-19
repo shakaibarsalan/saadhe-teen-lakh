@@ -398,6 +398,63 @@
     "T3_minutes|rom": 0.4,
     "T3_minutes|hi": 13.6
    }
+  },
+  "google/gemma-4-E2B-it": {
+   "n": 9750,
+   "valid_json": 99.36410256410257,
+   "words": 30.133333333333333,
+   "words_ci": [
+    28.51766654463393,
+    31.79981490978098
+   ],
+   "digits": 93.4,
+   "gap": 63.26666666666667,
+   "by_script": {
+    "ur": 27.0,
+    "rom": 12.5,
+    "hi": 50.9
+   },
+   "cells": {
+    "A0_digits|ur": 87.6,
+    "A0_digits|rom": 84.4,
+    "A0_digits|hi": 89.6,
+    "A1_irregular|ur": 0.4,
+    "A1_irregular|rom": 0.0,
+    "A1_irregular|hi": 24.8,
+    "A2_compose|ur": 15.6,
+    "A2_compose|rom": 2.8,
+    "A2_compose|hi": 42.8,
+    "A3_lakh_crore|ur": 8.4,
+    "A3_lakh_crore|rom": 3.6,
+    "A3_lakh_crore|hi": 19.2,
+    "A4_frac_scale|ur": 35.6,
+    "A4_frac_scale|rom": 3.2,
+    "A4_frac_scale|hi": 42.0,
+    "A5_sau_over_ten|ur": 19.6,
+    "A5_sau_over_ten|rom": 3.6,
+    "A5_sau_over_ten|hi": 54.4,
+    "A6_mixed|ur": 37.6,
+    "A6_mixed|rom": 38.8,
+    "A6_mixed|hi": 34.8,
+    "D0_aaj|ur": 100.0,
+    "D0_aaj|rom": 100.0,
+    "D0_aaj|hi": 100.0,
+    "D1_deixis_tense|ur": 14.4,
+    "D1_deixis_tense|rom": 42.8,
+    "D1_deixis_tense|hi": 64.0,
+    "T0_digits|ur": 99.6,
+    "T0_digits|rom": 99.2,
+    "T0_digits|hi": 100.0,
+    "T1_plain_clock|ur": 97.2,
+    "T1_plain_clock|rom": 67.6,
+    "T1_plain_clock|hi": 100.0,
+    "T2_frac_clock|ur": 57.6,
+    "T2_frac_clock|rom": 4.0,
+    "T2_frac_clock|hi": 72.8,
+    "T3_minutes|ur": 30.0,
+    "T3_minutes|rom": 6.0,
+    "T3_minutes|hi": 50.8
+   }
   }
  },
  "subset": {
@@ -800,6 +857,63 @@
     "T3_minutes|hi": 13.0
    }
   },
+  "google/gemma-4-E2B-it": {
+   "n": 3887,
+   "valid_json": 99.27965011577052,
+   "words": 30.460251046025103,
+   "words_ci": [
+    27.916808077747728,
+    33.12892139977456
+   ],
+   "digits": 93.66666666666667,
+   "gap": 63.206415620641565,
+   "by_script": {
+    "ur": 28.10126582278481,
+    "rom": 13.0,
+    "hi": 50.25
+   },
+   "cells": {
+    "A0_digits|ur": 92.0,
+    "A0_digits|rom": 80.0,
+    "A0_digits|hi": 91.0,
+    "A1_irregular|ur": 1.0526315789473684,
+    "A1_irregular|rom": 0.0,
+    "A1_irregular|hi": 25.0,
+    "A2_compose|ur": 20.408163265306122,
+    "A2_compose|rom": 4.0,
+    "A2_compose|hi": 49.0,
+    "A3_lakh_crore|ur": 9.574468085106384,
+    "A3_lakh_crore|rom": 4.0,
+    "A3_lakh_crore|hi": 20.0,
+    "A4_frac_scale|ur": 37.0,
+    "A4_frac_scale|rom": 2.0,
+    "A4_frac_scale|hi": 40.0,
+    "A5_sau_over_ten|ur": 19.0,
+    "A5_sau_over_ten|rom": 5.0,
+    "A5_sau_over_ten|hi": 54.0,
+    "A6_mixed|ur": 37.0,
+    "A6_mixed|rom": 38.0,
+    "A6_mixed|hi": 34.0,
+    "D0_aaj|ur": 100.0,
+    "D0_aaj|rom": 100.0,
+    "D0_aaj|hi": 100.0,
+    "D1_deixis_tense|ur": 15.0,
+    "D1_deixis_tense|rom": 45.0,
+    "D1_deixis_tense|hi": 63.0,
+    "T0_digits|ur": 100.0,
+    "T0_digits|rom": 99.0,
+    "T0_digits|hi": 100.0,
+    "T1_plain_clock|ur": 95.0,
+    "T1_plain_clock|rom": 65.0,
+    "T1_plain_clock|hi": 100.0,
+    "T2_frac_clock|ur": 58.0,
+    "T2_frac_clock|rom": 5.0,
+    "T2_frac_clock|hi": 73.0,
+    "T3_minutes|ur": 30.0,
+    "T3_minutes|rom": 4.0,
+    "T3_minutes|hi": 50.0
+   }
+  },
   "kaggle:google/gemini-3.5-flash-lite": {
    "n": 3887,
    "valid_json": 99.92281965526112,
@@ -920,117 +1034,118 @@
  },
  "taxonomy_open": {
   "A1_irregular": {
-   "numeral misread": 4519,
-   "other": 459,
-   "no valid JSON call": 24,
-   "scale slip (x10^k)": 4,
-   "missing field": 35
+   "numeral misread": 5169,
+   "other": 492,
+   "no valid JSON call": 25,
+   "missing field": 38,
+   "scale slip (x10^k)": 4
   },
   "A2_compose": {
-   "other": 2665,
-   "numeral misread": 364,
-   "one component dropped": 322,
-   "one component misread": 1327,
-   "scale slip (x10^k)": 11,
-   "no valid JSON call": 20,
+   "other": 2911,
+   "one component dropped": 396,
+   "one component misread": 1564,
+   "numeral misread": 401,
+   "scale slip (x10^k)": 12,
+   "no valid JSON call": 22,
    "missing field": 46
   },
   "A3_lakh_crore": {
-   "numeral misread": 1056,
-   "scale slip (x10^k)": 304,
-   "other": 2859,
-   "one component dropped": 199,
-   "one component misread": 432,
-   "no valid JSON call": 21,
+   "scale slip (x10^k)": 382,
+   "other": 3236,
+   "numeral misread": 1174,
+   "one component misread": 498,
+   "no valid JSON call": 47,
+   "one component dropped": 206,
    "missing field": 50
   },
   "A4_frac_scale": {
-   "fraction misread": 2294,
-   "other": 831,
-   "scale slip (x10^k)": 49,
-   "fraction dropped": 1549,
+   "fraction dropped": 1690,
+   "other": 877,
+   "fraction misread": 2599,
+   "no valid JSON call": 4,
+   "scale slip (x10^k)": 101,
    "missing field": 28
   },
   "A5_sau_over_ten": {
-   "numeral misread": 2188,
-   "other": 1727,
-   "scale slip (x10^k)": 521,
+   "other": 1942,
+   "numeral misread": 2472,
+   "scale slip (x10^k)": 578,
    "no valid JSON call": 5,
    "missing field": 37
   },
-  "T0_digits": {
-   "hour misread": 69,
-   "AM/PM (12 h)": 268,
-   "hour off by one": 29,
-   "minutes wrong": 8,
-   "paune hour not decremented": 2,
-   "missing field": 45,
-   "hour off by one + AM/PM": 1
-  },
-  "T1_plain_clock": {
-   "hour off by one": 436,
-   "other": 92,
-   "hour misread": 1102,
-   "minutes wrong": 122,
-   "AM/PM (12 h)": 64,
-   "hour off by one + AM/PM": 24,
-   "missing field": 134,
-   "no valid JSON call": 7,
-   "unparseable time": 6
-  },
   "T2_frac_clock": {
-   "minutes dropped (on the hour)": 2245,
-   "other": 229,
-   "hour misread": 241,
-   "minutes wrong": 1894,
-   "hour off by one": 176,
+   "minutes dropped (on the hour)": 2407,
+   "other": 291,
+   "minutes wrong": 2018,
+   "hour off by one": 222,
+   "hour misread": 254,
+   "AM/PM (12 h)": 7,
+   "unparseable time": 28,
    "missing field": 148,
-   "AM/PM (12 h)": 1,
-   "no valid JSON call": 7,
-   "unparseable time": 27
+   "no valid JSON call": 7
   },
   "T3_minutes": {
-   "minutes wrong": 840,
-   "minutes dropped (on the hour)": 1080,
-   "other": 965,
-   "hour misread": 222,
+   "minutes wrong": 978,
+   "'bajne mein' (to) read as past": 946,
+   "other": 1038,
+   "minutes dropped (on the hour)": 1180,
+   "hour off by one": 145,
+   "hour misread": 233,
+   "hour off by one + AM/PM": 2,
    "AM/PM (12 h)": 19,
-   "'bajne mein' (to) read as past": 766,
-   "hour off by one": 115,
    "missing field": 155,
    "unparseable time": 225,
-   "no valid JSON call": 4,
-   "hour off by one + AM/PM": 1
+   "no valid JSON call": 4
   },
   "D1_deixis_tense": {
-   "tense flipped (past<->future)": 694,
-   "read as today": 2388,
-   "kal<->parson confused": 811,
+   "read as today": 2613,
+   "tense flipped (past<->future)": 781,
+   "kal<->parson confused": 946,
    "other": 98,
    "ignored the stated today": 4,
    "missing field": 44,
    "no valid JSON call": 1
   },
   "A6_mixed": {
-   "scale slip (x10^k)": 1519,
-   "fraction misread": 1270,
-   "other": 473,
-   "missing field": 15,
-   "no valid JSON call": 4
+   "scale slip (x10^k)": 1780,
+   "fraction misread": 1440,
+   "no valid JSON call": 33,
+   "other": 485,
+   "missing field": 15
+  },
+  "T1_plain_clock": {
+   "hour misread": 1173,
+   "hour off by one": 451,
+   "minutes wrong": 123,
+   "AM/PM (12 h)": 65,
+   "other": 92,
+   "hour off by one + AM/PM": 24,
+   "missing field": 134,
+   "no valid JSON call": 7,
+   "unparseable time": 6
+  },
+  "A0_digits": {
+   "scale slip (x10^k)": 1084,
+   "other": 43,
+   "one component dropped": 5,
+   "missing field": 13,
+   "no valid JSON call": 6,
+   "fraction misread": 5,
+   "one component misread": 6
+  },
+  "T0_digits": {
+   "AM/PM (12 h)": 271,
+   "hour misread": 69,
+   "hour off by one": 29,
+   "minutes wrong": 8,
+   "paune hour not decremented": 2,
+   "missing field": 45,
+   "hour off by one + AM/PM": 1
   },
   "D0_aaj": {
    "kal<->parson confused": 28,
    "missing field": 19,
    "no valid JSON call": 11
-  },
-  "A0_digits": {
-   "scale slip (x10^k)": 996,
-   "other": 38,
-   "missing field": 13,
-   "no valid JSON call": 6,
-   "one component dropped": 2,
-   "fraction misread": 5,
-   "one component misread": 6
   }
  },
  "taxonomy_frontier": {
