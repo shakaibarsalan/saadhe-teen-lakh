@@ -1,0 +1,4 @@
+Qwen/Qwen3.5-4B	fp16	6160s
+Qwen/Qwen3.5-9B	fp16	9650s
+enstazao/Qalb-1.0-8B-Instruct	fp16	7399s
+large-traversaal/Alif-1.0-8B-Instruct	fp16	7560s
