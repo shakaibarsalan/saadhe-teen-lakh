@@ -355,7 +355,6 @@
 {"id": "A1-0009-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"Film\", \"count\": 64}}", "tin": 496, "tout": 135, "sec": 1.08}
 {"id": "A2-0009-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 84600}}", "tin": 504, "tout": 123, "sec": 1.03}
 {"id": "A2-0009-hi", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"ज़ैनब\",\n    \"amount\": 41600\n  }\n}", "tin": 505, "tout": 167, "sec": 1.17}
-{"id": "A3-0009-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ayesha\", \"amount\": 9107000}}", "tin": 497, "tout": 148, "sec": 1.43}
 {"id": "A2-0009-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Zainab\",\"amount\":1600}}", "tin": 509, "tout": 676, "sec": 3.12}
 {"id": "A3-0009-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ayesha\", \"amount\": 9107000}}", "tin": 499, "tout": 209, "sec": 1.77}
 {"id": "A3-0009-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ayesha\", \"amount\": 107000}}", "tin": 499, "tout": 628, "sec": 3.03}
@@ -747,7 +746,6 @@
 {"id": "A2-0019-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 35780}}", "tin": 502, "tout": 194, "sec": 1.57}
 {"id": "A2-0019-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 48788}}", "tin": 501, "tout": 249, "sec": 2.09}
 {"id": "A2-0019-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Ali\",\"amount\":47788}}", "tin": 508, "tout": 120, "sec": 1.64}
-{"id": "A3-0019-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 7500000}}", "tin": 495, "tout": 114, "sec": 1.03}
 {"id": "A3-0019-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Kabir\",\"amount\":5500000}}", "tin": 496, "tout": 127, "sec": 1.05}
 {"id": "A3-0019-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Kabir\",\"amount\":7500000}}", "tin": 495, "tout": 158, "sec": 1.41}
 {"id": "A4-0019-rom", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Rehan\",\n    \"amount\": 10000\n  }\n}", "tin": 506, "tout": 94, "sec": 1.02}
@@ -1442,7 +1440,6 @@
 {"id": "A0-0037-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سارہ\", \"amount\": 65000000}}", "tin": 500, "tout": 159, "sec": 1.17}
 {"id": "A0-0037-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sara\", \"amount\": 65000000}}", "tin": 498, "tout": 140, "sec": 1.08}
 {"id": "A0-0037-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 65000000}}", "tin": 497, "tout": 136, "sec": 1.09}
-{"id": "A1-0037-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"book_tickets\",\"arguments\":{\"event\":\"film\",\"count\":81", "tin": 480, "tout": 134, "sec": 1.54}
 {"id": "A1-0037-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"book_tickets\",\"arguments\":{\"event\":\"Film\",\"count\":1", "tin": 479, "tout": 499, "sec": 1.99}
 {"id": "A1-0037-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"book_tickets\",\"arguments\":{\"event\":\"movie\",\"count\":51", "tin": 482, "tout": 175, "sec": 1.26}
 {"id": "A2-0037-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Nia\", \"amount\": 80321}}", "tin": 506, "tout": 231, "sec": 1.51}
@@ -1642,7 +1639,6 @@
 {"id": "A2-0042-ur", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Ali\",\n    \"amount\": 2700\n  }\n}", "tin": 501, "tout": 101, "sec": 1.0}
 {"id": "A2-0042-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 2700}}", "tin": 503, "tout": 105, "sec": 1.02}
 {"id": "A2-0042-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Ali\",\"amount\":2700}}", "tin": 502, "tout": 117, "sec": 1.13}
-{"id": "A3-0042-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"سمیر\",\"amount\":159100000}}", "tin": 502, "tout": 181, "sec": 1.25}
 {"id": "A3-0042-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Sameer\",\"amount\":150000000}}", "tin": 498, "tout": 389, "sec": 2.36}
 {"id": "A3-0042-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Samir\", \"amount\": 159100000}}", "tin": 502, "tout": 366, "sec": 2.15}
 {"id": "A4-0042-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Hamza\",\"amount\":75000000}}", "tin": 504, "tout": 197, "sec": 1.53}
@@ -1715,7 +1711,6 @@
 {"id": "A0-0044-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"حمزہ\", \"amount\": 125000}}", "tin": 494, "tout": 100, "sec": 0.99}
 {"id": "A0-0044-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Hamza\",\"amount\":125000}}", "tin": 494, "tout": 67, "sec": 1.3}
 {"id": "A0-0044-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Humza\", \"amount\": 125000}}", "tin": 496, "tout": 100, "sec": 1.18}
-{"id": "A1-0044-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Sarah\",\"amount\":17000}}", "tin": 494, "tout": 110, "sec": 1.02}
 {"id": "A1-0044-rom", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Sara\",\n    \"amount\": 55000\n  }\n}", "tin": 494, "tout": 101, "sec": 0.96}
 {"id": "A1-0044-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 75000}}", "tin": 496, "tout": 111, "sec": 1.04}
 {"id": "A2-0044-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 17700}}", "tin": 501, "tout": 116, "sec": 1.06}
@@ -1799,7 +1794,6 @@
 {"id": "T1-0043-hi", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"set_reminder\",\n  \"arguments\": {\n    \"date\": \"2026-05-18\",\n    \"time\": \"10:00\",\n    \"text\": \"Appointment\"\n  }\n}", "tin": 502, "tout": 164, "sec": 92.7}
 {"id": "A2-0046-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Hamza\",\"amount\":1151}}", "tin": 502, "tout": 431, "sec": 2.31}
 {"id": "A2-0046-hi", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Hamza\",\n    \"amount\": 68751\n  }\n}", "tin": 510, "tout": 130, "sec": 1.05}
-{"id": "A3-0046-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 3600000}}", "tin": 494, "tout": 144, "sec": 1.22}
 {"id": "A3-0046-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 300000}}", "tin": 494, "tout": 86, "sec": 0.94}
 {"id": "A3-0046-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 6800000}}", "tin": 494, "tout": 103, "sec": 0.98}
 {"id": "A4-0046-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Rehan\",\"amount\":400}}", "tin": 505, "tout": 74, "sec": 0.86}
@@ -2581,7 +2575,6 @@
 {"id": "A2-0066-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Bilal\",\"amount\":200", "tin": 488, "tout": 49, "sec": 0.86}
 {"id": "A2-0066-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"بلال\",\"amount\":231", "tin": 484, "tout": 219, "sec": 1.72}
 {"id": "A2-0066-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Bilal\",\"amount\":", "tin": 484, "tout": 108, "sec": 1.43}
-{"id": "A3-0066-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Aisha\", \"amount\": 3600000}}", "tin": 484, "tout": 137, "sec": 1.47}
 {"id": "A3-0066-rom", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Ayesha\",\n    \"amount\": 350000\n  }\n}", "tin": 488, "tout": 264, "sec": 1.28}
 {"id": "A4-0066-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سمیر\", \"amount\": 45000000}}", "tin": 495, "tout": 210, "sec": 1.4}
 {"id": "A3-0066-hi", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"आयशा\",\n    \"amount\": 6800000\n ", "tin": 484, "tout": 154, "sec": 1.51}
@@ -2964,7 +2957,6 @@
 {"id": "D1-0075-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2027-09-05\", \"title\": \"Bank\"}}", "tin": 499, "tout": 183, "sec": 1.42}
 {"id": "A0-0076-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 1500000}}", "tin": 500, "tout": 63, "sec": 0.85}
 {"id": "A0-0076-rom", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Sara\",\n    \"amount\": 1500000\n  }\n}", "tin": 504, "tout": 134, "sec": 1.14}
-{"id": "A1-0076-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"عائشہ\",\"amount\":70000}}", "tin": 502, "tout": 150, "sec": 1.19}
 {"id": "A1-0076-rom", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Ayesha\",\n    \"amount\": 55000\n  }\n}", "tin": 504, "tout": 131, "sec": 1.17}
 {"id": "A1-0076-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Ayesha\",\"amount\":75000}}", "tin": 505, "tout": 110, "sec": 0.98}
 {"id": "A2-0076-ur", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"حمزہ\",\n    \"amount\": 808\n  }\n}", "tin": 503, "tout": 157, "sec": 1.43}
@@ -3003,7 +2995,6 @@
 {"id": "D1-0076-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-07-12\", \"title\": \"Party\"}}", "tin": 497, "tout": 153, "sec": 1.63}
 {"id": "A0-0077-rom", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Kabir\",\n    \"amount\": 1775000\n  }\n}", "tin": 504, "tout": 88, "sec": 1.16}
 {"id": "A0-0077-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Kabir\",\"amount\":1775000}}", "tin": 501, "tout": 137, "sec": 1.15}
-{"id": "A1-0077-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 75}}", "tin": 497, "tout": 138, "sec": 1.43}
 {"id": "A1-0077-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"book_tickets\",\"arguments\":{\"event\":\"cricket match\",\"count\":55}}", "tin": 496, "tout": 108, "sec": 1.33}
 {"id": "A1-0077-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 75}}", "tin": 497, "tout": 106, "sec": 1.33}
 {"id": "A2-0077-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 705}}", "tin": 494, "tout": 106, "sec": 0.96}
@@ -3511,7 +3502,6 @@
 {"id": "A0-0090-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Imran\",\"amount\":1575000}}", "tin": 503, "tout": 144, "sec": 1.47}
 {"id": "A0-0090-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Imran\", \"amount\": 1575000}}", "tin": 497, "tout": 124, "sec": 1.34}
 {"id": "A0-0090-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Imran\",\"amount\":1575000}}", "tin": 503, "tout": 142, "sec": 1.1}
-{"id": "A1-0090-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 64000}}", "tin": 498, "tout": 124, "sec": 1.03}
 {"id": "A1-0090-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 60000}}", "tin": 502, "tout": 103, "sec": 1.05}
 {"id": "A2-0090-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Imran\", \"amount\": 55218}}", "tin": 487, "tout": 274, "sec": 1.35}
 {"id": "A1-0090-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 3600}}", "tin": 498, "tout": 166, "sec": 1.62}
@@ -3630,7 +3620,6 @@
 {"id": "A1-0093-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"book_tickets\",\"arguments\":{\"event\":\"Cricket Match\",\"count\":1}}", "tin": 500, "tout": 244, "sec": 1.93}
 {"id": "A1-0093-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 77}}", "tin": 499, "tout": 103, "sec": 1.17}
 {"id": "A2-0093-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Fatima\",\"amount\":65100}}", "tin": 500, "tout": 125, "sec": 1.23}
-{"id": "A2-0093-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Fatima\", \"amount\": 75100}}", "tin": 500, "tout": 459, "sec": 2.82}
 {"id": "A2-0093-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Fatima\", \"amount\": 75100}}", "tin": 504, "tout": 94, "sec": 1.32}
 {"id": "A3-0093-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 316000}}", "tin": 503, "tout": 110, "sec": 1.46}
 {"id": "A3-0093-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Kabir\",\"amount\":316000}}", "tin": 505, "tout": 124, "sec": 1.44}
@@ -3709,7 +3698,6 @@
 {"id": "A1-0095-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"concert\", \"count\": 60}}", "tin": 496, "tout": 728, "sec": 3.16}
 {"id": "A2-0095-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Sameer\",\"amount\":52655}}", "tin": 502, "tout": 248, "sec": 1.74}
 {"id": "A2-0095-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Sameer\",\"amount\":52655}}", "tin": 505, "tout": 456, "sec": 2.68}
-{"id": "A3-0095-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 3600000}}", "tin": 501, "tout": 140, "sec": 1.21}
 {"id": "A2-0095-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 52655}}", "tin": 506, "tout": 353, "sec": 2.12}
 {"id": "A3-0095-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 6600000}}", "tin": 500, "tout": 172, "sec": 1.28}
 {"id": "A3-0095-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Rehan\", \"amount\": 3000000}}", "tin": 503, "tout": 283, "sec": 1.71}
@@ -3824,7 +3812,6 @@
 {"id": "A1-0098-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 35000}}", "tin": 502, "tout": 105, "sec": 0.99}
 {"id": "A1-0098-rom", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"Neha\",\n    \"amount\": 15000\n  }\n}", "tin": 497, "tout": 122, "sec": 1.49}
 {"id": "A1-0098-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 35000}}", "tin": 503, "tout": 82, "sec": 0.92}
-{"id": "A2-0098-ur", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"send_money\",\n  \"arguments\": {\n    \"recipient\": \"نیہا\",\n    \"amount\": 92225\n  }\n}", "tin": 502, "tout": 225, "sec": 1.39}
 {"id": "A2-0098-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 81225}}", "tin": 506, "tout": 128, "sec": 1.1}
 {"id": "A2-0098-rom", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Neha\", \"amount\": 1225}}", "tin": 502, "tout": 540, "sec": 2.47}
 {"id": "A3-0098-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 660", "tin": 482, "tout": 162, "sec": 1.31}
@@ -3898,3 +3885,16 @@
 {"id": "D1-0099-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-11-21\", \"title\": \"Party\"}}", "tin": 481, "tout": 160, "sec": 1.1}
 {"id": "T3-0098-ur", "model": "kaggle:gpt-oss-120b", "out": "{\n  \"name\": \"set_reminder\",\n  \"arguments\": {\n    \"date\": \"2026-01-29\",\n    \"time\": \"23:15\",\n    \"text\": \"Meeting\"\n  }\n}", "tin": 507, "tout": 245, "sec": 54.71}
 {"id": "A3-0097-hi", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 6600000}}", "tin": 501, "tout": 169, "sec": 105.44}
+{"id": "A3-0019-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Kabir\", \"amount\": 7500000}}", "tin": 495, "tout": 132, "sec": 1.22}
+{"id": "A1-0037-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"Movie\", \"count\": 81}}", "tin": 481, "tout": 158, "sec": 1.43}
+{"id": "A3-0042-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Sameer\", \"amount\": 159100000}}", "tin": 503, "tout": 221, "sec": 1.54}
+{"id": "A3-0009-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Ayesha\",\"amount\":9107000}}", "tin": 498, "tout": 159, "sec": 1.63}
+{"id": "A1-0044-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"سارہ\", \"amount\": 75000}}", "tin": 494, "tout": 74, "sec": 0.87}
+{"id": "A3-0066-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"عائشہ\",\"amount\":", "tin": 485, "tout": 126, "sec": 1.01}
+{"id": "A3-0046-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"نیہا\", \"amount\": 3600000}}", "tin": 495, "tout": 124, "sec": 1.12}
+{"id": "A1-0076-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ayesha\", \"amount\": 75000}}", "tin": 502, "tout": 113, "sec": 1.03}
+{"id": "A1-0077-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 75}}", "tin": 497, "tout": 104, "sec": 1.33}
+{"id": "A2-0093-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"فاطمہ\", \"amount\": 71100}}", "tin": 500, "tout": 119, "sec": 1.07}
+{"id": "A1-0090-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Zainab\", \"amount\": 36000}}", "tin": 498, "tout": 124, "sec": 1.11}
+{"id": "A3-0095-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\":\"send_money\",\"arguments\":{\"recipient\":\"Rehan\",\"amount\":3600000}}", "tin": 502, "tout": 198, "sec": 1.3}
+{"id": "A2-0098-ur", "model": "kaggle:gpt-oss-120b", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Niha\", \"amount\": 91225}}", "tin": 503, "tout": 121, "sec": 1.77}
