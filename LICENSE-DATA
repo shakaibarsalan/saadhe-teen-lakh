@@ -1,0 +1,6 @@
+The benchmark items (data/), the lexicon tables in src/stl/lexicon.py as data, and the released
+model outputs (results/raw/) are licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Model outputs were produced by third-party models; their use may also be subject to those models'
+own terms. The code is under the MIT License (LICENSE).
