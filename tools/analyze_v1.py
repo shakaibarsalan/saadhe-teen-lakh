@@ -24,8 +24,12 @@ from stl.lexicon import FRACTIONS  # noqa: E402
 
 ITEMS = {json.loads(l)["id"]: json.loads(l) for l in gzip.open("data/v1/items.jsonl.gz", "rt", encoding="utf-8")}
 SUBSET = {l.strip() for l in open("data/v1/frontier_subset_ids.txt", encoding="utf-8") if l.strip()}
-# 13 subset items whose Flash-Lite answers predate the v1 freeze (rerun pending); left out for every model
-STALE = {l.strip() for l in open("data/v1/frontier_rerun_ids.txt", encoding="utf-8") if l.strip()}
+# 13 subset items whose first Flash-Lite answers predate the v1 freeze. They were rerun on the v1 wording on
+# 24 Nov (results/raw/v1api/, loaded after results/raw/api/, so the rerun wins); an id stays excluded for
+# every model only while it has no rerun answer.
+_RERUN = "results/raw/v1api/out_kaggle__google__gemini-3.5-flash-lite.jsonl"
+_rerun_done = {json.loads(l)["id"] for l in open(_RERUN, encoding="utf-8") if l.strip()} if os.path.exists(_RERUN) else set()
+STALE = {l.strip() for l in open("data/v1/frontier_rerun_ids.txt", encoding="utf-8") if l.strip()} - _rerun_done
 SUBSET -= STALE
 CATS = sorted({it["category"] for it in ITEMS.values()})
 SCRIPTS = ("ur", "rom", "hi")

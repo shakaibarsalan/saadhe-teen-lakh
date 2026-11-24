@@ -75,19 +75,28 @@ check("A4 fraction misread", 49, round(tax("taxonomy_open", "A4_frac_scale", "fr
 check("T2 minutes dropped", 44, round(tax("taxonomy_open", "T2_frac_clock", "minutes dropped (on the hour)")), 0.5)
 check("D1 read as today", 55, round(tax("taxonomy_open", "D1_deixis_tense", "read as today")), 0.5)
 check("D1 tense flipped", 17, round(tax("taxonomy_open", "D1_deixis_tense", "tense flipped (past<->future)")), 0.5)
-check("frontier T3 'bajne mein' as past", 38, round(tax("taxonomy_frontier", "T3_minutes", "'bajne mein' (to) read as past")), 0.5)
+check("frontier T3 'bajne mein' as past", 37, round(tax("taxonomy_frontier", "T3_minutes", "'bajne mein' (to) read as past")), 0.5)
 # gpt-oss real-date answers on D items of the subset
 oss = an.load(["results/raw/api/out_kaggle__gpt-oss-120b.jsonl"])["kaggle:gpt-oss-120b"]
 dids = [i for i in an.SUBSET if an.ITEMS[i]["category"].startswith("D")]
 check("gpt-oss D answers (600)", 600, len(dids), 0.5)
 check("gpt-oss 'ignored the stated today' (58)", 58, sum(an.classify(an.ITEMS[i], oss[i]) == "ignored the stated today" for i in dids), 0.5)
 fl, go = S["kaggle:google/gemini-3.5-flash-lite"], S["kaggle:gpt-oss-120b"]
-check("subset size (3887)", 3887, len(an.SUBSET), 0.5)
+check("subset size (3900)", 3900, len(an.SUBSET), 0.5)
 check("Flash-Lite words", 91.0, round(fl["words"], 1)); check("Flash-Lite digits", 99.2, round(fl["digits"], 1))
 check("gpt-oss words", 55.5, round(go["words"], 1))
 check("Flash-Lite Roman", 82.8, round(fl["by_script"]["rom"], 1)); check("gpt-oss Roman", 37.5, round(go["by_script"]["rom"], 1))
 fm = lambda c: round(sum(fl["cells"][f"{c}|{s}"] for s in ("ur", "rom", "hi")) / 3, 1)
-check("Flash-Lite A3", 70.5, fm("A3_lakh_crore")); check("Flash-Lite A4", 85.7, fm("A4_frac_scale")); check("Flash-Lite A1", 87.1, fm("A1_irregular"))
+check("Flash-Lite A3", 71.0, fm("A3_lakh_crore")); check("Flash-Lite A4", 85.7, fm("A4_frac_scale")); check("Flash-Lite A1", 87.3, fm("A1_irregular"))
+g36, g31 = S["kaggle:google/gemini-3.6-flash"], S["gemini:gemma-4-31b-it"]
+check("Gemini 3.6 Flash words (99.9)", 99.9, round(g36["words"], 1))
+check("Gemma 4 31B words (91.5)", 91.5, round(g31["words"], 1)); check("Gemma 4 31B Roman (85.1)", 85.1, round(g31["by_script"]["rom"], 1))
+check("Gemma 4 31B digits (100)", 100, round(g31["digits"]), 0.5)
+import sys as _s; _s.path.insert(0, "src")
+from stl.score import score_one as _so
+_g36 = an.load(["results/raw/v1api/out_kaggle__google__gemini-3.6-flash.jsonl"])["kaggle:google/gemini-3.6-flash"]
+check("Gemini 3.6 Flash errors on the subset (4)", 4, sum(not _so(an.ITEMS[i], _g36[i])["value_ok"] for i in an.SUBSET), 0.5)
+check("Gemma 4 31B scored items (3895)", 3895, sum(1 for i in an.SUBSET if i in an.load(["results/raw/v1api/out_gemini__gemma-4-31b-it.jsonl"])["gemini:gemma-4-31b-it"]), 0.5)
 within = max(abs(S[m]["words"] - C[m]["words"]) for m in C)
 check("open models subset vs full: max |diff| <= 1 point (1 = true)", 1, int(within <= 1.0), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

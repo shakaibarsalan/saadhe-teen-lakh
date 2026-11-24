@@ -516,17 +516,17 @@
  },
  "subset": {
   "Qwen/Qwen3-8B": {
-   "n": 3887,
+   "n": 3900,
    "valid_json": 100.0,
-   "words": 25.606694560669457,
+   "words": 25.5,
    "words_ci": [
-    23.2129315177399,
-    28.156790720794366
+    23.11476240655022,
+    28.041602351072363
    ],
    "digits": 92.83333333333333,
-   "gap": 67.22663877266388,
+   "gap": 67.33333333333333,
    "by_script": {
-    "ur": 32.151898734177216,
+    "ur": 31.75,
     "rom": 9.75,
     "hi": 35.0
    },
@@ -534,13 +534,13 @@
     "A0_digits|ur": 99.0,
     "A0_digits|rom": 100.0,
     "A0_digits|hi": 100.0,
-    "A1_irregular|ur": 1.0526315789473684,
+    "A1_irregular|ur": 1.0,
     "A1_irregular|rom": 4.0,
     "A1_irregular|hi": 8.0,
-    "A2_compose|ur": 15.306122448979592,
+    "A2_compose|ur": 15.0,
     "A2_compose|rom": 3.0,
     "A2_compose|hi": 25.0,
-    "A3_lakh_crore|ur": 10.638297872340425,
+    "A3_lakh_crore|ur": 10.0,
     "A3_lakh_crore|rom": 5.0,
     "A3_lakh_crore|hi": 14.0,
     "A4_frac_scale|ur": 33.0,
@@ -573,17 +573,17 @@
    }
   },
   "Qwen/Qwen3.5-4B": {
-   "n": 3887,
+   "n": 3900,
    "valid_json": 100.0,
-   "words": 10.0418410041841,
+   "words": 10.0,
    "words_ci": [
-    8.463689539820109,
-    11.876078449545625
+    8.428145090886995,
+    11.827144309313166
    ],
    "digits": 88.5,
-   "gap": 78.4581589958159,
+   "gap": 78.5,
    "by_script": {
-    "ur": 11.139240506329115,
+    "ur": 11.0,
     "rom": 7.5,
     "hi": 11.5
    },
@@ -591,13 +591,13 @@
     "A0_digits|ur": 80.0,
     "A0_digits|rom": 73.0,
     "A0_digits|hi": 83.0,
-    "A1_irregular|ur": 2.1052631578947367,
+    "A1_irregular|ur": 2.0,
     "A1_irregular|rom": 0.0,
     "A1_irregular|hi": 0.0,
-    "A2_compose|ur": 19.387755102040817,
+    "A2_compose|ur": 19.0,
     "A2_compose|rom": 0.0,
     "A2_compose|hi": 20.0,
-    "A3_lakh_crore|ur": 8.51063829787234,
+    "A3_lakh_crore|ur": 8.0,
     "A3_lakh_crore|rom": 4.0,
     "A3_lakh_crore|hi": 11.0,
     "A4_frac_scale|ur": 16.0,
@@ -630,17 +630,17 @@
    }
   },
   "Qwen/Qwen3.5-9B": {
-   "n": 3887,
-   "valid_json": 99.97427321842038,
-   "words": 23.430962343096233,
+   "n": 3900,
+   "valid_json": 99.97435897435898,
+   "words": 23.333333333333332,
    "words_ci": [
-    21.116878842793323,
-    25.915322909298023
+    21.027656692468433,
+    25.809202907665007
    ],
    "digits": 93.83333333333333,
-   "gap": 70.4023709902371,
+   "gap": 70.5,
    "by_script": {
-    "ur": 24.050632911392405,
+    "ur": 23.75,
     "rom": 14.0,
     "hi": 32.25
    },
@@ -648,13 +648,13 @@
     "A0_digits|ur": 88.0,
     "A0_digits|rom": 87.0,
     "A0_digits|hi": 88.0,
-    "A1_irregular|ur": 5.2631578947368425,
+    "A1_irregular|ur": 5.0,
     "A1_irregular|rom": 1.0,
     "A1_irregular|hi": 16.0,
-    "A2_compose|ur": 26.53061224489796,
+    "A2_compose|ur": 26.0,
     "A2_compose|rom": 6.0,
     "A2_compose|hi": 30.0,
-    "A3_lakh_crore|ur": 17.02127659574468,
+    "A3_lakh_crore|ur": 16.0,
     "A3_lakh_crore|rom": 6.0,
     "A3_lakh_crore|hi": 21.0,
     "A4_frac_scale|ur": 31.0,
@@ -687,17 +687,17 @@
    }
   },
   "enstazao/Qalb-1.0-8B-Instruct": {
-   "n": 3887,
-   "valid_json": 99.02238229997427,
-   "words": 12.133891213389122,
+   "n": 3900,
+   "valid_json": 99.02564102564102,
+   "words": 12.083333333333334,
    "words_ci": [
-    10.402894639802371,
-    14.10756612498924
+    10.359160910786342,
+    14.049498833153393
    ],
    "digits": 77.5,
-   "gap": 65.36610878661088,
+   "gap": 65.41666666666667,
    "by_script": {
-    "ur": 14.936708860759493,
+    "ur": 14.75,
     "rom": 3.25,
     "hi": 18.25
    },
@@ -705,13 +705,13 @@
     "A0_digits|ur": 72.0,
     "A0_digits|rom": 59.0,
     "A0_digits|hi": 60.0,
-    "A1_irregular|ur": 9.473684210526315,
+    "A1_irregular|ur": 9.0,
     "A1_irregular|rom": 0.0,
     "A1_irregular|hi": 26.0,
-    "A2_compose|ur": 14.285714285714286,
+    "A2_compose|ur": 14.0,
     "A2_compose|rom": 0.0,
     "A2_compose|hi": 26.0,
-    "A3_lakh_crore|ur": 9.574468085106384,
+    "A3_lakh_crore|ur": 9.0,
     "A3_lakh_crore|rom": 3.0,
     "A3_lakh_crore|hi": 8.0,
     "A4_frac_scale|ur": 26.0,
@@ -744,17 +744,17 @@
    }
   },
   "large-traversaal/Alif-1.0-8B-Instruct": {
-   "n": 3887,
+   "n": 3900,
    "valid_json": 100.0,
-   "words": 11.799163179916318,
+   "words": 11.75,
    "words_ci": [
-    10.091323918187868,
-    13.7518260025356
+    10.048906902447353,
+    13.695213586494049
    ],
    "digits": 82.0,
-   "gap": 70.20083682008368,
+   "gap": 70.25,
    "by_script": {
-    "ur": 10.886075949367088,
+    "ur": 10.75,
     "rom": 5.5,
     "hi": 19.0
    },
@@ -762,13 +762,13 @@
     "A0_digits|ur": 74.0,
     "A0_digits|rom": 66.0,
     "A0_digits|hi": 67.0,
-    "A1_irregular|ur": 6.315789473684211,
+    "A1_irregular|ur": 6.0,
     "A1_irregular|rom": 0.0,
     "A1_irregular|hi": 24.0,
-    "A2_compose|ur": 14.285714285714286,
+    "A2_compose|ur": 14.0,
     "A2_compose|rom": 0.0,
     "A2_compose|hi": 23.0,
-    "A3_lakh_crore|ur": 7.446808510638298,
+    "A3_lakh_crore|ur": 7.0,
     "A3_lakh_crore|rom": 7.0,
     "A3_lakh_crore|hi": 13.0,
     "A4_frac_scale|ur": 12.0,
@@ -801,17 +801,17 @@
    }
   },
   "Qwen/Qwen3-1.7B": {
-   "n": 3887,
+   "n": 3900,
    "valid_json": 100.0,
-   "words": 4.518828451882845,
+   "words": 4.5,
    "words_ci": [
-    3.47973531537977,
-    5.849403746861648
+    3.4651684820618325,
+    5.825223210665848
    ],
    "digits": 83.66666666666667,
-   "gap": 79.14783821478383,
+   "gap": 79.16666666666667,
    "by_script": {
-    "ur": 3.5443037974683542,
+    "ur": 3.5,
     "rom": 2.0,
     "hi": 8.0
    },
@@ -822,10 +822,10 @@
     "A1_irregular|ur": 0.0,
     "A1_irregular|rom": 0.0,
     "A1_irregular|hi": 0.0,
-    "A2_compose|ur": 1.0204081632653061,
+    "A2_compose|ur": 1.0,
     "A2_compose|rom": 0.0,
     "A2_compose|hi": 5.0,
-    "A3_lakh_crore|ur": 5.319148936170213,
+    "A3_lakh_crore|ur": 5.0,
     "A3_lakh_crore|rom": 2.0,
     "A3_lakh_crore|hi": 3.0,
     "A4_frac_scale|ur": 0.0,
@@ -858,17 +858,17 @@
    }
   },
   "Qwen/Qwen3-4B": {
-   "n": 3887,
+   "n": 3900,
    "valid_json": 100.0,
-   "words": 10.543933054393305,
+   "words": 10.5,
    "words_ci": [
-    8.927248945852883,
-    12.413485309615059
+    8.889748171179479,
+    12.362350111518175
    ],
    "digits": 83.83333333333333,
-   "gap": 73.28940027894002,
+   "gap": 73.33333333333333,
    "by_script": {
-    "ur": 11.645569620253164,
+    "ur": 11.5,
     "rom": 6.0,
     "hi": 14.0
    },
@@ -876,13 +876,13 @@
     "A0_digits|ur": 86.0,
     "A0_digits|rom": 79.0,
     "A0_digits|hi": 76.0,
-    "A1_irregular|ur": 1.0526315789473684,
+    "A1_irregular|ur": 1.0,
     "A1_irregular|rom": 0.0,
     "A1_irregular|hi": 0.0,
-    "A2_compose|ur": 11.224489795918368,
+    "A2_compose|ur": 11.0,
     "A2_compose|rom": 0.0,
     "A2_compose|hi": 19.0,
-    "A3_lakh_crore|ur": 5.319148936170213,
+    "A3_lakh_crore|ur": 5.0,
     "A3_lakh_crore|rom": 3.0,
     "A3_lakh_crore|hi": 12.0,
     "A4_frac_scale|ur": 13.0,
@@ -915,17 +915,17 @@
    }
   },
   "Qwen/Qwen3.5-2B": {
-   "n": 3887,
-   "valid_json": 99.76845896578338,
-   "words": 3.2635983263598325,
+   "n": 3900,
+   "valid_json": 99.76923076923077,
+   "words": 3.25,
    "words_ci": [
-    2.396457261164289,
-    4.430266135821601
+    2.3864344792039174,
+    4.411935007280019
    ],
    "digits": 92.5,
-   "gap": 89.23640167364017,
+   "gap": 89.25,
    "by_script": {
-    "ur": 1.2658227848101267,
+    "ur": 1.25,
     "rom": 3.25,
     "hi": 5.25
    },
@@ -936,10 +936,10 @@
     "A1_irregular|ur": 0.0,
     "A1_irregular|rom": 0.0,
     "A1_irregular|hi": 2.0,
-    "A2_compose|ur": 5.1020408163265305,
+    "A2_compose|ur": 5.0,
     "A2_compose|rom": 0.0,
     "A2_compose|hi": 7.0,
-    "A3_lakh_crore|ur": 4.25531914893617,
+    "A3_lakh_crore|ur": 4.0,
     "A3_lakh_crore|rom": 3.0,
     "A3_lakh_crore|hi": 6.0,
     "A4_frac_scale|ur": 2.0,
@@ -972,17 +972,17 @@
    }
   },
   "google/gemma-4-E2B-it": {
-   "n": 3887,
-   "valid_json": 99.27965011577052,
-   "words": 30.460251046025103,
+   "n": 3900,
+   "valid_json": 99.28205128205128,
+   "words": 30.333333333333332,
    "words_ci": [
-    27.916808077747728,
-    33.12892139977456
+    27.79850096520078,
+    32.99368298989762
    ],
    "digits": 93.66666666666667,
-   "gap": 63.206415620641565,
+   "gap": 63.33333333333334,
    "by_script": {
-    "ur": 28.10126582278481,
+    "ur": 27.75,
     "rom": 13.0,
     "hi": 50.25
    },
@@ -990,13 +990,13 @@
     "A0_digits|ur": 92.0,
     "A0_digits|rom": 80.0,
     "A0_digits|hi": 91.0,
-    "A1_irregular|ur": 1.0526315789473684,
+    "A1_irregular|ur": 1.0,
     "A1_irregular|rom": 0.0,
     "A1_irregular|hi": 25.0,
-    "A2_compose|ur": 20.408163265306122,
+    "A2_compose|ur": 20.0,
     "A2_compose|rom": 4.0,
     "A2_compose|hi": 49.0,
-    "A3_lakh_crore|ur": 9.574468085106384,
+    "A3_lakh_crore|ur": 9.0,
     "A3_lakh_crore|rom": 4.0,
     "A3_lakh_crore|hi": 20.0,
     "A4_frac_scale|ur": 37.0,
@@ -1029,17 +1029,17 @@
    }
   },
   "kaggle:google/gemini-3.5-flash-lite": {
-   "n": 3887,
-   "valid_json": 99.92281965526112,
-   "words": 90.9623430962343,
+   "n": 3900,
+   "valid_json": 99.92307692307692,
+   "words": 91.0,
    "words_ci": [
-    89.2027256931467,
-    92.45943884969198
+    89.24723839934911,
+    92.49108996544572
    ],
    "digits": 99.16666666666667,
-   "gap": 8.204323570432365,
+   "gap": 8.166666666666671,
    "by_script": {
-    "ur": 92.15189873417721,
+    "ur": 92.25,
     "rom": 82.75,
     "hi": 98.0
    },
@@ -1047,13 +1047,13 @@
     "A0_digits|ur": 98.0,
     "A0_digits|rom": 98.0,
     "A0_digits|hi": 99.0,
-    "A1_irregular|ur": 87.36842105263158,
+    "A1_irregular|ur": 88.0,
     "A1_irregular|rom": 75.0,
     "A1_irregular|hi": 99.0,
-    "A2_compose|ur": 94.89795918367346,
+    "A2_compose|ur": 95.0,
     "A2_compose|rom": 77.0,
     "A2_compose|hi": 97.0,
-    "A3_lakh_crore|ur": 73.40425531914893,
+    "A3_lakh_crore|ur": 75.0,
     "A3_lakh_crore|rom": 60.0,
     "A3_lakh_crore|hi": 78.0,
     "A4_frac_scale|ur": 88.0,
@@ -1086,15 +1086,15 @@
    }
   },
   "kaggle:gpt-oss-120b": {
-   "n": 3887,
-   "valid_json": 97.65886287625418,
-   "words": 55.48117154811715,
+   "n": 3900,
+   "valid_json": 97.64102564102564,
+   "words": 55.5,
    "words_ci": [
-    52.65022810654029,
-    58.276986965075515
+    52.6750353653916,
+    58.28986234208089
    ],
    "digits": 96.83333333333333,
-   "gap": 41.352161785216175,
+   "gap": 41.33333333333333,
    "by_script": {
     "ur": 60.0,
     "rom": 37.5,
@@ -1104,13 +1104,13 @@
     "A0_digits|ur": 95.0,
     "A0_digits|rom": 96.0,
     "A0_digits|hi": 96.0,
-    "A1_irregular|ur": 42.10526315789474,
+    "A1_irregular|ur": 43.0,
     "A1_irregular|rom": 15.0,
     "A1_irregular|hi": 59.0,
-    "A2_compose|ur": 43.87755102040816,
+    "A2_compose|ur": 44.0,
     "A2_compose|rom": 27.0,
     "A2_compose|hi": 67.0,
-    "A3_lakh_crore|ur": 55.319148936170215,
+    "A3_lakh_crore|ur": 55.0,
     "A3_lakh_crore|rom": 31.0,
     "A3_lakh_crore|hi": 64.0,
     "A4_frac_scale|ur": 54.0,
@@ -1143,17 +1143,17 @@
    }
   },
   "gemini:gemma-4-31b-it": {
-   "n": 3882,
+   "n": 3895,
    "valid_json": 100.0,
-   "words": 91.59663865546219,
+   "words": 91.54811715481172,
    "words_ci": [
-    89.88330717661349,
-    93.04226686939059
+    89.83473765508985,
+    92.99522086486806
    ],
    "digits": 100.0,
-   "gap": 8.403361344537814,
+   "gap": 8.45188284518828,
    "by_script": {
-    "ur": 91.34860050890585,
+    "ur": 91.20603015075378,
     "rom": 85.13853904282117,
     "hi": 98.25
    },
@@ -1161,13 +1161,13 @@
     "A0_digits|ur": 100.0,
     "A0_digits|rom": 100.0,
     "A0_digits|hi": 100.0,
-    "A1_irregular|ur": 67.74193548387096,
+    "A1_irregular|ur": 68.36734693877551,
     "A1_irregular|rom": 64.94845360824742,
     "A1_irregular|hi": 97.0,
-    "A2_compose|ur": 74.48979591836735,
+    "A2_compose|ur": 75.0,
     "A2_compose|rom": 69.0,
     "A2_compose|hi": 95.0,
-    "A3_lakh_crore|ur": 79.7872340425532,
+    "A3_lakh_crore|ur": 78.0,
     "A3_lakh_crore|rom": 69.0,
     "A3_lakh_crore|hi": 98.0,
     "A4_frac_scale|ur": 97.0,
@@ -1198,9 +1198,68 @@
     "T3_minutes|rom": 75.0,
     "T3_minutes|hi": 100.0
    }
+  },
+  "kaggle:google/gemini-3.6-flash": {
+   "n": 3900,
+   "valid_json": 100.0,
+   "words": 99.91666666666667,
+   "words_ci": [
+    99.52946495204195,
+    99.98528848395826
+   ],
+   "digits": 100.0,
+   "gap": 0.0833333333333286,
+   "by_script": {
+    "ur": 99.75,
+    "rom": 100.0,
+    "hi": 100.0
+   },
+   "cells": {
+    "A0_digits|ur": 100.0,
+    "A0_digits|rom": 100.0,
+    "A0_digits|hi": 100.0,
+    "A1_irregular|ur": 100.0,
+    "A1_irregular|rom": 100.0,
+    "A1_irregular|hi": 100.0,
+    "A2_compose|ur": 100.0,
+    "A2_compose|rom": 100.0,
+    "A2_compose|hi": 100.0,
+    "A3_lakh_crore|ur": 99.0,
+    "A3_lakh_crore|rom": 100.0,
+    "A3_lakh_crore|hi": 100.0,
+    "A4_frac_scale|ur": 99.0,
+    "A4_frac_scale|rom": 100.0,
+    "A4_frac_scale|hi": 100.0,
+    "A5_sau_over_ten|ur": 100.0,
+    "A5_sau_over_ten|rom": 100.0,
+    "A5_sau_over_ten|hi": 100.0,
+    "A6_mixed|ur": 100.0,
+    "A6_mixed|rom": 99.0,
+    "A6_mixed|hi": 100.0,
+    "D0_aaj|ur": 100.0,
+    "D0_aaj|rom": 100.0,
+    "D0_aaj|hi": 100.0,
+    "D1_deixis_tense|ur": 100.0,
+    "D1_deixis_tense|rom": 100.0,
+    "D1_deixis_tense|hi": 100.0,
+    "T0_digits|ur": 100.0,
+    "T0_digits|rom": 100.0,
+    "T0_digits|hi": 100.0,
+    "T1_plain_clock|ur": 100.0,
+    "T1_plain_clock|rom": 100.0,
+    "T1_plain_clock|hi": 100.0,
+    "T2_frac_clock|ur": 100.0,
+    "T2_frac_clock|rom": 100.0,
+    "T2_frac_clock|hi": 100.0,
+    "T3_minutes|ur": 100.0,
+    "T3_minutes|rom": 99.0,
+    "T3_minutes|hi": 100.0
+   }
   }
  },
- "partial": {},
+ "partial": {
+  "google/gemma-4-E4B-it": 4541
+ },
  "taxonomy_open": {
   "A1_irregular": {
    "numeral misread": 5872,
@@ -1323,12 +1382,12 @@
    "no valid JSON call": 12
   },
   "A1_irregular": {
-   "numeral misread": 265,
+   "numeral misread": 268,
    "no valid JSON call": 16,
    "other": 5
   },
   "A2_compose": {
-   "one component misread": 201,
+   "one component misread": 202,
    "other": 35,
    "one component dropped": 8,
    "no valid JSON call": 8,
@@ -1336,15 +1395,15 @@
   },
   "A3_lakh_crore": {
    "other": 71,
-   "one component misread": 120,
+   "one component misread": 121,
    "scale slip (x10^k)": 5,
-   "numeral misread": 71,
-   "no valid JSON call": 15,
+   "numeral misread": 76,
+   "no valid JSON call": 16,
    "missing field": 2,
    "one component dropped": 2
   },
   "A4_frac_scale": {
-   "fraction misread": 112,
+   "fraction misread": 113,
    "fraction dropped": 75,
    "other": 9,
    "scale slip (x10^k)": 8,
@@ -1359,7 +1418,7 @@
   },
   "A6_mixed": {
    "scale slip (x10^k)": 8,
-   "fraction misread": 50,
+   "fraction misread": 51,
    "no valid JSON call": 11
   },
   "D1_deixis_tense": {
@@ -1383,7 +1442,7 @@
   "T3_minutes": {
    "missing field": 2,
    "hour misread": 1,
-   "minutes wrong": 18,
+   "minutes wrong": 19,
    "'bajne mein' (to) read as past": 63,
    "minutes dropped (on the hour)": 78,
    "no valid JSON call": 3,
