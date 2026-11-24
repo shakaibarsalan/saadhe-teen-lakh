@@ -20,7 +20,7 @@ META = {
     "large-traversaal/Alif-1.0-8B-Instruct": ("Alif-1.0 (Urdu)", "8B", 11),
     "kaggle:gpt-oss-120b": ("gpt-oss (low reasoning)", "120B MoE", 20),
     "kaggle:google/gemini-3.5-flash-lite": ("Gemini 3.5 Flash-Lite", "API", 21),
-    "gemma-4-31b-it": ("Gemma 4", "31B", 19),
+    "gemini:gemma-4-31b-it": ("Gemma 4 (free API)", "31B", 19),
     "kaggle:google/gemini-3.6-flash": ("Gemini 3.6 Flash (thinking)", "API", 22),
 }
 

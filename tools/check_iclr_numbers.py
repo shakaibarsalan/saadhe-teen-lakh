@@ -75,7 +75,7 @@ check("A4 fraction misread", 49, round(tax("taxonomy_open", "A4_frac_scale", "fr
 check("T2 minutes dropped", 44, round(tax("taxonomy_open", "T2_frac_clock", "minutes dropped (on the hour)")), 0.5)
 check("D1 read as today", 55, round(tax("taxonomy_open", "D1_deixis_tense", "read as today")), 0.5)
 check("D1 tense flipped", 17, round(tax("taxonomy_open", "D1_deixis_tense", "tense flipped (past<->future)")), 0.5)
-check("frontier T3 'bajne mein' as past", 24, round(tax("taxonomy_frontier", "T3_minutes", "'bajne mein' (to) read as past")), 0.5)
+check("frontier T3 'bajne mein' as past", 38, round(tax("taxonomy_frontier", "T3_minutes", "'bajne mein' (to) read as past")), 0.5)
 # gpt-oss real-date answers on D items of the subset
 oss = an.load(["results/raw/api/out_kaggle__gpt-oss-120b.jsonl"])["kaggle:gpt-oss-120b"]
 dids = [i for i in an.SUBSET if an.ITEMS[i]["category"].startswith("D")]

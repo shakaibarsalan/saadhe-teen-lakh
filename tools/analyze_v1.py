@@ -179,13 +179,19 @@ def main():
     api = load(sorted(glob.glob("results/raw/api/out_kaggle__*.jsonl")) + sorted(glob.glob("results/raw/v1api/out_*.jsonl")))
     complete = {m: o for m, o in runs.items() if len(o) == len(ITEMS)}
     partial = {m: len(o) for m, o in runs.items() if len(o) != len(ITEMS)}
-    frontier = {m: o for m, o in api.items() if SUBSET <= set(o)}
+    # A frontier run may miss a handful of subset items when the free API keeps refusing them
+    # (Gemma-4-31B: 5 items stuck on HTTP 503 for days). Accept runs missing <= 0.5% and score
+    # them on the items they have; the number missing is reported in the table header.
+    MAX_MISSING = int(0.005 * len(SUBSET))
+    frontier = {m: o for m, o in api.items() if len(SUBSET - set(o)) <= MAX_MISSING}
+    missing = {m: len(SUBSET - set(o)) for m, o in frontier.items() if SUBSET - set(o)}
 
     res = {"complete": {}, "subset": {}, "partial": partial}
     lines = ["# v1 full-benchmark analysis", "",
              f"Complete runs (all {len(ITEMS)} items): {len(complete)}. Partial (not in tables): "
              + (", ".join(f"{m} {n}" for m, n in partial.items()) or "none") + ".",
-             f"Frontier models (subset: 3,900 items, 300 per category, minus {len(STALE)} stale ids = {len(SUBSET)}): {', '.join(sorted(frontier)) or 'none'}.", ""]
+             f"Frontier models (subset: 3,900 items, 300 per category, minus {len(STALE)} stale ids = {len(SUBSET)}): {', '.join(sorted(frontier)) or 'none'}."
+             + (" Scored on the items returned: " + ", ".join(f"{m} misses {k}" for m, k in missing.items()) + "." if missing else ""), ""]
 
     def scores(outs, ids):
         rows = []
@@ -211,7 +217,7 @@ def main():
     for m, o in complete.items():
         res["complete"][m] = summary(scores(o, ITEMS))
     for m, o in {**complete, **frontier}.items():
-        res["subset"][m] = summary(scores(o, sorted(SUBSET)))
+        res["subset"][m] = summary(scores(o, sorted(SUBSET & set(o))))
 
     def name(m):
         return META.get(m, (m, "API", None))[0]
@@ -247,6 +253,8 @@ def main():
         t = collections.defaultdict(collections.Counter)
         for o in model_outs:
             for i in ids:
+                if i not in o:
+                    continue
                 e = classify(ITEMS[i], o[i])
                 if e:
                     t[ITEMS[i]["category"]][e] += 1

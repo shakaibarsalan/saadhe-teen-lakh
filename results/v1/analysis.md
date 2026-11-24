@@ -1,7 +1,7 @@
 # v1 full-benchmark analysis
 
 Complete runs (all 9750 items): 9. Partial (not in tables): none.
-Frontier models (subset: 3,900 items, 300 per category, minus 13 stale ids = 3887): kaggle:google/gemini-3.5-flash-lite, kaggle:gpt-oss-120b.
+Frontier models (subset: 3,900 items, 300 per category, minus 13 stale ids = 3887): gemini:gemma-4-31b-it, kaggle:google/gemini-3.5-flash-lite, kaggle:gpt-oss-120b. Scored on the items returned: gemini:gemma-4-31b-it misses 5.
 
 ## 1. Main result, full v1 (9,750 items)
 
@@ -30,6 +30,7 @@ Frontier models (subset: 3,900 items, 300 per category, minus 13 stale ids = 388
 | Qwen3.5 9B | 23.4 | 24.1 | 14.0 | 32.2 | 93.8 | +70.4 |
 | Qalb-1.0 8B (Urdu) | 12.1 | 14.9 | 3.2 | 18.2 | 77.5 | +65.4 |
 | Alif-1.0 8B (Urdu) | 11.8 | 10.9 | 5.5 | 19.0 | 82.0 | +70.2 |
+| gemini:gemma-4-31b-it | 91.6 | 91.3 | 85.1 | 98.2 | 100.0 | +8.4 |
 | kaggle:google/gemini-3.5-flash-lite | 91.0 | 92.2 | 82.8 | 98.0 | 99.2 | +8.2 |
 | kaggle:gpt-oss-120b | 55.5 | 60.0 | 37.5 | 69.0 | 96.8 | +41.4 |
 
@@ -70,15 +71,15 @@ Frontier models (subset: 3,900 items, 300 per category, minus 13 stale ids = 388
 ## 4. Error taxonomy (frontier models, subset): share of errors per category
 
 - **A0_digits** (18 errors): no valid JSON call 67%; scale slip (x10^k) 33%
-- **A1_irregular** (219 errors): numeral misread 90%; no valid JSON call 7%; other 2%
-- **A2_compose** (192 errors): one component misread 76%; other 16%; one component dropped 4%; no valid JSON call 4%; missing field 1%
-- **A3_lakh_crore** (234 errors): one component misread 37%; other 30%; numeral misread 22%; no valid JSON call 6%; scale slip (x10^k) 2%; missing field 1%; one component dropped 1%
-- **A4_frac_scale** (198 errors): fraction misread 52%; fraction dropped 35%; other 5%; no valid JSON call 5%; scale slip (x10^k) 4%
-- **A5_sau_over_ten** (135 errors): numeral misread 67%; other 24%; scale slip (x10^k) 4%; no valid JSON call 4%; missing field 1%
-- **A6_mixed** (65 errors): fraction misread 71%; no valid JSON call 17%; scale slip (x10^k) 12%
+- **A1_irregular** (286 errors): numeral misread 93%; no valid JSON call 6%; other 2%
+- **A2_compose** (253 errors): one component misread 79%; other 14%; one component dropped 3%; no valid JSON call 3%; missing field 0%
+- **A3_lakh_crore** (286 errors): one component misread 42%; other 25%; numeral misread 25%; no valid JSON call 5%; scale slip (x10^k) 2%; missing field 1%; one component dropped 1%
+- **A4_frac_scale** (213 errors): fraction misread 53%; fraction dropped 35%; other 4%; no valid JSON call 4%; scale slip (x10^k) 4%
+- **A5_sau_over_ten** (158 errors): numeral misread 72%; other 20%; scale slip (x10^k) 4%; no valid JSON call 3%; missing field 1%
+- **A6_mixed** (69 errors): fraction misread 72%; no valid JSON call 16%; scale slip (x10^k) 12%
 - **D0_aaj** (27 errors): ignored the stated today 89%; no valid JSON call 7%; missing field 4%
 - **D1_deixis_tense** (95 errors): ignored the stated today 36%; tense flipped (past<->future) 34%; kal<->parson confused 21%; read as today 6%; no valid JSON call 2%; missing field 1%
 - **T0_digits** (6 errors): no valid JSON call 83%; missing field 17%
 - **T1_plain_clock** (12 errors): hour misread 33%; no valid JSON call 25%; missing field 25%; hour off by one 17%
-- **T2_frac_clock** (128 errors): minutes wrong 54%; other 26%; minutes dropped (on the hour) 9%; hour off by one 5%; no valid JSON call 2%; hour misread 2%; paune hour not decremented 1%; missing field 1%
-- **T3_minutes** (135 errors): minutes dropped (on the hour) 58%; 'bajne mein' (to) read as past 24%; minutes wrong 12%; no valid JSON call 2%; other 2%; missing field 1%; hour misread 1%
+- **T2_frac_clock** (146 errors): minutes wrong 52%; other 25%; minutes dropped (on the hour) 10%; hour off by one 8%; no valid JSON call 2%; hour misread 1%; paune hour not decremented 1%; missing field 1%
+- **T3_minutes** (168 errors): minutes dropped (on the hour) 46%; 'bajne mein' (to) read as past 38%; minutes wrong 11%; no valid JSON call 2%; other 2%; missing field 1%; hour misread 1%
