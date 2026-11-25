@@ -45,9 +45,14 @@ def main():
     report, js = ["# Fixes experiment (inference-time, no training)", ""], {}
     report.append("Items: frontier-subset word items (A1, A4, T2, D1; 300 each). `itn` covers A1, A4, T2 only. "
                   "Value accuracy (%) with 95% Wilson interval.")
+    by_model = defaultdict(dict)   # one model may be split across runs (e.g. a remainder kernel); merge, no duplicates
     for path in sorted(glob.glob("results/raw/fixes/out_*.jsonl") + glob.glob("results/raw/fixes/*/out_*.jsonl")):
-        outs = load(path)
         model = next(iter(json.loads(l)["model"] for l in open(path, encoding="utf-8")), path)
+        part = load(path)
+        dup = set(part) & set(by_model[model])
+        assert not dup, f"{model}: {len(dup)} items answered twice"
+        by_model[model].update(part)
+    for model, outs in by_model.items():
         acc = defaultdict(lambda: [0, 0])
         for iid, text in outs.items():
             it = ITEMS.get(iid)
