@@ -16,6 +16,7 @@ META = {
     "Qwen/Qwen3.5-2B": ("Qwen3.5", "2B", 4), "Qwen/Qwen3.5-4B": ("Qwen3.5", "4B", 5), "Qwen/Qwen3.5-9B": ("Qwen3.5", "9B", 6),
     "google/gemma-4-E2B-it": ("Gemma 4", "E2B", 7), "google/gemma-4-E4B-it": ("Gemma 4", "E4B", 8),
     "google/gemma-4-12B-it": ("Gemma 4", "12B", 9),
+    "Qwen/Qwen3-14B": ("Qwen3 (8-bit, MLX)", "14B", 3.5),
     "enstazao/Qalb-1.0-8B-Instruct": ("Qalb-1.0 (Urdu)", "8B", 10),
     "large-traversaal/Alif-1.0-8B-Instruct": ("Alif-1.0 (Urdu)", "8B", 11),
     "kaggle:gpt-oss-120b": ("gpt-oss (low reasoning)", "120B MoE", 20),

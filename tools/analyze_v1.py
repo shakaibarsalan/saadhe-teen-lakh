@@ -41,6 +41,7 @@ META = {
     "Qwen/Qwen3.5-9B": ("Qwen3.5 9B", "Qwen3.5", 9.0),
     "google/gemma-4-E2B-it": ("Gemma 4 E2B", "Gemma 4", 2.0), "google/gemma-4-E4B-it": ("Gemma 4 E4B", "Gemma 4", 4.0),
     "google/gemma-4-12B-it": ("Gemma 4 12B", "Gemma 4", 12.0),
+    "Qwen/Qwen3-14B": ("Qwen3 14B (8-bit, MLX; subset only)", "Qwen3", 14.8),
     "enstazao/Qalb-1.0-8B-Instruct": ("Qalb-1.0 8B (Urdu)", "Urdu-tuned", 8.0),
     "large-traversaal/Alif-1.0-8B-Instruct": ("Alif-1.0 8B (Urdu)", "Urdu-tuned", 8.0),
 }
@@ -192,6 +193,9 @@ def main():
     MAX_MISSING = int(0.005 * len(SUBSET))
     frontier = {m: o for m, o in api.items() if len(SUBSET - set(o)) <= MAX_MISSING}
     missing = {m: len(SUBSET - set(o)) for m, o in frontier.items() if SUBSET - set(o)}
+    # open models run on the subset only (Mac, MLX; results/raw/v1sub_mac/): listed in the subset table, not in the
+    # full-benchmark table, the frontier taxonomy or the figure; only complete subset runs count
+    sub_open = {m: o for m, o in load(sorted(glob.glob("results/raw/v1sub_mac/out_*.jsonl"))).items() if not SUBSET - set(o)}
 
     res = {"complete": {}, "subset": {}, "partial": partial}
     lines = ["# v1 full-benchmark analysis", "",
@@ -223,7 +227,7 @@ def main():
 
     for m, o in complete.items():
         res["complete"][m] = summary(scores(o, ITEMS))
-    for m, o in {**complete, **frontier}.items():
+    for m, o in {**complete, **sub_open, **frontier}.items():
         res["subset"][m] = summary(scores(o, sorted(SUBSET & set(o))))
 
     def name(m):
@@ -240,7 +244,7 @@ def main():
                      f"{r['digits']:.1f} | {r['gap']:+.1f} | {r['valid_json']:.1f} |")
     lines += ["", f"## 2. Frontier subset ({len(SUBSET)} items), all models", "",
               "| Model | Words | Urdu | Roman | Devanagari | Digits | Gap |", "|---|---|---|---|---|---|---|"]
-    for m in order + sorted(frontier):
+    for m in order + sorted(sub_open) + sorted(frontier):
         r = res["subset"][m]
         lines.append(f"| {name(m)} | {r['words']:.1f} | {r['by_script']['ur']:.1f} | {r['by_script']['rom']:.1f} | "
                      f"{r['by_script']['hi']:.1f} | {r['digits']:.1f} | {r['gap']:+.1f} |")
