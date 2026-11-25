@@ -145,7 +145,10 @@ def date_error(it, pred):
         return "unparseable date"
     ref = dt.date.fromisoformat(it["ref_date"])
     gold = dt.date.fromisoformat(it["gold"]["arguments"]["date"])
-    d = (dt.date.fromisoformat(dv) - ref).days
+    try:
+        d = (dt.date.fromisoformat(dv) - ref).days
+    except ValueError:   # well-formed but impossible calendar date, e.g. 2026-04-31 (Gemma 4 12B)
+        return "unparseable date"
     g = (gold - ref).days
     if abs(d) > 7:
         return "ignored the stated today"
@@ -291,7 +294,7 @@ def main():
     from matplotlib.lines import Line2D
     from matplotlib.ticker import NullFormatter
     fam_style = {"Qwen3": ("#1f77b4", "o"), "Qwen3.5": ("#ff7f0e", "s"), "Gemma 4": ("#2ca02c", "^"), "Urdu-tuned": ("#d62728", "D")}
-    fig, ax = plt.subplots(figsize=(4.4, 3.1))
+    fig, ax = plt.subplots(figsize=(4.6, 3.0))
     handles = []
     for fam, (col, mk) in fam_style.items():
         ms = sorted((META[m][2], m) for m in order if META.get(m, (0, ""))[1] == fam)
@@ -303,9 +306,12 @@ def main():
         ax.plot(xs, [res["complete"][m]["digits"] for _, m in ms], marker=mk, color=col, ls="--" if ls_w == "-" else "none",
                 alpha=0.5, mfc="none")
         handles.append(Line2D([], [], color=col, marker=mk, ls="-" if ls_w == "-" else "none", label=fam))
-    for m, col in zip(sorted(frontier), ("#7f7f7f", "#9467bd", "#8c564b")):
+    pretty = {"kaggle:google/gemini-3.6-flash": "Gemini 3.6 Flash", "kaggle:google/gemini-3.5-flash-lite": "Gemini 3.5 Flash-Lite",
+              "gemini:gemma-4-31b-it": "Gemma 4 31B", "kaggle:gpt-oss-120b": "gpt-oss-120b"}
+    cols = ("#7f7f7f", "#9467bd", "#8c564b", "#17becf", "#bcbd22", "#e377c2")
+    for m, col in zip(sorted(frontier, key=lambda m: -res["subset"][m]["words"]), cols):
         ax.axhline(res["subset"][m]["words"], color=col, ls=":", lw=1)
-        handles.append(Line2D([], [], color=col, ls=":", label=m.split("/")[-1].replace("kaggle:", "") + " (subset)"))
+        handles.append(Line2D([], [], color=col, ls=":", label=pretty.get(m, m.split("/")[-1].split(":")[-1]) + " (subset)"))
     handles += [Line2D([], [], color="k", ls="-", label="word items"), Line2D([], [], color="k", ls="--", alpha=0.5, mfc="none", marker="o", label="digit controls")]
     ax.set_xscale("log")
     ax.xaxis.set_minor_formatter(NullFormatter())
@@ -313,12 +319,14 @@ def main():
     ax.set_xticklabels(["2B", "4B", "8B", "12B"])
     ax.set_xlabel("open model size (parameters, log scale)")
     ax.set_ylabel("value accuracy (%)")
-    ax.set_ylim(0, 100)
+    ax.set_ylim(0, 102)
+    ax.set_yticks(range(0, 101, 20))
     ax.grid(alpha=0.3)
-    ax.legend(handles=handles, fontsize=5.5, ncol=2, loc="center right", framealpha=0.9)
+    ax.legend(handles=handles, fontsize=6, ncol=1, loc="upper left", bbox_to_anchor=(1.02, 1.0), frameon=False)
     fig.tight_layout()
-    fig.savefig("paper/figs/scaling_v1.pdf")
-    print("figure: paper/figs/scaling_v1.pdf")
+    for fp in ("paper/figs/scaling_v1.pdf", "paper-iclr/figs/scaling_v1.pdf"):   # ACL and ICLR versions
+        fig.savefig(fp, bbox_inches="tight")
+        print("figure:", fp)
 
 
 if __name__ == "__main__":
