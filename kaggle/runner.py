@@ -30,8 +30,10 @@ from transformers import AutoTokenizer, AutoModelForCausalLM
 
 mid, dtype, bs, budget, items_path, OUT = sys.argv[1], sys.argv[2], int(sys.argv[3]), float(sys.argv[4]), sys.argv[5], sys.argv[6]
 skip = set(json.loads(sys.argv[7])) if len(sys.argv) > 7 else set()
-FMT = sys.argv[8] if len(sys.argv) > 8 else "chat"   # "chat" | "alpaca" (Alif)
-MAX_NEW = 128
+FMT = sys.argv[8] if len(sys.argv) > 8 else "chat"   # "chat" | "alpaca" (Alif) | "think" (thinking on, sampled)
+MAX_NEW = 3072 if FMT == "think" else 128
+GEN = dict(do_sample=True, temperature=0.6, top_p=0.95, top_k=20) if FMT == "think" else dict(do_sample=False)   # Qwen3 thinking-mode recommendation
+torch.manual_seed(0)
 items = [json.loads(l) for l in open(items_path, encoding="utf-8")]
 items = [it for it in items if it["id"] not in skip]
 log = open(f"{OUT}/run_log.txt", "a")
@@ -87,7 +89,7 @@ try:
             return LLAMA3.format(s=it["system"], u=it["user"])
         msgs = [{"role": "system", "content": it["system"]}, {"role": "user", "content": it["user"]}]
         try:
-            return tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True, enable_thinking=False)
+            return tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True, enable_thinking=(FMT == "think"))
         except Exception:
             msgs = [{"role": "user", "content": it["system"] + "\n\n" + it["user"]}]
             return tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
@@ -103,7 +105,7 @@ try:
             enc = tok([p for _, p in batch], return_tensors="pt", padding=True, add_special_tokens=False).to("cuda:0")
             tb = time.time()
             with torch.no_grad():
-                gen = model.generate(**enc, max_new_tokens=MAX_NEW, do_sample=False, pad_token_id=tok.pad_token_id, eos_token_id=eos)
+                gen = model.generate(**enc, max_new_tokens=MAX_NEW, **GEN, pad_token_id=tok.pad_token_id, eos_token_id=eos)
             texts = tok.batch_decode(gen[:, enc["input_ids"].shape[1]:], skip_special_tokens=True)
             for (it, _), txt in zip(batch, texts):
                 f.write(json.dumps({"id": it["id"], "model": mid, "dtype": dtype, "out": txt}, ensure_ascii=False) + "\n")
