@@ -1,0 +1,2 @@
+Qwen/Qwen3-8B	fp16	3731s
+enstazao/Qalb-1.0-8B-Instruct	fp16	1878s
