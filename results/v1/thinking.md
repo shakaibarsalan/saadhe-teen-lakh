@@ -2,6 +2,21 @@
 
 Value accuracy (%) with 95% Wilson interval. `off` = the model's full-v1 answers (thinking disabled, greedy); `on` = thinking enabled (sampled, max 3,072 new tokens; truncated replies count as wrong).
 
+## Qwen/Qwen3-4B (1200 of 1200 items)
+
+| slice | off | on | truncated |
+|---|---|---|---|
+| all | 10.5 [8.9, 12.4] | 18.3 [16.2, 20.6] | 8 |
+| A1 | 0.3 [0.1, 1.9] | 0.3 [0.1, 1.9] | 0 |
+| A4 | 9.7 [6.8, 13.5] | 12.3 [9.1, 16.5] | 0 |
+| T2 | 6.0 [3.8, 9.3] | 20.0 [15.9, 24.9] | 1 |
+| D1 | 26.0 [21.4, 31.2] | 40.7 [35.3, 46.3] | 7 |
+| ur | 11.5 [8.7, 15.0] | 23.5 [19.6, 27.9] | 2 |
+| rom | 6.0 [4.1, 8.8] | 7.5 [5.3, 10.5] | 2 |
+| hi | 14.0 [10.9, 17.7] | 24.0 [20.1, 28.4] | 4 |
+
+Wrong without thinking but right with it: 109; the reverse: 15. Median thinking length: 773 characters.
+
 ## Qwen/Qwen3-8B (1200 of 1200 items)
 
 | slice | off | on | truncated |

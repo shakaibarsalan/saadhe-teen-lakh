@@ -131,4 +131,14 @@ check("thinking gain (4 points)", 4, round(t8["all"]["on"] - t8["all"]["off"]), 
 check("thinking fixed (89)", 89, t8["flips_fixed"], 0.5); check("thinking broken (41)", 41, t8["flips_broken"], 0.5)
 for c, a, b in (("D1", 36.0, 47.7), ("A4", 22.7, 30.0), ("A1", 4.3, 3.7), ("T2", 39.0, 36.7)):
     check(f"thinking {c} off ({a})", a, round(t8[c]["off"], 1)); check(f"thinking {c} on ({b})", b, round(t8[c]["on"], 1))
+t4 = th["Qwen/Qwen3-4B"]
+check("thinking 4B n (1200)", 1200, t4["all"]["n"], 0.5)
+check("thinking truncated 4B+8B (8)", 8, t4["all"]["truncated"] + t8["all"]["truncated"], 0.5)
+check("thinking 4B median chars (773)", 773, t4["median_think_chars"], 0.5)
+check("thinking 4B off (10.5)", 10.5, round(t4["all"]["off"], 1)); check("thinking 4B on (18.3)", 18.3, round(t4["all"]["on"], 1))
+check("thinking gains 4-8 points: min (4)", 4, round(min(t["all"]["on"] - t["all"]["off"] for t in (t4, t8))), 0.5)
+check("thinking gains 4-8 points: max (8)", 8, round(max(t["all"]["on"] - t["all"]["off"] for t in (t4, t8))), 0.5)
+check("4B thinking below 8B without (1 = true)", 1, int(t4["all"]["on"] < t8["all"]["off"]), 0.5)
+for c, a, b in (("D1", 26.0, 40.7), ("T2", 6.0, 20.0), ("A1", 0.3, 0.3)):
+    check(f"thinking 4B {c} off ({a})", a, round(t4[c]["off"], 1)); check(f"thinking 4B {c} on ({b})", b, round(t4[c]["on"], 1))
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
