@@ -1,4 +1,4 @@
-"""Score the fixes experiment (results/raw/fixes/out_*.jsonl, items data/v1/fixes/items_fixes.jsonl).
+"""Score the fixes experiment (results/raw/fixes/[*/]out_*.jsonl: kq/kl = Kaggle T4, mac = MLX on the Mac; items data/v1/fixes/items_fixes.jsonl).
 
 For each model x condition (plain, table, itn): value accuracy on the word items, by category and by
 script, with 95% Wilson intervals; plus agreement of the same-kernel #plain answers with the model's
@@ -45,7 +45,7 @@ def main():
     report, js = ["# Fixes experiment (inference-time, no training)", ""], {}
     report.append("Items: frontier-subset word items (A1, A4, T2, D1; 300 each). `itn` covers A1, A4, T2 only. "
                   "Value accuracy (%) with 95% Wilson interval.")
-    for path in sorted(glob.glob("results/raw/fixes/out_*.jsonl")):
+    for path in sorted(glob.glob("results/raw/fixes/out_*.jsonl") + glob.glob("results/raw/fixes/*/out_*.jsonl")):
         outs = load(path)
         model = next(iter(json.loads(l)["model"] for l in open(path, encoding="utf-8")), path)
         acc = defaultdict(lambda: [0, 0])
