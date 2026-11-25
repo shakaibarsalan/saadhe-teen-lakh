@@ -1,0 +1,80 @@
+"""Training and evaluation items for the QLoRA experiment (Qwen3-8B, one adapter).
+
+Training: freshly generated items (build_full with seed 2027, 130 paired specifications per category), Urdu and
+Devanagari only (Roman is held out as an unseen script), with every item that contains a held-out numeral removed
+(HELD: the nine numerals 31-99, not a multiple of 10, with n mod 7 = 3), and with every item whose request text
+occurs in v1 with the same gold value removed, so no v1 request is trained on together with its answer (a deixis
+request may recur with another reference date, i.e. another answer). Target = the gold tool call as JSON.
+
+Evaluation: the 3,900-item frontier subset plus all other v1 A1 items (so the held-out numerals have enough items).
+
+Writes data/v1/qlora/train_urhi.jsonl, kaggle/build/specs/qlora_eval_items.jsonl and data/v1/qlora/stats.json.
+usage: PYTHONPATH=src python tools/make_qlora_data.py
+"""
+import collections
+import gzip
+import json
+import os
+import sys
+
+sys.path.insert(0, "src")
+from stl.generate import build_full  # noqa: E402
+
+SEED, PER_CAT = 2027, 130
+HELD = sorted(n for n in range(31, 100) if n % 10 and n % 7 == 3)   # 31 38 45 52 59 66 73 87 94
+
+
+def numerals(meta):
+    """Every number 1-99 that is spoken as a word in the item (from the specification, not from text)."""
+    out = set()
+    for kind, v in meta.get("spec") or []:
+        if kind == "num":
+            out.add(int(v))
+    if meta.get("minute") and not meta.get("digits"):
+        out.add(int(meta["minute"]))
+    return out
+
+
+def main():
+    v1 = [json.loads(l) for l in gzip.open("data/v1/items.jsonl.gz", "rt", encoding="utf-8")]
+    key = lambda it: (it["user"], json.dumps(it["gold"]["arguments"][it["target_field"]]))   # noqa: E731
+    v1_keys = {key(it) for it in v1}
+    gen = [it.__dict__ for it in build_full(seed=SEED, per_cat=PER_CAT)]
+    st = collections.Counter()
+    train = []
+    for it in gen:
+        st["generated"] += 1
+        if it["script"] == "rom":
+            st["dropped: Roman"] += 1
+            continue
+        if numerals(it["meta"]) & set(HELD):
+            st["dropped: held-out numeral"] += 1
+            continue
+        if key(it) in v1_keys:
+            st["dropped: same request and value in v1"] += 1
+            continue
+        train.append({"id": "tr-" + it["id"], "category": it["category"], "script": it["script"], "system": it["system"],
+                      "user": it["user"], "target": json.dumps(it["gold"], ensure_ascii=False)})
+    st["train"] = len(train)
+    st.update({f"train {c[:2]}": n for c, n in collections.Counter(t["category"] for t in train).items()})
+
+    sub = set(open("data/v1/frontier_subset_ids.txt").read().split())
+    ev = [it for it in v1 if it["id"] in sub or it["category"].startswith("A1")]
+    st["eval"] = len(ev)
+    st["eval A1"] = sum(it["category"].startswith("A1") for it in ev)
+    st["eval A1 held-out numeral"] = sum(it["category"].startswith("A1") and bool(numerals(it["meta"]) & set(HELD)) for it in ev)
+
+    os.makedirs("data/v1/qlora", exist_ok=True)
+    with open("data/v1/qlora/train_urhi.jsonl", "w", encoding="utf-8") as f:
+        for t in train:
+            f.write(json.dumps(t, ensure_ascii=False) + "\n")
+    with open("kaggle/build/specs/qlora_eval_items.jsonl", "w", encoding="utf-8") as f:
+        for it in ev:
+            f.write(json.dumps(it, ensure_ascii=False) + "\n")
+    json.dump({"seed": SEED, "per_cat": PER_CAT, "held_out_numerals": HELD, **st},
+              open("data/v1/qlora/stats.json", "w", encoding="utf-8"), indent=1)
+    print(json.dumps({"held_out_numerals": HELD, **st}, indent=1))
+
+
+if __name__ == "__main__":
+    main()
