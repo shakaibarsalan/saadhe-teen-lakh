@@ -79,6 +79,20 @@ def main():
             report.append("| " + " | ".join(row) + " |")
         if agree:
             report.append(f"\nSame-kernel `plain` vs full-run answers: same correctness on {100*sum(agree)/len(agree):.1f}% of {len(agree)} items.")
+    # LaTeX table for the paper: words accuracy per condition; plain/table over A1, A4, T2, D1 (1,200 items),
+    # plain/itn over A1, A4, T2 (900 items, the normaliser does not apply to D1); Roman script for plain/table/itn.
+    NAMES = {"Qwen/Qwen3-8B": "Qwen3 8B", "google/gemma-4-E2B-it": "Gemma 4 E2B", "enstazao/Qalb-1.0-8B-Instruct": "Qalb-1.0 8B (Urdu)"}
+    ORDER = ["google/gemma-4-E2B-it", "Qwen/Qwen3-8B", "enstazao/Qalb-1.0-8B-Instruct"]
+    rows = []
+    for m in sorted(js, key=lambda m: ORDER.index(m) if m in ORDER else 99):
+        g = lambda k: js[m].get(k, {}).get("acc")
+        f = lambda v: "--" if v is None else f"{v:.1f}"
+        rows.append(f"{NAMES.get(m, m)} & {f(g('all|plain'))} & {f(g('all|table'))} & {f(g('A1A4T2|plain'))} & {f(g('A1A4T2|itn'))} & "
+                    f"{f(g('rom|plain'))} & {f(g('rom|table'))} \\\\")
+    tex = ["\\begin{tabular}{@{}lrrrrrr@{}}", "\\toprule",
+           " & \\multicolumn{2}{c}{A1, A4, T2, D1} & \\multicolumn{2}{c}{A1, A4, T2} & \\multicolumn{2}{c}{Roman, all four} \\\\",
+           "Model & plain & +table & plain & normaliser & plain & +table \\\\", "\\midrule", *rows, "\\bottomrule", "\\end{tabular}"]
+    open("paper-iclr/tables/fixes.tex", "w", encoding="utf-8").write("\n".join(tex) + "\n")
     open("results/v1/fixes.md", "w", encoding="utf-8").write("\n".join(report) + "\n")
     json.dump(js, open("results/v1/fixes.json", "w", encoding="utf-8"), indent=1)
     print("\n".join(report))
