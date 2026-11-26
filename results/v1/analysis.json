@@ -1256,6 +1256,63 @@
     "T3_minutes|hi": 56.0
    }
   },
+  "Qwen/Qwen3-14B": {
+   "n": 3900,
+   "valid_json": 100.0,
+   "words": 30.166666666666668,
+   "words_ci": [
+    27.636400162919937,
+    32.8235141646793
+   ],
+   "digits": 95.0,
+   "gap": 64.83333333333333,
+   "by_script": {
+    "ur": 32.5,
+    "rom": 10.5,
+    "hi": 47.5
+   },
+   "cells": {
+    "A0_digits|ur": 92.0,
+    "A0_digits|rom": 87.0,
+    "A0_digits|hi": 92.0,
+    "A1_irregular|ur": 5.0,
+    "A1_irregular|rom": 1.0,
+    "A1_irregular|hi": 14.0,
+    "A2_compose|ur": 25.0,
+    "A2_compose|rom": 6.0,
+    "A2_compose|hi": 36.0,
+    "A3_lakh_crore|ur": 27.0,
+    "A3_lakh_crore|rom": 7.0,
+    "A3_lakh_crore|hi": 36.0,
+    "A4_frac_scale|ur": 44.0,
+    "A4_frac_scale|rom": 4.0,
+    "A4_frac_scale|hi": 55.0,
+    "A5_sau_over_ten|ur": 56.0,
+    "A5_sau_over_ten|rom": 14.0,
+    "A5_sau_over_ten|hi": 55.0,
+    "A6_mixed|ur": 86.0,
+    "A6_mixed|rom": 73.0,
+    "A6_mixed|hi": 85.0,
+    "D0_aaj|ur": 99.0,
+    "D0_aaj|rom": 100.0,
+    "D0_aaj|hi": 100.0,
+    "D1_deixis_tense|ur": 49.0,
+    "D1_deixis_tense|rom": 33.0,
+    "D1_deixis_tense|hi": 54.0,
+    "T0_digits|ur": 100.0,
+    "T0_digits|rom": 99.0,
+    "T0_digits|hi": 100.0,
+    "T1_plain_clock|ur": 96.0,
+    "T1_plain_clock|rom": 73.0,
+    "T1_plain_clock|hi": 100.0,
+    "T2_frac_clock|ur": 32.0,
+    "T2_frac_clock|rom": 4.0,
+    "T2_frac_clock|hi": 67.0,
+    "T3_minutes|ur": 31.0,
+    "T3_minutes|rom": 26.0,
+    "T3_minutes|hi": 37.0
+   }
+  },
   "kaggle:google/gemini-3.5-flash-lite": {
    "n": 3900,
    "valid_json": 99.92307692307692,

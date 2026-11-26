@@ -141,4 +141,9 @@ check("thinking gains 4-8 points: max (8)", 8, round(max(t["all"]["on"] - t["all
 check("4B thinking below 8B without (1 = true)", 1, int(t4["all"]["on"] < t8["all"]["off"]), 0.5)
 for c, a, b in (("D1", 26.0, 40.7), ("T2", 6.0, 20.0), ("A1", 0.3, 0.3)):
     check(f"thinking 4B {c} off ({a})", a, round(t4[c]["off"], 1)); check(f"thinking 4B {c} on ({b})", b, round(t4[c]["on"], 1))
+q14, q8s, e2s = S["Qwen/Qwen3-14B"], S["Qwen/Qwen3-8B"], S["google/gemma-4-E2B-it"]
+check("Qwen3-14B subset words (30.2)", 30.2, round(q14["words"], 1)); check("Qwen3-14B subset Roman (10.5)", 10.5, round(q14["by_script"]["rom"], 1))
+check("Qwen3-14B minus Qwen3-8B on the subset (4.7)", 4.7, round(q14["words"] - q8s["words"], 1))
+check("Gemma 4 E2B subset words (30.3)", 30.3, round(e2s["words"], 1))
+check("Qwen3-14B subset items (3900)", 3900, q14["n"], 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

@@ -34,6 +34,7 @@ Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900
 | Qwen3.5 9B | 23.3 | 23.8 | 14.0 | 32.2 | 93.8 | +70.5 |
 | Qalb-1.0 8B (Urdu) | 12.1 | 14.8 | 3.2 | 18.2 | 77.5 | +65.4 |
 | Alif-1.0 8B (Urdu) | 11.8 | 10.8 | 5.5 | 19.0 | 82.0 | +70.2 |
+| Qwen3 14B (8-bit, MLX; subset only) | 30.2 | 32.5 | 10.5 | 47.5 | 95.0 | +64.8 |
 | gemini:gemma-4-31b-it | 91.5 | 91.2 | 85.1 | 98.2 | 100.0 | +8.5 |
 | kaggle:google/gemini-3.5-flash-lite | 91.0 | 92.2 | 82.8 | 98.0 | 99.2 | +8.2 |
 | kaggle:google/gemini-3.6-flash | 99.9 | 99.8 | 100.0 | 100.0 | 100.0 | +0.1 |
