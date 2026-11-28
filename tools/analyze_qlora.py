@@ -84,7 +84,7 @@ def main():
     cols = ["words ur", "words hi", "words rom", "digits", "A1 seen", "A1 held"]
     rows = [f"{name} & " + " & ".join(f(name, k) for k in cols) + " \\\\" for name in js]
     tex = ["\\begin{tabular}{@{}lrrrrrr@{}}", "\\toprule",
-           " & \\multicolumn{2}{c}{trained scripts} & unseen & & \\multicolumn{2}{c}{A1 numerals} \\\\",
+           " & \\multicolumn{3}{c}{word items} & & \\multicolumn{2}{c}{A1 numerals} \\\\",
            "Model & Urdu & Devanagari & Roman & Digits & seen & held out \\\\", "\\midrule", *rows, "\\bottomrule", "\\end{tabular}"]
     open("paper-iclr/tables/qlora.tex", "w", encoding="utf-8").write("\n".join(tex) + "\n")
     print("\n".join(report))
