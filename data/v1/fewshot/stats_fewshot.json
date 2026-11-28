@@ -1,0 +1,22 @@
+{
+ "items": 1200,
+ "k": 5,
+ "pool": "data/v1/qlora/train_all.jsonl",
+ "distinct examples used": 1333,
+ "prompt chars mean": 2701,
+ "prompt chars max": 2844,
+ "pool sizes": {
+  "A1 hi": 101,
+  "A1 rom": 107,
+  "A1 ur": 101,
+  "A4 hi": 123,
+  "A4 rom": 129,
+  "A4 ur": 123,
+  "D1 hi": 129,
+  "D1 rom": 129,
+  "D1 ur": 129,
+  "T2 hi": 76,
+  "T2 rom": 123,
+  "T2 ur": 76
+ }
+}
