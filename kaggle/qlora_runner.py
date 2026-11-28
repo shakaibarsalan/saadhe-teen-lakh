@@ -1,6 +1,6 @@
 # QLoRA experiment for Saadhe Teen Lakh (built by kaggle/build_qlora.py).
-# 1) Train one LoRA adapter on Qwen3-8B (4-bit NF4 base, fp16 compute, LoRA weights fp32) on generated Urdu + Devanagari
-#    items (data/v1/qlora/train_urhi.jsonl); loss on the assistant tool call only; one epoch.
+# 1) Train one LoRA adapter on Qwen3-8B (4-bit NF4 base, fp16 compute, LoRA weights fp32) on generated items
+#    (data/v1/qlora/train_urhi.jsonl: Urdu + Devanagari; train_all.jsonl: all three scripts); loss on the assistant tool call only; one epoch.
 # 2) Merge the adapter into the fp16 model and answer the evaluation items exactly like kaggle/runner.py
 #    (chat template, thinking disabled, greedy, at most 128 new tokens).
 import base64, gzip, json, os, subprocess, sys
@@ -8,7 +8,8 @@ import base64, gzip, json, os, subprocess, sys
 TRAIN_B64 = "__TRAIN__"
 EVAL_B64 = "__EVAL__"
 MID = "Qwen/Qwen3-8B"
-TAG = "Qwen/Qwen3-8B+qlora-urhi"
+TAG = "__TAG__"
+OUTNAME = "__OUTNAME__"
 TRAIN_BUDGET_MIN = __TBUDGET__
 EVAL_BUDGET_MIN = __EBUDGET__
 EVAL_BS = 16
@@ -120,10 +121,10 @@ import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 from peft import PeftModel
 
-mid, tag, adapter, items_path, OUT, bs, budget = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5], int(sys.argv[6]), float(sys.argv[7])
+mid, tag, adapter, items_path, OUT, bs, budget, outname = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5], int(sys.argv[6]), float(sys.argv[7]), sys.argv[8]
 t0 = time.time()
 items = [json.loads(l) for l in open(items_path, encoding="utf-8")]
-out_path = f"{OUT}/out_qlora_urhi.jsonl"
+out_path = f"{OUT}/out_{outname}.jsonl"
 done = {json.loads(l)["id"] for l in open(out_path, encoding="utf-8")} if os.path.exists(out_path) else set()
 todo = [it for it in items if it["id"] not in done]
 tok = AutoTokenizer.from_pretrained(mid)
@@ -172,7 +173,7 @@ if r.returncode != 0 or not os.path.isdir(f"{OUT}/adapter"):
     print("TRAINING FAILED: no evaluation", flush=True)
     sys.exit(1)
 print("#### evaluation", flush=True)
-subprocess.run([sys.executable, f"{OUT}/eval_worker.py", MID, TAG, f"{OUT}/adapter", eval_path, OUT, str(EVAL_BS), str(EVAL_BUDGET_MIN)])
+subprocess.run([sys.executable, f"{OUT}/eval_worker.py", MID, TAG, f"{OUT}/adapter", eval_path, OUT, str(EVAL_BS), str(EVAL_BUDGET_MIN), OUTNAME])
 for p in (train_path, eval_path):
     os.remove(p)
 subprocess.run("rm -rf ~/.cache/huggingface/hub/models--*", shell=True)

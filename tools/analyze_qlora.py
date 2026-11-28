@@ -1,4 +1,5 @@
-"""Score the QLoRA run (results/raw/qlora/*/out_qlora_urhi.jsonl) against Qwen3-8B without the adapter.
+"""Score the QLoRA runs (results/raw/qlora/*/out_qlora_urhi.jsonl, and out_qlora_all.jsonl when present) against Qwen3-8B
+without the adapter.
 
 The adapter was trained on Urdu + Devanagari items only, without the nine held-out numerals (tools/make_qlora_data.py).
 Words / digits / scripts: the 3,900-item frontier subset. Seen vs held-out numerals: all 750 v1 A1 items.
@@ -40,6 +41,9 @@ def held(it):
 def main():
     runs = {"Qwen3-8B": load(p for p in sorted(glob.glob("results/raw/v1full/*/out_Qwen__Qwen3-8B.jsonl")) if "__recheck" not in p),
             "+ adapter (ur+hi)": load(sorted(glob.glob("results/raw/qlora/*/out_qlora_urhi.jsonl")))}
+    all3 = load(sorted(glob.glob("results/raw/qlora/*/out_qlora_all.jsonl")))   # follow-up: Roman in training too
+    if all3:
+        runs["+ adapter (all three)"] = all3
     ids = sorted(i for i in runs["+ adapter (ur+hi)"] if i in ITEMS)
     js, report = {}, ["# QLoRA: Qwen3-8B + LoRA adapter trained on Urdu and Devanagari items", "",
                       f"{len(ids)} adapter answers. Value accuracy (%) with 95% Wilson interval.", ""]
@@ -62,7 +66,7 @@ def main():
                 acc[k][0] += ok
                 acc[k][1] += 1
         js[name] = {k: {"acc": 100 * a / n, "k": a, "n": n} for k, (a, n) in acc.items()}
-    keys = sorted(set(js["Qwen3-8B"]) | set(js["+ adapter (ur+hi)"]))
+    keys = sorted(set().union(*js.values()))
     report += ["| slice | " + " | ".join(js) + " |", "|---|" + "---|" * len(js)]
     for k in keys:
         cells = []

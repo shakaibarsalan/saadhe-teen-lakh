@@ -9,7 +9,8 @@ request may recur with another reference date, i.e. another answer). Target = th
 Evaluation: the 3,900-item frontier subset plus all other v1 A1 items (so the held-out numerals have enough items).
 
 Writes data/v1/qlora/train_urhi.jsonl, kaggle/build/specs/qlora_eval_items.jsonl and data/v1/qlora/stats.json.
-usage: PYTHONPATH=src python tools/make_qlora_data.py
+usage: PYTHONPATH=src python tools/make_qlora_data.py [--with-roman]
+--with-roman: the same items plus the Roman ones (data/v1/qlora/train_all.jsonl, stats_all.json); the ur+hi file is untouched.
 """
 import collections
 import gzip
@@ -36,6 +37,7 @@ def numerals(meta):
 
 
 def main():
+    with_rom = "--with-roman" in sys.argv
     v1 = [json.loads(l) for l in gzip.open("data/v1/items.jsonl.gz", "rt", encoding="utf-8")]
     key = lambda it: (it["user"], json.dumps(it["gold"]["arguments"][it["target_field"]]))   # noqa: E731
     v1_keys = {key(it) for it in v1}
@@ -44,7 +46,7 @@ def main():
     train = []
     for it in gen:
         st["generated"] += 1
-        if it["script"] == "rom":
+        if it["script"] == "rom" and not with_rom:
             st["dropped: Roman"] += 1
             continue
         if numerals(it["meta"]) & set(HELD):
@@ -65,14 +67,15 @@ def main():
     st["eval A1 held-out numeral"] = sum(it["category"].startswith("A1") and bool(numerals(it["meta"]) & set(HELD)) for it in ev)
 
     os.makedirs("data/v1/qlora", exist_ok=True)
-    with open("data/v1/qlora/train_urhi.jsonl", "w", encoding="utf-8") as f:
+    name = "all" if with_rom else "urhi"
+    with open(f"data/v1/qlora/train_{name}.jsonl", "w", encoding="utf-8") as f:
         for t in train:
             f.write(json.dumps(t, ensure_ascii=False) + "\n")
     with open("kaggle/build/specs/qlora_eval_items.jsonl", "w", encoding="utf-8") as f:
         for it in ev:
             f.write(json.dumps(it, ensure_ascii=False) + "\n")
     json.dump({"seed": SEED, "per_cat": PER_CAT, "held_out_numerals": HELD, **st},
-              open("data/v1/qlora/stats.json", "w", encoding="utf-8"), indent=1)
+              open("data/v1/qlora/stats_all.json" if with_rom else "data/v1/qlora/stats.json", "w", encoding="utf-8"), indent=1)
     print(json.dumps({"held_out_numerals": HELD, **st}, indent=1))
 
 
