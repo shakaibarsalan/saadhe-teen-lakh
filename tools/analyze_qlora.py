@@ -101,7 +101,14 @@ def main():
     # held-out-template controls are reported in the text (results/v1/qlora.md has every row)
     table_rows = ("Qwen3-8B", "+ adapter (ur+hi)", "+ adapter (all three)", "+ adapter (all three, same size)",
                   "Gemma 4 E2B", "Gemma 4 E2B + adapter (all three)")
-    rows = [f"{name} & " + " & ".join(f(name, k) for k in cols) + " \\\\" for name in table_rows if name in js]
+    label = {"Gemma 4 E2B + adapter (all three)": "+ adapter (all three)"}
+    rows = []
+    for name in table_rows:
+        if name not in js:
+            continue
+        if name == "Gemma 4 E2B":
+            rows.append("\\midrule")
+        rows.append(f"{label.get(name, name)} & " + " & ".join(f(name, k) for k in cols) + " \\\\")
     tex = ["\\begin{tabular}{@{}lrrrrrr@{}}", "\\toprule",
            " & \\multicolumn{3}{c}{word items} & & \\multicolumn{2}{c}{A1 numerals} \\\\",
            "Model & Urdu & Devanagari & Roman & Digits & seen & held out \\\\", "\\midrule", *rows, "\\bottomrule", "\\end{tabular}"]
