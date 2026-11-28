@@ -191,4 +191,16 @@ check("QLoRA-all seed 1 words (94.4)", 94.4, qv(qs1, "words")); check("QLoRA-all
 check("QLoRA-all seed 1 held-out numerals (55.6)", 55.6, qv(qs1, "A1 held"))
 check("seed 1 held-out: four more of 90 items", 4, qs1["A1 held"]["k"] - q3["A1 held"]["k"], 0.5); check("held-out n (90)", 90, qs1["A1 held"]["n"], 0.5)
 check("QLoRA-all seed 1 steps = seed 0 steps (278)", 278, st("stl-qlora-all-s1"), 0.5); check("QLoRA-all steps (278)", 278, st("stl-qlora-all"), 0.5)
+fsj = json.load(open("results/v1/fewshot.json", encoding="utf-8"))   # tools/analyze_fewshot.py
+fsv = fsj["+ 5 examples in prompt"]
+check("few-shot answered (1200)", 1200, fsv["answered"], 0.5)
+check("few-shot words (39.4)", 39.4, round(fsv["words"]["acc"], 1)); check("few-shot Roman (22.8)", 22.8, round(fsv["words rom"]["acc"], 1))
+check("few-shot A1 (11.7)", 11.7, round(fsv["cat A1"]["acc"], 1)); check("few-shot table words (48.2)", 48.2, round(fsj["+ table in prompt"]["words"]["acc"], 1))
+check("few-shot base words (25.5)", 25.5, round(fsj["Qwen3-8B"]["words"]["acc"], 1))
+check("few-shot k (5)", 5, json.load(open("data/v1/fewshot/stats_fewshot.json"))["k"], 0.5)
+fsit = {json.loads(l)["id"].split("#")[0]: json.loads(l) for l in open("data/v1/fewshot/items_fewshot.jsonl", encoding="utf-8")}
+fsout = {json.loads(l)["id"].split("#")[0]: json.loads(l)["out"] for l in open("results/raw/fewshot/stl-fewshot-q8/out_Qwen__Qwen3-8B.jsonl", encoding="utf-8")}
+fssc = [_so({**fsit[i], "id": i}, o) for i, o in fsout.items()]
+check("few-shot valid JSON (100%)", 100, round(100 * sum(x["valid_json"] for x in fssc) / len(fssc), 1), 0.05)
+check("few-shot right tool (99.9%)", 99.9, round(100 * sum(x["tool_ok"] for x in fssc) / len(fssc), 1))
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
