@@ -11,6 +11,8 @@ Evaluation: the 3,900-item frontier subset plus all other v1 A1 items (so the he
 Writes data/v1/qlora/train_urhi.jsonl, kaggle/build/specs/qlora_eval_items.jsonl and data/v1/qlora/stats.json.
 usage: PYTHONPATH=src python tools/make_qlora_data.py [--with-roman]
 --with-roman: the same items plus the Roman ones (data/v1/qlora/train_all.jsonl, stats_all.json); the ur+hi file is untouched.
+--matched: after --with-roman, draw a size-matched control from train_all.jsonl: exactly as many items as train_urhi.jsonl
+(so the same number of optimizer steps), stratified by category x script, fixed seed (data/v1/qlora/train_allm.jsonl).
 """
 import collections
 import gzip
@@ -36,7 +38,35 @@ def numerals(meta):
     return out
 
 
+def matched():
+    import random
+    allt = [json.loads(l) for l in open("data/v1/qlora/train_all.jsonl", encoding="utf-8")]
+    n = sum(1 for _ in open("data/v1/qlora/train_urhi.jsonl", encoding="utf-8"))
+    groups = collections.defaultdict(list)
+    for t in allt:
+        groups[(t["category"], t["script"])].append(t)
+    quota = {g: len(v) * n / len(allt) for g, v in groups.items()}
+    take = {g: int(q) for g, q in quota.items()}
+    for g in sorted(quota, key=lambda g: -(quota[g] - take[g]))[: n - sum(take.values())]:   # largest remainders
+        take[g] += 1
+    rng = random.Random(2027)
+    keep = set()
+    for g in sorted(groups):
+        keep |= {t["id"] for t in rng.sample(groups[g], take[g])}
+    out = [t for t in allt if t["id"] in keep]   # original order kept
+    assert len(out) == n
+    with open("data/v1/qlora/train_allm.jsonl", "w", encoding="utf-8") as f:
+        for t in out:
+            f.write(json.dumps(t, ensure_ascii=False) + "\n")
+    st = {"source": "train_all.jsonl", "train": n, **{f"train {k}": v for k, v in sorted(collections.Counter(t["script"] for t in out).items())},
+          **{f"train {k}": v for k, v in sorted(collections.Counter(t["category"][:2] for t in out).items())}}
+    json.dump(st, open("data/v1/qlora/stats_allm.json", "w", encoding="utf-8"), indent=1)
+    print(json.dumps(st, indent=1))
+
+
 def main():
+    if "--matched" in sys.argv:
+        return matched()
     with_rom = "--with-roman" in sys.argv
     v1 = [json.loads(l) for l in gzip.open("data/v1/items.jsonl.gz", "rt", encoding="utf-8")]
     key = lambda it: (it["user"], json.dumps(it["gold"]["arguments"][it["target_field"]]))   # noqa: E731

@@ -1,0 +1,20 @@
+{
+ "source": "train_all.jsonl",
+ "train": 2855,
+ "train hi": 919,
+ "train rom": 1019,
+ "train ur": 917,
+ "train A0": 237,
+ "train A1": 199,
+ "train A2": 234,
+ "train A3": 231,
+ "train A4": 241,
+ "train A5": 210,
+ "train A6": 247,
+ "train D0": 244,
+ "train D1": 249,
+ "train T0": 167,
+ "train T1": 181,
+ "train T2": 177,
+ "train T3": 238
+}

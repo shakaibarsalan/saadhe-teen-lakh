@@ -44,6 +44,9 @@ def main():
     all3 = load(sorted(glob.glob("results/raw/qlora/*/out_qlora_all.jsonl")))   # follow-up: Roman in training too
     if all3:
         runs["+ adapter (all three)"] = all3
+    allm = load(sorted(glob.glob("results/raw/qlora/*/out_qlora_allm.jsonl")))   # size-matched control: 3 scripts, 2,855 items
+    if allm:
+        runs["+ adapter (all three, same size)"] = allm
     ids = sorted(i for i in runs["+ adapter (ur+hi)"] if i in ITEMS)
     js, report = {}, ["# QLoRA: Qwen3-8B + LoRA adapter trained on Urdu and Devanagari items", "",
                       f"{len(ids)} adapter answers. Value accuracy (%) with 95% Wilson interval.", ""]
