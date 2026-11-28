@@ -212,4 +212,16 @@ check("Gemma E2B conclusion (82)", 82, round(g1["words"]["acc"]), 0.5)
 _gl = open("results/raw/qlora/stl-qlora-g4e2b/stl-qlora-g4e2b.log", encoding="utf-8").read()
 check("Gemma steps (192)", 192, st("stl-qlora-g4e2b"), 0.5); check("Gemma planned steps (278)", 278, int(re.search(r"(\d+) optimizer steps", _gl).group(1)), 0.5)
 check("Gemma share of the epoch (69%)", 69, round(100 * 192 / 278), 0.5)
+qt = ql["+ adapter (all three, same size, 4 templates held out)"]   # stl-qlora-tplm
+check("tplm held-template items (339)", 339, qt["words tpl held"]["n"], 0.5)
+check("tplm on held-out templates (83.8)", 83.8, qv(qt, "words tpl held")); check("same-size on those templates (83.2)", 83.2, qv(qm, "words tpl held"))
+check("tplm on the other templates (87.3)", 87.3, qv(qt, "words tpl seen"))
+qst = json.load(open("data/v1/qlora/stats_tplm.json", encoding="utf-8"))
+check("tplm items (2855)", 2855, qst["train"], 0.5); check("tplm steps (179)", 179, st("stl-qlora-tplm"), 0.5)
+check("tplm held-out templates named in the data stats (4)", 4, sum(t in qst["source"] for t in ("send4", "tix2", "rem2", "cal2")), 0.5)
+import gzip as _gz
+_sub = set(open("data/v1/frontier_subset_ids.txt").read().split())
+_tpls = {json.loads(l)["meta"]["template"] for l in _gz.open("data/v1/items.jsonl.gz", "rt", encoding="utf-8") if json.loads(l)["id"] in _sub and json.loads(l)["id"][:2] in ("A1", "A4", "T2", "D1")}
+check("sentence templates of the word items (14)", 14, len(_tpls), 0.5)
+check("one held-out template per tool (4 tools)", 4, len({t.rstrip("0123456789") for t in ("send4", "tix2", "rem2", "cal2")}), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
