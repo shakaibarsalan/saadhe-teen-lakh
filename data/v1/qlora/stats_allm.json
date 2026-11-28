@@ -1,5 +1,6 @@
 {
  "source": "train_all.jsonl",
+ "pool": 4439,
  "train": 2855,
  "train hi": 919,
  "train rom": 1019,
