@@ -13,6 +13,8 @@ usage: PYTHONPATH=src python tools/make_qlora_data.py [--with-roman]
 --with-roman: the same items plus the Roman ones (data/v1/qlora/train_all.jsonl, stats_all.json); the ur+hi file is untouched.
 --matched: after --with-roman, draw a size-matched control from train_all.jsonl: exactly as many items as train_urhi.jsonl
 (so the same number of optimizer steps), stratified by category x script, fixed seed (data/v1/qlora/train_allm.jsonl).
+--heldout-templates: like --matched, but first remove every item built from one held-out sentence template per tool
+(HELD_TPL), so evaluation items can be split into seen and unseen templates (data/v1/qlora/train_tplm.jsonl).
 """
 import collections
 import gzip
@@ -24,6 +26,7 @@ sys.path.insert(0, "src")
 from stl.generate import build_full  # noqa: E402
 
 SEED, PER_CAT = 2027, 130
+HELD_TPL = ["send4", "tix2", "rem2", "cal2"]   # one sentence template per tool (4 of 14)
 HELD = sorted(n for n in range(31, 100) if n % 10 and n % 7 == 3)   # 31 38 45 52 59 66 73 87 94
 
 
@@ -38,9 +41,12 @@ def numerals(meta):
     return out
 
 
-def matched():
+def matched(drop_tpl=False):
     import random
     allt = [json.loads(l) for l in open("data/v1/qlora/train_all.jsonl", encoding="utf-8")]
+    if drop_tpl:   # the generator is deterministic: rebuild it to recover each training item's template
+        tpl = {"tr-" + it.id: it.meta["template"] for it in build_full(seed=SEED, per_cat=PER_CAT)}
+        allt = [t for t in allt if tpl[t["id"]] not in HELD_TPL]
     n = sum(1 for _ in open("data/v1/qlora/train_urhi.jsonl", encoding="utf-8"))
     groups = collections.defaultdict(list)
     for t in allt:
@@ -55,18 +61,19 @@ def matched():
         keep |= {t["id"] for t in rng.sample(groups[g], take[g])}
     out = [t for t in allt if t["id"] in keep]   # original order kept
     assert len(out) == n
-    with open("data/v1/qlora/train_allm.jsonl", "w", encoding="utf-8") as f:
+    name = "tplm" if drop_tpl else "allm"
+    with open(f"data/v1/qlora/train_{name}.jsonl", "w", encoding="utf-8") as f:
         for t in out:
             f.write(json.dumps(t, ensure_ascii=False) + "\n")
-    st = {"source": "train_all.jsonl", "train": n, **{f"train {k}": v for k, v in sorted(collections.Counter(t["script"] for t in out).items())},
+    st = {"source": "train_all.jsonl" + (f" minus templates {HELD_TPL}" if drop_tpl else ""), "pool": len(allt), "train": n, **{f"train {k}": v for k, v in sorted(collections.Counter(t["script"] for t in out).items())},
           **{f"train {k}": v for k, v in sorted(collections.Counter(t["category"][:2] for t in out).items())}}
-    json.dump(st, open("data/v1/qlora/stats_allm.json", "w", encoding="utf-8"), indent=1)
+    json.dump(st, open(f"data/v1/qlora/stats_{name}.json", "w", encoding="utf-8"), indent=1)
     print(json.dumps(st, indent=1))
 
 
 def main():
-    if "--matched" in sys.argv:
-        return matched()
+    if "--matched" in sys.argv or "--heldout-templates" in sys.argv:
+        return matched(drop_tpl="--heldout-templates" in sys.argv)
     with_rom = "--with-roman" in sys.argv
     v1 = [json.loads(l) for l in gzip.open("data/v1/items.jsonl.gz", "rt", encoding="utf-8")]
     key = lambda it: (it["user"], json.dumps(it["gold"]["arguments"][it["target_field"]]))   # noqa: E731

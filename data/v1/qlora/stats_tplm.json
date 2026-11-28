@@ -1,0 +1,21 @@
+{
+ "source": "train_all.jsonl minus templates ['send4', 'tix2', 'rem2', 'cal2']",
+ "pool": 3209,
+ "train": 2855,
+ "train hi": 920,
+ "train rom": 1020,
+ "train ur": 915,
+ "train A0": 267,
+ "train A1": 191,
+ "train A2": 249,
+ "train A3": 243,
+ "train A4": 237,
+ "train A5": 228,
+ "train A6": 279,
+ "train D0": 213,
+ "train D1": 225,
+ "train T0": 163,
+ "train T1": 165,
+ "train T2": 179,
+ "train T3": 216
+}
