@@ -21,6 +21,7 @@ for line in gzip.open("data/v1/items.jsonl.gz", "rt", encoding="utf-8"):
     ITEMS[it["id"]] = it
 SUB = set(open("data/v1/frontier_subset_ids.txt").read().split())
 HELD = set(json.load(open("data/v1/qlora/stats.json"))["held_out_numerals"])
+HELD_TPL = {"send4", "tix2", "rem2", "cal2"}   # tools/make_qlora_data.py HELD_TPL
 WORD, DIGIT = ("A1", "A4", "T2", "D1"), ("A0", "T0")
 
 
@@ -44,9 +45,18 @@ def main():
     all3 = load(sorted(glob.glob("results/raw/qlora/*/out_qlora_all.jsonl")))   # follow-up: Roman in training too
     if all3:
         runs["+ adapter (all three)"] = all3
-    allm = load(sorted(glob.glob("results/raw/qlora/*/out_qlora_allm.jsonl")))   # size-matched control: 3 scripts, 2,855 items
-    if allm:
-        runs["+ adapter (all three, same size)"] = allm
+    # controls (added only when their outputs exist): size-matched 3-script adapter, second training seed,
+    # held-out sentence templates, and the same recipe on another model family (Gemma 4 E2B, with its own baseline)
+    for name, pat in (("+ adapter (all three, same size)", "out_qlora_allm.jsonl"),
+                      ("+ adapter (all three, seed 1)", "out_qlora_all_s1.jsonl"),
+                      ("+ adapter (all three, same size, 4 templates held out)", "out_qlora_tplm.jsonl")):
+        o = load(sorted(glob.glob(f"results/raw/qlora/*/{pat}")))
+        if o:
+            runs[name] = o
+    g = load(sorted(glob.glob("results/raw/qlora/*/out_qlora_all_gemma4e2b.jsonl")))
+    if g:
+        runs["Gemma 4 E2B"] = load(sorted(glob.glob("results/raw/v1full/*/out_google__gemma-4-E2B-it.jsonl")))
+        runs["Gemma 4 E2B + adapter (all three)"] = g
     ids = sorted(i for i in runs["+ adapter (ur+hi)"] if i in ITEMS)
     js, report = {}, ["# QLoRA: Qwen3-8B + LoRA adapter trained on Urdu and Devanagari items", "",
                       f"{len(ids)} adapter answers. Value accuracy (%) with 95% Wilson interval.", ""]
@@ -65,6 +75,8 @@ def main():
                     keys += ["digits"]
             if c == "A1":
                 keys += [f"A1 {'held' if held(it) else 'seen'}", f"A1 {'held' if held(it) else 'seen'} {it['script']}"]
+            if i in SUB and c in WORD:   # template split (meaningful for the held-out-template adapter)
+                keys += [f"words tpl {'held' if it['meta']['template'] in HELD_TPL else 'seen'}"]
             for k in keys:
                 acc[k][0] += ok
                 acc[k][1] += 1

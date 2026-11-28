@@ -1,5 +1,5 @@
 # QLoRA experiment for Saadhe Teen Lakh (built by kaggle/build_qlora.py).
-# 1) Train one LoRA adapter on Qwen3-8B (4-bit NF4 base, fp16 compute, LoRA weights fp32) on generated items
+# 1) Train one LoRA adapter on Qwen3-8B (4-bit NF4 base, fp16 compute, LoRA weights fp32; Gemma 4 E2B: bf16 compute) on generated items
 #    (data/v1/qlora/train_urhi.jsonl: Urdu + Devanagari; train_all.jsonl: all three scripts); loss on the assistant tool call only; one epoch.
 # 2) Merge the adapter into the fp16 model and answer the evaluation items exactly like kaggle/runner.py
 #    (chat template, thinking disabled, greedy, at most 128 new tokens).
@@ -7,12 +7,13 @@ import base64, gzip, json, os, subprocess, sys
 
 TRAIN_B64 = "__TRAIN__"
 EVAL_B64 = "__EVAL__"
-MID = "Qwen/Qwen3-8B"
+MID = "__MID__"   # Qwen/Qwen3-8B (main runs) or google/gemma-4-E2B-it (other model family)
 TAG = "__TAG__"
 OUTNAME = "__OUTNAME__"
 TRAIN_BUDGET_MIN = __TBUDGET__
 EVAL_BUDGET_MIN = __EBUDGET__
 EVAL_BS = 16
+SEED = __SEED__   # training seed (data order, LoRA init, dropout); 0 for the main runs
 
 OUT = "/kaggle/working" if os.path.isdir("/kaggle") else os.path.abspath("kaggle/build/smoke_out")
 os.makedirs(OUT, exist_ok=True)
@@ -28,13 +29,15 @@ import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
 from peft import LoraConfig, get_peft_model
 
-mid, train_path, OUT, budget = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4])
+mid, train_path, OUT, budget, seed = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4]), int(sys.argv[5])
 BS, ACC, LR, WARM = 4, 4, 2e-4, 10
-random.seed(0); torch.manual_seed(0)
+random.seed(seed); torch.manual_seed(seed)
+GEMMA = "gemma" in mid.lower()   # Gemma 4: bf16, turn token <turn|>, LoRA on the language model only
+DT = torch.bfloat16 if GEMMA else torch.float16
 t0 = time.time()
 tok = AutoTokenizer.from_pretrained(mid)
 rows = [json.loads(l) for l in open(train_path, encoding="utf-8")]
-END = tok.convert_tokens_to_ids("<|im_end|>")
+END = tok.convert_tokens_to_ids("<turn|>" if GEMMA else "<|im_end|>")
 
 def encode(r):
     msgs = [{"role": "system", "content": r["system"]}, {"role": "user", "content": r["user"]}]
@@ -52,14 +55,16 @@ batches = [order[i:i + BS] for i in range(0, len(order), BS)]
 random.shuffle(batches)
 steps = math.ceil(len(batches) / ACC)
 
-bnb = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16,
-                         bnb_4bit_use_double_quant=True)
-model = AutoModelForCausalLM.from_pretrained(mid, quantization_config=bnb, dtype=torch.float16, device_map={"": 0})
+bnb = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=DT,
+                         bnb_4bit_use_double_quant=True,
+                         llm_int8_skip_modules=["vision_tower", "audio_tower", "embed_vision", "embed_audio", "lm_head"] if GEMMA else None)
+model = AutoModelForCausalLM.from_pretrained(mid, quantization_config=bnb, dtype=DT, device_map={"": 0})
 model.config.use_cache = False
 model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
 model.enable_input_require_grads()
 cfg = LoraConfig(r=16, lora_alpha=32, lora_dropout=0.05, task_type="CAUSAL_LM",
-                 target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"])
+                 target_modules=r".*language_model.*\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)" if GEMMA
+                 else ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"])
 model = get_peft_model(model, cfg)
 for n, p in model.named_parameters():
     if p.requires_grad:
@@ -69,7 +74,7 @@ print(f"loaded in {time.time()-t0:.0f}s; {steps} optimizer steps of {BS}x{ACC}",
 params = [p for p in model.parameters() if p.requires_grad]
 opt = torch.optim.AdamW(params, lr=LR, weight_decay=0.0)
 sched = torch.optim.lr_scheduler.LambdaLR(opt, lambda s: (s + 1) / WARM if s < WARM else 0.5 * (1 + math.cos(math.pi * (s - WARM) / max(1, steps - WARM))))
-scaler = torch.amp.GradScaler("cuda")
+scaler = torch.amp.GradScaler("cuda", enabled=not GEMMA)
 model.train()
 use_keep = True
 t1 = time.time(); run_loss = []; step = 0
@@ -90,7 +95,7 @@ for bi, b in enumerate(batches):
         lab[j, L - len(t):] = torch.tensor(t)
     pos = (att.cumsum(-1) - 1).clamp(min=0)
     ids, lab, att, pos = ids.cuda(), lab.cuda(), att.cuda(), pos.cuda()
-    with torch.autocast("cuda", dtype=torch.float16):
+    with torch.autocast("cuda", dtype=DT):
         if use_keep:
             try:
                 logits = model(input_ids=ids, attention_mask=att, position_ids=pos, logits_to_keep=K).logits
@@ -132,7 +137,8 @@ tok.padding_side = "left"
 ngpu = torch.cuda.device_count()
 max_memory = {i: ("12GiB" if i == 0 else "13GiB") for i in range(ngpu)}
 max_memory["cpu"] = "1GiB"
-model = AutoModelForCausalLM.from_pretrained(mid, dtype=torch.float16, device_map="auto", max_memory=max_memory)
+GEMMA = "gemma" in mid.lower()
+model = AutoModelForCausalLM.from_pretrained(mid, dtype=torch.bfloat16 if GEMMA else torch.float16, device_map="auto", max_memory=max_memory)
 model = PeftModel.from_pretrained(model, adapter).merge_and_unload()
 model.eval()
 print(f"== {tag} loaded + merged in {time.time()-t0:.0f}s on {sorted({str(p.device) for p in model.parameters()})}", flush=True)
@@ -151,10 +157,10 @@ with open(out_path, "a", encoding="utf-8") as f:
         enc = tok([p for _, p in batch], return_tensors="pt", padding=True, add_special_tokens=False).to("cuda:0")
         tb = time.time()
         with torch.no_grad():
-            gen = model.generate(**enc, max_new_tokens=128, do_sample=False, pad_token_id=tok.pad_token_id, eos_token_id=[tok.eos_token_id])
+            gen = model.generate(**enc, max_new_tokens=128, do_sample=False, pad_token_id=tok.pad_token_id, eos_token_id=[tok.eos_token_id] + ([tok.convert_tokens_to_ids("<turn|>")] if GEMMA else []))
         texts = tok.batch_decode(gen[:, enc["input_ids"].shape[1]:], skip_special_tokens=True)
         for (it, _), txt in zip(batch, texts):
-            f.write(json.dumps({"id": it["id"], "model": tag, "dtype": "fp16+merged-qlora", "out": txt}, ensure_ascii=False) + "\n")
+            f.write(json.dumps({"id": it["id"], "model": tag, "dtype": ("bf16" if GEMMA else "fp16") + "+merged-qlora", "out": txt}, ensure_ascii=False) + "\n")
         f.flush()
         if b == 0:
             print("sample:", texts[0][:200], flush=True)
@@ -167,7 +173,7 @@ open(f"{OUT}/train_worker.py", "w", encoding="utf-8").write(TRAIN)
 open(f"{OUT}/eval_worker.py", "w", encoding="utf-8").write(EVAL)
 
 print("#### training", flush=True)
-r = subprocess.run([sys.executable, f"{OUT}/train_worker.py", MID, train_path, OUT, str(TRAIN_BUDGET_MIN)],
+r = subprocess.run([sys.executable, f"{OUT}/train_worker.py", MID, train_path, OUT, str(TRAIN_BUDGET_MIN), str(SEED)],
                    env={**os.environ, "CUDA_VISIBLE_DEVICES": "0"})
 if r.returncode != 0 or not os.path.isdir(f"{OUT}/adapter"):
     print("TRAINING FAILED: no evaluation", flush=True)
