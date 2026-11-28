@@ -1,0 +1,2 @@
+train	278 steps	9284s
+eval	Qwen/Qwen3-8B+qlora-all-s1	2967s
