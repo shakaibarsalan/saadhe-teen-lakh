@@ -1,0 +1,142 @@
+"""Build the AbjadNLP 2027 (COLING 2027 workshop) version of Paper B from paper-iclr/main.tex, so the ICLR draft stays the
+single source of the text.
+
+AbjadNLP 2027 rules (abjadnlp.com/abjad2027.html + author-policy.html, read 29 Nov 2026):
+  direct submission deadline 5 Jan 2027 (ARR commitment TBA), notification 6 Feb, camera-ready 5 Mar; COLING 2027, Macau,
+  9-14 May 2027. Long papers up to 8 pages of main content, short up to 4, references excluded; a dedicated Limitations
+  section is required (outside the limit, as in ARR). Official ACL style files (paper/acl.sty and acl_natbib.bst are
+  byte-identical to acl-org/acl-style-files master, checked 29 Nov), [review] option, fully anonymised (double-blind).
+  Portal TBA.
+
+What changes from the ICLR draft
+  - ACL two-column [review] format; fonts by file name (TeX Gyre Termes/Cursor, Amiri, Shobhika), as in the arXiv build;
+  - "Anonymous ACL submission" (the style prints it), no repository link, release in the future tense;
+  - wide tables become table* (full width); the figure fills one column;
+  - one sentence that frames the paper for an Arabic-script workshop (Urdu as the focus, Devanagari as the parallel
+    control, Roman Urdu as the Arabizi-like way users type);
+  - Limitations kept as required; the AI-use, ethics and reproducibility statements merged into one unnumbered
+    "Ethical considerations" section after it (ACL places ethics after Limitations, outside the page limit).
+Output: paper-abjad/main.tex (generated: do not edit by hand) + main.pdf. The script fails if the main content (up to the
+end of the Conclusion) runs past page 8.
+
+Usage (from saadhe-teen-lakh/):  export PATH=/Library/TeX/texbin:$PATH; python3 tools/make_abjad.py
+"""
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ICLR = ROOT / "paper-iclr"
+OUT = ROOT / "paper-abjad"
+PAGE_LIMIT = 8
+
+FONTS = ("\\setmainfont{texgyretermes-regular.otf}[BoldFont=texgyretermes-bold.otf,ItalicFont=texgyretermes-italic.otf,"
+         "BoldItalicFont=texgyretermes-bolditalic.otf]\n"
+         "\\setmonofont{texgyrecursor-regular.otf}[BoldFont=texgyrecursor-bold.otf,ItalicFont=texgyrecursor-italic.otf,"
+         "BoldItalicFont=texgyrecursor-bolditalic.otf]\n")
+NARROW_TABLES = {"tab:cats"}   # stay one column wide; every other table becomes table*
+
+
+def run(cmd, cwd):
+    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, errors="replace")
+    return r.returncode, r.stdout + r.stderr
+
+
+def rep(tex, a, b):
+    assert tex.count(a) == 1, f"expected once: {a[:70]!r}"
+    return tex.replace(a, b)
+
+
+def widen_tables(tex):
+    def one(m):
+        body = m.group(0)
+        lab = re.search(r"\\label\{([^}]+)\}", body)
+        if lab and lab.group(1) in NARROW_TABLES:
+            return body.replace("\\centering\\small\n", "\\centering\\small\\setlength{\\tabcolsep}{3pt}\n", 1)
+        return body.replace("\\begin{table}", "\\begin{table*}", 1).replace("\\end{table}", "\\end{table*}")
+    return re.sub(r"\\begin\{table\}.*?\\end\{table\}", one, tex, flags=re.S)
+
+
+def make_abjad(tex):
+    tex = rep(tex, "\\documentclass{article}\n\\usepackage{iclr2027_conference}\n",
+              "\\documentclass[11pt]{article}\n\\usepackage[review]{acl}\n")
+    tex = rep(tex, "\\setmainfont{Times New Roman}\n\\setmonofont{Courier New}[Scale=0.9]\n", FONTS)
+    tex = rep(tex, "\\newfontfamily\\urdufont[Script=Arabic]{Times New Roman}\n", "\\newfontfamily\\urdufont{Amiri-Regular.ttf}[Script=Arabic]\n")
+    tex, n = re.subn(r"\\IfFontExistsTF\{Nirmala UI\}\{[^\n]*\n",
+                     "\\\\newfontfamily\\\\hindifont{Shobhika-Regular.otf}[Script=Devanagari,Scale=0.9]\n", tex)
+    assert n == 1
+    tex = rep(tex, "\\usepackage{hyperref}\n", "")            # acl.sty loads hyperref itself
+    tex = rep(tex, "\\author{Anonymous authors\\\\Paper under double-blind review}", "\\author{Anonymous submission}")
+    tex = rep(tex, "\\title{Saadhe Teen Lakh: Do LLM Agents Turn Hindustani\\\\Numbers, Money and Clock Times into\\\\Correct Tool Arguments?}",
+              "\\title{Saadhe Teen Lakh: Do LLM Agents Turn Hindustani Numbers,\\\\Money and Clock Times into Correct Tool Arguments?}")
+    # framing for an Arabic-script workshop
+    tex = rep(tex, "None checks that the \\emph{value} is numerically correct.\n",
+              "None checks that the \\emph{value} is numerically correct. Urdu is our focus: the same items in Devanagari Hindi "
+              "act as a parallel control for the script, and Roman Urdu, like Arabizi for Arabic, is how many users actually type.\n")
+    # anonymous review: no links, future tense
+    tex, n = re.subn(r"\n\\todo\{release links\.\}\n", "\n", tex)
+    assert n == 1
+    tex = rep(tex, "The benchmark, the generator and every raw model output are released so that",
+              "The benchmark, the generator and every raw model output will be released so that")
+    tex = rep(tex, "\\newcommand{\\todo}[1]{\\textcolor{red}{[TODO: #1]}}\n", "")
+    # figure: one column
+    tex = rep(tex, "\\includegraphics[width=0.8\\linewidth]{figs/scaling_v1.pdf}", "\\includegraphics[width=\\columnwidth]{figs/scaling_v1.pdf}")
+    tex = widen_tables(tex)
+    # statements after Limitations -> one "Ethical considerations" section
+    a = tex.index("\\section*{AI use statement}")
+    b = tex.index("\\bibliography{")
+    stm = tex[a:b]
+    ai = stm[stm.index("In this work we used"):stm.index("\\section*{Ethics statement}")]
+    ai = ai.replace("for the following tasks for which the ICLR 2027 policy requires disclosure:", "for the following tasks:")
+    ai = ai.replace("Among the tasks with recommended disclosure, the assistant", "In addition, the assistant")
+    ai = ai.replace("which are released with the benchmark;", "which will be released with the benchmark;")
+    eth = stm[stm.index("\\section*{Ethics statement}") + len("\\section*{Ethics statement}"):stm.index("\\section*{Reproducibility statement}")]
+    repro = stm[stm.index("\\section*{Reproducibility statement}") + len("\\section*{Reproducibility statement}"):]
+    repro = repro.replace(") are released.", ") will be released.")
+    new = ("\\section*{Ethical considerations}\n" + eth.strip() + "\n" + repro.strip() + "\n\n"
+           "\\paragraph{Use of AI assistants.}\n" + "\n".join(l for l in ai.strip().split("\n") if not l.lstrip().startswith("%")) + "\n\n")
+    tex = tex[:a] + new + tex[b:]
+    tex = rep(tex, "\\bibliography{../paper/references}\n\\bibliographystyle{iclr2027_conference}\n", "\\bibliography{references}\n")
+    for bad in ("\\todo", "TODO", "iclr", "Times New Roman", "Nirmala", "Kohinoor", "Anonymous authors"):
+        assert bad not in "\n".join(l for l in tex.split("\n") if not l.lstrip().startswith("%")), bad
+    return tex
+
+
+def main():
+    tex = (ICLR / "main.tex").read_text(encoding="utf-8")
+    out = make_abjad(tex)
+    OUT.mkdir(exist_ok=True)
+    (OUT / "main.tex").write_text("% AbjadNLP 2027 version, GENERATED by tools/make_abjad.py from paper-iclr/main.tex -- do not edit by hand.\n"
+                                  + out, encoding="utf-8")
+    for f in ("acl.sty", "acl_natbib.bst", "references.bib"):
+        shutil.copy(ROOT / "paper" / f, OUT / f)
+    for d in ("tables", "figs"):
+        if (OUT / d).exists():
+            shutil.rmtree(OUT / d)
+        shutil.copytree(ICLR / d, OUT / d)
+    for cmd in (["xelatex", "-interaction=nonstopmode", "main.tex"], ["bibtex", "main"],
+                ["xelatex", "-interaction=nonstopmode", "main.tex"], ["xelatex", "-interaction=nonstopmode", "main.tex"]):
+        rc, log = run(cmd, OUT)
+    full = (OUT / "main.log").read_text(encoding="utf-8", errors="replace")
+    bad = [l for l in full.splitlines() if l.startswith("!") or "Missing character" in l or "There were undefined" in l]
+    if bad:
+        sys.exit("build problems: " + " | ".join(bad[:8]))
+    pages = int(re.search(r"Output written on main\.pdf \((\d+) pages", full).group(1))
+    # where does the main content end? Limitations starts on page `lim`; if text precedes it there, content ends on `lim`
+    rc, js = run(["/opt/homebrew/bin/uv", "run", "-q", "--with", "pymupdf", "python", "-c",
+                  "import pymupdf,re;d=pymupdf.open('main.pdf')\n"
+                  "for i,p in enumerate(d):\n"
+                  "    t=re.sub(r'\\n\\d+\\n','\\n',p.get_text());k=t.find('Limitations\\nItems are synthetic')\n"
+                  "    if k>=0: print('LIM',i+1,len(t[:k].strip()))"], OUT)
+    m = re.search(r"LIM (\d+) (\d+)", js)
+    lim, before = int(m.group(1)), int(m.group(2))
+    content_end = lim if before > 300 else lim - 1
+    print(f"paper-abjad/main.pdf: {pages} pages; main content ends on page {content_end} (limit {PAGE_LIMIT}); Limitations starts on page {lim}")
+    if content_end > PAGE_LIMIT:
+        sys.exit(f"OVER THE LIMIT: main content ends on page {content_end} > {PAGE_LIMIT}")
+
+
+if __name__ == "__main__":
+    main()
