@@ -1,0 +1,67 @@
+[{"stream_name":"stdout","time":21.399385926,"data":"#### training\n"}
+,{"stream_name":"stderr","time":40.056500083,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":49.793978977,"data":"example prompt tail: 'MM. Do not add any other text.\u003cturn|\u003e\\n\u003c|turn\u003euser\\nمجھے فاطمہ کو 1,50,000 روپے دینے ہیں، ابھی بھیج دیں\u003cturn|\u003e\\n\u003c|turn\u003emodel\\n' | target: '{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Fatima\", \"amount\": 150000}}\u003cturn|\u003e'\n"}
+,{"stream_name":"stdout","time":49.795637924,"data":"4439 examples, mean 496 tokens, max 516, total 2200790\n"}
+,{"stream_name":"stderr","time":110.701793881,"data":"\rLoading weights:   0%|          | 0/1951 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 3/1951 [00:00\u003c02:15, 14.41it/s]\rLoading weights:  10%|█         | 201/1951 [00:00\u003c00:02, 804.23it/s]\rLoading weights:  21%|██        | 401/1951 [00:00\u003c00:01, 1237.25it/s]\rLoading weights:  31%|███▏      | 612/1951 [00:00\u003c00:00, 1530.90it/s]\rLoading weights:  40%|████      | 787/1951 [00:01\u003c00:04, 289.58it/s] \rLoading weights:  46%|████▋     | 904/1951 [00:02\u003c00:03, 331.39it/s]\rLoading weights:  51%|█████▏    | 1001/1951 [00:02\u003c00:02, 364.58it/s]\rLoading weights:  56%|█████▌    | 1084/1951 [00:02\u003c00:02, 355.34it/s]\rLoading weights:  59%|█████▉    | 1151/1951 [00:02\u003c00:02, 352.47it/s]\rLoading weights:  62%|██████▏   | 1208/1951 [00:03\u003c00:02, 347.06it/s]\rLoading weights:  64%|██████▍   | 1258/1951 [00:03\u003c00:02, 334.50it/s]\rLoading weights:  67%|██████▋   | 1302/1951 [00:03\u003c00:01, 345.41it/s]\rLoading weights:  80%|███████▉  | 1553/1951 [00:03\u003c00:00, 741.17it/s]\rLoading weights:  93%|█████████▎| 1813/1951 [00:03\u003c00:00, 1125.37it/s]\rLoading weights: 100%|██████████| 1951/1951 [00:03\u003c00:00, 549.83it/s] \n"}
+,{"stream_name":"stderr","time":110.988086781,"data":"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3195: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.\n"}
+,{"stream_name":"stderr","time":110.98812923,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":111.619024257,"data":"trainable params: 24,158,208 || all params: 5,128,455,712 || trainable%: 0.4711\n"}
+,{"stream_name":"stdout","time":111.619061279,"data":"loaded in 72s; 278 optimizer steps of 4x4\n"}
+,{"stream_name":"stdout","time":156.282064072,"data":"step 1/278 loss 0.7248 lr 4.00e-05 44.6s/step mem 7.5GiB\n"}
+,{"stream_name":"stdout","time":588.635929623,"data":"step 10/278 loss 0.4536 lr 2.00e-04 47.7s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":1070.128246288,"data":"step 20/278 loss 0.1389 lr 1.99e-04 47.9s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":1550.481274097,"data":"step 30/278 loss 0.0834 lr 1.97e-04 48.0s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":2016.071771615,"data":"step 40/278 loss 0.0812 lr 1.94e-04 47.6s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":2486.367261802,"data":"step 50/278 loss 0.0661 lr 1.89e-04 47.5s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":2951.642649036,"data":"step 60/278 loss 0.0606 lr 1.83e-04 47.3s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":3408.697797572,"data":"step 70/278 loss 0.0435 lr 1.76e-04 47.1s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":3887.352118052,"data":"step 80/278 loss 0.0380 lr 1.68e-04 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":4356.042967245,"data":"step 90/278 loss 0.0203 lr 1.59e-04 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":4821.871595472,"data":"step 100/278 loss 0.0264 lr 1.49e-04 47.1s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":5295.16926651,"data":"step 110/278 loss 0.0255 lr 1.39e-04 47.1s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":5768.656037022,"data":"step 120/278 loss 0.0214 lr 1.28e-04 47.1s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":6237.418393235,"data":"step 130/278 loss 0.0243 lr 1.16e-04 47.1s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":6709.602463183,"data":"step 140/278 loss 0.0267 lr 1.05e-04 47.1s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":7184.148702692,"data":"step 150/278 loss 0.0131 lr 9.30e-05 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":7653.000700503,"data":"step 160/278 loss 0.0217 lr 8.14e-05 47.1s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":8128.210133458,"data":"step 170/278 loss 0.0188 lr 7.00e-05 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":8610.524961784,"data":"step 180/278 loss 0.0168 lr 5.90e-05 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":9089.238652389,"data":"step 190/278 loss 0.0102 lr 4.87e-05 47.3s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":9553.381306128,"data":"step 200/278 loss 0.0170 lr 3.90e-05 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":10022.5672549,"data":"step 210/278 loss 0.0152 lr 3.01e-05 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":10495.096728419,"data":"step 220/278 loss 0.0095 lr 2.22e-05 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":10960.07703178,"data":"step 230/278 loss 0.0095 lr 1.54e-05 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":11434.295599961,"data":"step 240/278 loss 0.0102 lr 9.76e-06 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":11906.336277867,"data":"step 250/278 loss 0.0104 lr 5.34e-06 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":12385.576945581,"data":"step 260/278 loss 0.0110 lr 2.22e-06 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":12861.922944862,"data":"step 270/278 loss 0.0113 lr 4.39e-07 47.2s/step mem 7.7GiB\n"}
+,{"stream_name":"stdout","time":13209.681142706,"data":"TRAIN DONE\n"}
+,{"stream_name":"stdout","time":13214.234074522,"data":"#### evaluation\n"}
+,{"stream_name":"stderr","time":13226.53418273,"data":"\rLoading weights:   0%|          | 0/1951 [00:00\u003c?, ?it/s]\rLoading weights:  11%|█         | 209/1951 [00:00\u003c00:00, 2089.42it/s]\rLoading weights:  21%|██▏       | 418/1951 [00:00\u003c00:00, 1966.48it/s]\rLoading weights:  32%|███▏      | 616/1951 [00:00\u003c00:00, 1938.24it/s]\rLoading weights:  42%|████▏     | 811/1951 [00:01\u003c00:03, 302.62it/s] \rLoading weights:  48%|████▊     | 934/1951 [00:01\u003c00:02, 358.01it/s]\rLoading weights:  53%|█████▎    | 1040/1951 [00:02\u003c00:02, 399.67it/s]\rLoading weights:  58%|█████▊    | 1132/1951 [00:02\u003c00:02, 396.11it/s]\rLoading weights:  62%|██████▏   | 1207/1951 [00:02\u003c00:01, 398.45it/s]\rLoading weights:  65%|██████▌   | 1271/1951 [00:02\u003c00:01, 393.54it/s]\rLoading weights:  72%|███████▏  | 1408/1951 [00:02\u003c00:01, 541.60it/s]\rLoading weights:  84%|████████▎ | 1630/1951 [00:02\u003c00:00, 838.46it/s]\rLoading weights:  95%|█████████▍| 1845/1951 [00:03\u003c00:00, 1103.86it/s]\rLoading weights: 100%|██████████| 1951/1951 [00:03\u003c00:00, 627.04it/s] \n"}
+,{"stream_name":"stderr","time":13227.698719776,"data":"/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.\n"}
+,{"stream_name":"stderr","time":13227.698774776,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":13228.529214286,"data":"== google/gemma-4-E2B-it+qlora-all loaded + merged in 9s on ['cuda:0']\n"}
+,{"stream_name":"stdout","time":13238.321376166,"data":"sample: {\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Hamza\", \"amount\": 125000}}\n"}
+,{"stream_name":"stdout","time":13238.32141011,"data":"16/4350 batch 8.9s\n"}
+,{"stream_name":"stdout","time":13426.679270344,"data":"336/4350 batch 10.9s\n"}
+,{"stream_name":"stdout","time":13641.261920428,"data":"656/4350 batch 10.9s\n"}
+,{"stream_name":"stdout","time":13859.909710889,"data":"976/4350 batch 10.9s\n"}
+,{"stream_name":"stdout","time":14074.023228764,"data":"1296/4350 batch 10.9s\n"}
+,{"stream_name":"stdout","time":14290.837631526,"data":"1616/4350 batch 8.8s\n"}
+,{"stream_name":"stdout","time":14509.749606524,"data":"1936/4350 batch 10.9s\n"}
+,{"stream_name":"stdout","time":14726.901354327,"data":"2256/4350 batch 8.7s\n"}
+,{"stream_name":"stdout","time":14944.275588609,"data":"2576/4350 batch 11.0s\n"}
+,{"stream_name":"stdout","time":15161.198229512,"data":"2896/4350 batch 11.0s\n"}
+,{"stream_name":"stdout","time":15380.532043853,"data":"3216/4350 batch 10.9s\n"}
+,{"stream_name":"stdout","time":15598.42287843,"data":"3536/4350 batch 10.9s\n"}
+,{"stream_name":"stdout","time":15817.602516615,"data":"3856/4350 batch 11.0s\n"}
+,{"stream_name":"stdout","time":16036.808818353,"data":"4176/4350 batch 11.0s\n"}
+,{"stream_name":"stdout","time":16156.832828104,"data":"EVAL DONE\n"}
+,{"stream_name":"stdout","time":16158.49467394,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":16160.737595687,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":16160.737624883,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":16161.005747184,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":16161.005807989,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16161.896204592,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":16162.973401107,"data":"[NbConvertApp] Writing 1184400 bytes to __results__.html\n"}
+]

@@ -204,14 +204,14 @@ fsout = {json.loads(l)["id"].split("#")[0]: json.loads(l)["out"] for l in open("
 fssc = [_so({**fsit[i], "id": i}, o) for i, o in fsout.items()]
 check("few-shot valid JSON (100%)", 100, round(100 * sum(x["valid_json"] for x in fssc) / len(fssc), 1), 0.05)
 check("few-shot right tool (99.9%)", 99.9, round(100 * sum(x["tool_ok"] for x in fssc) / len(fssc), 1))
-g0, g1 = ql["Gemma 4 E2B"], ql["Gemma 4 E2B + adapter (all three)"]   # stl-qlora-g4e2b vs Gemma's own full v1 run
-check("Gemma E2B base words (30.3)", 30.3, qv(g0, "words")); check("Gemma E2B adapter words (82.2)", 82.2, qv(g1, "words"))
-check("Gemma E2B Roman base (13.0)", 13.0, qv(g0, "words rom")); check("Gemma E2B Roman adapter (69.5)", 69.5, qv(g1, "words rom"))
-check("Gemma E2B held-out base (4.4)", 4.4, qv(g0, "A1 held")); check("Gemma E2B held-out adapter (31.1)", 31.1, qv(g1, "A1 held"))
-check("Gemma E2B conclusion (82)", 82, round(g1["words"]["acc"]), 0.5)
-_gl = open("results/raw/qlora/stl-qlora-g4e2b/stl-qlora-g4e2b.log", encoding="utf-8").read()
-check("Gemma steps (192)", 192, st("stl-qlora-g4e2b"), 0.5); check("Gemma planned steps (278)", 278, int(re.search(r"(\d+) optimizer steps", _gl).group(1)), 0.5)
-check("Gemma share of the epoch (69%)", 69, round(100 * 192 / 278), 0.5)
+g0, g1 = ql["Gemma 4 E2B"], ql["Gemma 4 E2B + adapter (all three)"]   # stl-qlora-g4e2b-full (278 steps) vs Gemma's own full v1 run
+check("Gemma E2B base words (30.3)", 30.3, qv(g0, "words")); check("Gemma E2B adapter words (87.7)", 87.7, qv(g1, "words"))
+check("Gemma E2B Roman base (13.0)", 13.0, qv(g0, "words rom")); check("Gemma E2B Roman adapter (77.2)", 77.2, qv(g1, "words rom"))
+check("Gemma E2B held-out base (4.4)", 4.4, qv(g0, "A1 held")); check("Gemma E2B held-out adapter (44.4)", 44.4, qv(g1, "A1 held"))
+check("Gemma E2B conclusion (88)", 88, round(g1["words"]["acc"]), 0.5)
+_gl = open("results/raw/qlora/stl-qlora-g4e2b-full/stl-qlora-g4e2b-full.log", encoding="utf-8").read()
+check("Gemma full run: all steps done (278)", 278, st("stl-qlora-g4e2b-full"), 0.5); check("Gemma planned steps (278)", 278, int(re.search(r"(\d+) optimizer steps", _gl).group(1)), 0.5)
+check("Gemma full run: no train-budget stop (0)", 0, _gl.count("train budget hit"), 0.5)
 qt = ql["+ adapter (all three, same size, 4 templates held out)"]   # stl-qlora-tplm
 check("tplm held-template items (339)", 339, qt["words tpl held"]["n"], 0.5)
 check("tplm on held-out templates (83.8)", 83.8, qv(qt, "words tpl held")); check("same-size on those templates (83.2)", 83.2, qv(qm, "words tpl held"))

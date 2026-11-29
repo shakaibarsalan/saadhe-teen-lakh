@@ -53,10 +53,16 @@ def main():
         o = load(sorted(glob.glob(f"results/raw/qlora/*/{pat}")))
         if o:
             runs[name] = o
-    g = load(sorted(glob.glob("results/raw/qlora/*/out_qlora_all_gemma4e2b.jsonl")))
-    if g:
+    # Gemma 4 E2B: the full-epoch run (stl-qlora-g4e2b-full, 278 steps) is the table row; the first run stopped at the
+    # 150-min time budget after 192 of 278 steps (stl-qlora-g4e2b) and is kept as its own row in qlora.md
+    g = load(sorted(glob.glob("results/raw/qlora/stl-qlora-g4e2b-full/out_qlora_all_gemma4e2b.jsonl")))
+    gp = load(sorted(glob.glob("results/raw/qlora/stl-qlora-g4e2b/out_qlora_all_gemma4e2b.jsonl")))
+    if g or gp:
         runs["Gemma 4 E2B"] = load(sorted(glob.glob("results/raw/v1full/*/out_google__gemma-4-E2B-it.jsonl")))
+    if g:
         runs["Gemma 4 E2B + adapter (all three)"] = g
+    if gp:
+        runs["Gemma 4 E2B + adapter (all three, 192 of 278 steps)"] = gp
     ids = sorted(i for i in runs["+ adapter (ur+hi)"] if i in ITEMS)
     js, report = {}, ["# QLoRA: Qwen3-8B + LoRA adapter trained on Urdu and Devanagari items", "",
                       f"{len(ids)} adapter answers. Value accuracy (%) with 95% Wilson interval.", ""]
