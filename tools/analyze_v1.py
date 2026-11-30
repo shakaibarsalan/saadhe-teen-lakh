@@ -195,6 +195,9 @@ def main():
     full_paths = [p for p in full_paths if "__recheck" not in p]
     runs = load(full_paths)
     api = load(sorted(glob.glob("results/raw/api/out_kaggle__*.jsonl")) + sorted(glob.glob("results/raw/v1api/out_*.jsonl")))
+    # Gemini 3.6 Flash with thinking switched off (results/raw/nothink, 1 Dec): same model id, so keep it apart
+    for m, o in load(sorted(glob.glob("results/raw/nothink/out_*.jsonl"))).items():
+        api[m + " (no thinking)"] = o
     complete = {m: o for m, o in runs.items() if len(o) == len(ITEMS)}
     partial = {m: len(o) for m, o in runs.items() if len(o) != len(ITEMS)}
     # A frontier run may miss a handful of subset items when the free API keeps refusing them
@@ -325,6 +328,7 @@ def main():
                 alpha=0.5, mfc="none", ms=4)
         handles.append(Line2D([], [], color=col, marker=mk, ls="-" if ls_w == "-" else "none", ms=4, label=fam))
     pretty = {"kaggle:google/gemini-3.6-flash": "Gemini 3.6 Flash (thinking)", "kaggle:google/gemini-3.5-flash-lite": "Gemini 3.5 Flash-Lite",
+              "kaggle:google/gemini-3.6-flash (no thinking)": "Gemini 3.6 Flash (no thinking)",
               "gemini:gemma-4-31b-it": "Gemma 4 31B", "kaggle:gpt-oss-120b": "gpt-oss-120b (low reasoning)"}
     hx = 18   # hosted models: ticks right of the open models, labels spread so they never overlap
     hs = sorted(frontier, key=lambda m: -res["subset"][m]["words"])
