@@ -44,6 +44,8 @@ META = {
     "Qwen/Qwen3-14B": ("Qwen3 14B (8-bit, MLX; subset only)", "Qwen3", 14.8),
     "enstazao/Qalb-1.0-8B-Instruct": ("Qalb-1.0 8B (Urdu)", "Urdu-tuned", 8.0),
     "large-traversaal/Alif-1.0-8B-Instruct": ("Alif-1.0 8B (Urdu)", "Urdu-tuned", 8.0),
+    "unsloth/Llama-3.1-8B-Instruct": ("Llama-3.1 8B", "Llama-3.1 and Urdu-tuned", 8.0),
+    "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct": ("Nemotron-Mini-Hindi 4B", "Hindi-tuned", 4.2),
 }
 SCALE = {"sau": 100, "hazaar": 1000, "lakh": 100_000, "crore": 10_000_000}
 
@@ -305,36 +307,52 @@ def main():
     os.makedirs("paper/figs", exist_ok=True)
     from matplotlib.lines import Line2D
     from matplotlib.ticker import NullFormatter
-    fam_style = {"Qwen3": ("#1f77b4", "o"), "Qwen3.5": ("#ff7f0e", "s"), "Gemma 4": ("#2ca02c", "^"), "Urdu-tuned": ("#d62728", "D")}
-    fig, ax = plt.subplots(figsize=(4.6, 3.0))
+    # Okabe-Ito colours (colour-blind safe); E2B/E4B at Google's effective sizes; hosted models as labelled ticks
+    fam_style = {"Qwen3": ("#0072B2", "o"), "Qwen3.5": ("#E69F00", "s"), "Gemma 4": ("#009E73", "^"),
+                 "Llama-3.1 and Urdu-tuned": ("#D55E00", "D"), "Hindi-tuned": ("#CC79A7", "v")}
+    grp = lambda m: "Llama-3.1 and Urdu-tuned" if META.get(m, (0, ""))[1] in ("Urdu-tuned", "Llama-3.1 and Urdu-tuned") else META.get(m, (0, ""))[1]
+    plt.rcParams.update({"font.size": 7})
+    fig, ax = plt.subplots(figsize=(3.4, 2.7))
     handles = []
     for fam, (col, mk) in fam_style.items():
-        ms = sorted((META[m][2], m) for m in order if META.get(m, (0, ""))[1] == fam)
+        ms = sorted((META[m][2], m) for m in order if grp(m) == fam)
         if not ms:
             continue
-        xs = [x * (1 + 0.04 * j) if fam == "Urdu-tuned" else x for j, (x, _) in enumerate(ms)]   # Qalb/Alif share 8B
-        ls_w = "-" if fam != "Urdu-tuned" else "none"
-        ax.plot(xs, [res["complete"][m]["words"] for _, m in ms], marker=mk, color=col, ls=ls_w)
+        xs = [x * (1 + 0.05 * j) if fam == "Llama-3.1 and Urdu-tuned" else x for j, (x, _) in enumerate(ms)]   # three 8B models
+        ls_w = "-" if fam in ("Qwen3", "Qwen3.5", "Gemma 4") else "none"
+        ax.plot(xs, [res["complete"][m]["words"] for _, m in ms], marker=mk, color=col, ls=ls_w, ms=4)
         ax.plot(xs, [res["complete"][m]["digits"] for _, m in ms], marker=mk, color=col, ls="--" if ls_w == "-" else "none",
-                alpha=0.5, mfc="none")
-        handles.append(Line2D([], [], color=col, marker=mk, ls="-" if ls_w == "-" else "none", label=fam))
-    pretty = {"kaggle:google/gemini-3.6-flash": "Gemini 3.6 Flash", "kaggle:google/gemini-3.5-flash-lite": "Gemini 3.5 Flash-Lite",
-              "gemini:gemma-4-31b-it": "Gemma 4 31B", "kaggle:gpt-oss-120b": "gpt-oss-120b"}
-    cols = ("#7f7f7f", "#9467bd", "#8c564b", "#17becf", "#bcbd22", "#e377c2")
-    for m, col in zip(sorted(frontier, key=lambda m: -res["subset"][m]["words"]), cols):
-        ax.axhline(res["subset"][m]["words"], color=col, ls=":", lw=1)
-        handles.append(Line2D([], [], color=col, ls=":", label=pretty.get(m, m.split("/")[-1].split(":")[-1]) + " (subset)"))
-    handles += [Line2D([], [], color="k", ls="-", label="word items"), Line2D([], [], color="k", ls="--", alpha=0.5, mfc="none", marker="o", label="digit controls")]
+                alpha=0.5, mfc="none", ms=4)
+        handles.append(Line2D([], [], color=col, marker=mk, ls="-" if ls_w == "-" else "none", ms=4, label=fam))
+    pretty = {"kaggle:google/gemini-3.6-flash": "Gemini 3.6 Flash (thinking)", "kaggle:google/gemini-3.5-flash-lite": "Gemini 3.5 Flash-Lite",
+              "gemini:gemma-4-31b-it": "Gemma 4 31B", "kaggle:gpt-oss-120b": "gpt-oss-120b (low reasoning)"}
+    hx = 18   # hosted models: ticks right of the open models, labels spread so they never overlap
+    hs = sorted(frontier, key=lambda m: -res["subset"][m]["words"])
+    ys, last = [], 1e9
+    for m in hs:
+        y = res["subset"][m]["words"]
+        ys.append(min(y, last - 7))
+        last = ys[-1]
+    for m, ylab in zip(hs, ys):
+        y = res["subset"][m]["words"]
+        ax.plot([hx], [y], marker="_", color="#555555", ms=8, mew=1.5)
+        ax.annotate(pretty.get(m, m.split("/")[-1].split(":")[-1]), (hx, y), xytext=(hx * 1.3, ylab), fontsize=5.5,
+                    va="center", color="#333333", arrowprops=dict(arrowstyle="-", color="#999999", lw=0.5))
+    ax.axvline(15, color="#cccccc", lw=0.6)
+    ax.text(15.8, 3, "hosted\n(subset)", fontsize=5.5, color="#555555")
+    handles += [Line2D([], [], color="k", ls="-", label="word items"), Line2D([], [], color="k", ls="--", alpha=0.5, mfc="none", marker="o", ms=4, label="digit controls")]
     ax.set_xscale("log")
     ax.xaxis.set_minor_formatter(NullFormatter())
+    ax.set_xlim(1.4, 130)
     ax.set_xticks([2, 4, 8, 12])
     ax.set_xticklabels(["2B", "4B", "8B", "12B"])
-    ax.set_xlabel("open model size (parameters, log scale)")
+    ax.set_xlabel("open model size (B parameters, log; Gemma E2B/E4B: effective)")
     ax.set_ylabel("value accuracy (%)")
     ax.set_ylim(0, 102)
     ax.set_yticks(range(0, 101, 20))
     ax.grid(alpha=0.3)
-    ax.legend(handles=handles, fontsize=6, ncol=1, loc="upper left", bbox_to_anchor=(1.02, 1.0), frameon=False)
+    ax.legend(handles=handles, fontsize=5.5, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.2), frameon=False,
+              handlelength=1.6, columnspacing=0.8)
     fig.tight_layout()
     for fp in ("paper/figs/scaling_v1.pdf", "paper-iclr/figs/scaling_v1.pdf"):   # ACL and ICLR versions
         os.makedirs(os.path.dirname(fp), exist_ok=True)   # the release tree has no paper folders

@@ -1,0 +1,84 @@
+{
+ "n_items": 2750,
+ "n_nemo": 0,
+ "by_cat": {
+  "A0_digits": {
+   "n": 250,
+   "own": 100.0,
+   "nemo": NaN,
+   "nemo_unchanged": NaN
+  },
+  "A1_irregular": {
+   "n": 250,
+   "own": 100.0,
+   "nemo": NaN,
+   "nemo_unchanged": NaN
+  },
+  "A2_compose": {
+   "n": 250,
+   "own": 100.0,
+   "nemo": NaN,
+   "nemo_unchanged": NaN
+  },
+  "A3_lakh_crore": {
+   "n": 250,
+   "own": 100.0,
+   "nemo": NaN,
+   "nemo_unchanged": NaN
+  },
+  "A4_frac_scale": {
+   "n": 250,
+   "own": 100.0,
+   "nemo": NaN,
+   "nemo_unchanged": NaN
+  },
+  "A5_sau_over_ten": {
+   "n": 250,
+   "own": 100.0,
+   "nemo": NaN,
+   "nemo_unchanged": NaN
+  },
+  "A6_mixed": {
+   "n": 250,
+   "own": 0.0,
+   "nemo": NaN,
+   "nemo_unchanged": NaN
+  },
+  "T0_digits": {
+   "n": 250,
+   "own": 100.0,
+   "nemo": NaN,
+   "nemo_unchanged": NaN
+  },
+  "T1_plain_clock": {
+   "n": 250,
+   "own": 100.0,
+   "nemo": NaN,
+   "nemo_unchanged": NaN
+  },
+  "T2_frac_clock": {
+   "n": 250,
+   "own": 100.0,
+   "nemo": NaN,
+   "nemo_unchanged": NaN
+  },
+  "T3_minutes": {
+   "n": 250,
+   "own": 100.0,
+   "nemo": NaN,
+   "nemo_unchanged": NaN
+  }
+ },
+ "word": {
+  "own": 88.88888888888889,
+  "nemo": NaN
+ },
+ "core": {
+  "own": 100.0,
+  "nemo": NaN
+ },
+ "digits": {
+  "own": 100.0,
+  "nemo": NaN
+ }
+}
