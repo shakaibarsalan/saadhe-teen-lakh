@@ -106,6 +106,14 @@ def amount_error(it, pred):
                     return "one component dropped"
                 if q.denominator == 1 and 1 <= q <= 99:
                     return "one component misread"
+    # finer split of the remaining errors (round-0 reviewer, W15: "other" was half of the A2/A3 errors);
+    # these rules only see answers that no rule above explains, so the earlier types are unchanged
+    if pv > 0 and math.log10(pv).is_integer() and not math.log10(gold).is_integer():
+        return "round placeholder (power of 10)"
+    if pv > 0 and abs(math.log10(pv) - math.log10(gold)) >= 1:
+        return "wrong magnitude"
+    if pv > 0:
+        return "same magnitude, numerals wrong"
     return "other"
 
 

@@ -1546,42 +1546,55 @@
  "taxonomy_open": {
   "A1_irregular": {
    "numeral misread": 6821,
-   "other": 544,
+   "same magnitude, numerals wrong": 191,
+   "round placeholder (power of 10)": 265,
    "no valid JSON call": 25,
    "missing field": 38,
+   "wrong magnitude": 88,
    "scale slip (x10^k)": 4
   },
   "A2_compose": {
-   "other": 3413,
+   "wrong magnitude": 824,
+   "round placeholder (power of 10)": 517,
+   "same magnitude, numerals wrong": 2069,
    "one component dropped": 493,
    "one component misread": 2416,
    "numeral misread": 443,
    "scale slip (x10^k)": 14,
    "no valid JSON call": 22,
+   "other": 3,
    "missing field": 46
   },
   "A3_lakh_crore": {
    "scale slip (x10^k)": 502,
-   "other": 3974,
+   "same magnitude, numerals wrong": 1611,
+   "wrong magnitude": 1553,
    "numeral misread": 1601,
    "one component misread": 894,
+   "round placeholder (power of 10)": 810,
    "no valid JSON call": 47,
    "one component dropped": 259,
    "missing field": 50
   },
   "A4_frac_scale": {
    "fraction dropped": 2298,
-   "other": 1045,
+   "same magnitude, numerals wrong": 604,
    "fraction misread": 3186,
    "no valid JSON call": 4,
+   "wrong magnitude": 320,
    "scale slip (x10^k)": 118,
+   "round placeholder (power of 10)": 113,
+   "other": 8,
    "missing field": 28
   },
   "A5_sau_over_ten": {
-   "other": 2159,
+   "wrong magnitude": 1188,
    "numeral misread": 3347,
+   "same magnitude, numerals wrong": 695,
+   "round placeholder (power of 10)": 254,
    "scale slip (x10^k)": 682,
    "no valid JSON call": 5,
+   "other": 22,
    "missing field": 37
   },
   "T2_frac_clock": {
@@ -1623,7 +1636,9 @@
    "scale slip (x10^k)": 1892,
    "fraction misread": 1897,
    "no valid JSON call": 33,
-   "other": 528,
+   "same magnitude, numerals wrong": 306,
+   "wrong magnitude": 220,
+   "round placeholder (power of 10)": 2,
    "missing field": 15
   },
   "T1_plain_clock": {
@@ -1639,12 +1654,14 @@
   },
   "A0_digits": {
    "scale slip (x10^k)": 1263,
-   "other": 49,
+   "wrong magnitude": 34,
+   "same magnitude, numerals wrong": 14,
    "one component dropped": 5,
    "missing field": 13,
    "no valid JSON call": 6,
    "fraction misread": 5,
-   "one component misread": 6
+   "one component misread": 6,
+   "round placeholder (power of 10)": 1
   },
   "T0_digits": {
    "AM/PM (12 h)": 360,
@@ -1669,34 +1686,41 @@
   "A1_irregular": {
    "numeral misread": 268,
    "no valid JSON call": 16,
-   "other": 5
+   "same magnitude, numerals wrong": 3,
+   "round placeholder (power of 10)": 1,
+   "wrong magnitude": 1
   },
   "A2_compose": {
    "one component misread": 202,
-   "other": 35,
+   "wrong magnitude": 6,
+   "same magnitude, numerals wrong": 29,
    "one component dropped": 8,
    "no valid JSON call": 8,
    "missing field": 1
   },
   "A3_lakh_crore": {
-   "other": 71,
+   "same magnitude, numerals wrong": 42,
    "one component misread": 121,
+   "wrong magnitude": 28,
    "scale slip (x10^k)": 5,
    "numeral misread": 76,
    "no valid JSON call": 16,
    "missing field": 2,
-   "one component dropped": 2
+   "one component dropped": 2,
+   "round placeholder (power of 10)": 1
   },
   "A4_frac_scale": {
    "fraction misread": 113,
    "fraction dropped": 75,
-   "other": 9,
+   "same magnitude, numerals wrong": 8,
    "scale slip (x10^k)": 8,
-   "no valid JSON call": 9
+   "no valid JSON call": 9,
+   "wrong magnitude": 1
   },
   "A5_sau_over_ten": {
    "numeral misread": 114,
-   "other": 32,
+   "wrong magnitude": 10,
+   "same magnitude, numerals wrong": 22,
    "missing field": 1,
    "no valid JSON call": 5,
    "scale slip (x10^k)": 6

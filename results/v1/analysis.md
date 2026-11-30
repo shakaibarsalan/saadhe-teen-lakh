@@ -60,13 +60,13 @@ Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900
 
 ## 4. Error taxonomy (open models, full v1): share of errors per category
 
-- **A0_digits** (1347 errors): scale slip (x10^k) 94%; other 4%; missing field 1%; no valid JSON call 0%; one component misread 0%; one component dropped 0%; fraction misread 0%
-- **A1_irregular** (7432 errors): numeral misread 92%; other 7%; missing field 1%; no valid JSON call 0%; scale slip (x10^k) 0%
-- **A2_compose** (6847 errors): other 50%; one component misread 35%; one component dropped 7%; numeral misread 6%; missing field 1%; no valid JSON call 0%; scale slip (x10^k) 0%
-- **A3_lakh_crore** (7327 errors): other 54%; numeral misread 22%; one component misread 12%; scale slip (x10^k) 7%; one component dropped 4%; missing field 1%; no valid JSON call 1%
-- **A4_frac_scale** (6679 errors): fraction misread 48%; fraction dropped 34%; other 16%; scale slip (x10^k) 2%; missing field 0%; no valid JSON call 0%
-- **A5_sau_over_ten** (6230 errors): numeral misread 54%; other 35%; scale slip (x10^k) 11%; missing field 1%; no valid JSON call 0%
-- **A6_mixed** (4365 errors): fraction misread 43%; scale slip (x10^k) 43%; other 12%; no valid JSON call 1%; missing field 0%
+- **A0_digits** (1347 errors): scale slip (x10^k) 94%; wrong magnitude 3%; same magnitude, numerals wrong 1%; missing field 1%; no valid JSON call 0%; one component misread 0%; one component dropped 0%; fraction misread 0%; round placeholder (power of 10) 0%
+- **A1_irregular** (7432 errors): numeral misread 92%; round placeholder (power of 10) 4%; same magnitude, numerals wrong 3%; wrong magnitude 1%; missing field 1%; no valid JSON call 0%; scale slip (x10^k) 0%
+- **A2_compose** (6847 errors): one component misread 35%; same magnitude, numerals wrong 30%; wrong magnitude 12%; round placeholder (power of 10) 8%; one component dropped 7%; numeral misread 6%; missing field 1%; no valid JSON call 0%; scale slip (x10^k) 0%; other 0%
+- **A3_lakh_crore** (7327 errors): same magnitude, numerals wrong 22%; numeral misread 22%; wrong magnitude 21%; one component misread 12%; round placeholder (power of 10) 11%; scale slip (x10^k) 7%; one component dropped 4%; missing field 1%; no valid JSON call 1%
+- **A4_frac_scale** (6679 errors): fraction misread 48%; fraction dropped 34%; same magnitude, numerals wrong 9%; wrong magnitude 5%; scale slip (x10^k) 2%; round placeholder (power of 10) 2%; missing field 0%; other 0%; no valid JSON call 0%
+- **A5_sau_over_ten** (6230 errors): numeral misread 54%; wrong magnitude 19%; same magnitude, numerals wrong 11%; scale slip (x10^k) 11%; round placeholder (power of 10) 4%; missing field 1%; other 0%; no valid JSON call 0%
+- **A6_mixed** (4365 errors): fraction misread 43%; scale slip (x10^k) 43%; same magnitude, numerals wrong 7%; wrong magnitude 5%; no valid JSON call 1%; missing field 0%; round placeholder (power of 10) 0%
 - **D0_aaj** (58 errors): kal<->parson confused 48%; missing field 33%; no valid JSON call 19%
 - **D1_deixis_tense** (5534 errors): read as today 53%; kal<->parson confused 24%; tense flipped (past<->future) 19%; other 2%; missing field 1%; ignored the stated today 0%; unparseable date 0%; no valid JSON call 0%
 - **T0_digits** (527 errors): AM/PM (12 h) 68%; hour misread 16%; missing field 9%; hour off by one 6%; minutes wrong 2%; paune hour not decremented 0%; hour off by one + AM/PM 0%
@@ -77,11 +77,11 @@ Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900
 ## 4. Error taxonomy (frontier models, subset): share of errors per category
 
 - **A0_digits** (18 errors): no valid JSON call 67%; scale slip (x10^k) 33%
-- **A1_irregular** (289 errors): numeral misread 93%; no valid JSON call 6%; other 2%
-- **A2_compose** (254 errors): one component misread 80%; other 14%; one component dropped 3%; no valid JSON call 3%; missing field 0%
-- **A3_lakh_crore** (293 errors): one component misread 41%; numeral misread 26%; other 24%; no valid JSON call 5%; scale slip (x10^k) 2%; missing field 1%; one component dropped 1%
-- **A4_frac_scale** (214 errors): fraction misread 53%; fraction dropped 35%; other 4%; no valid JSON call 4%; scale slip (x10^k) 4%
-- **A5_sau_over_ten** (158 errors): numeral misread 72%; other 20%; scale slip (x10^k) 4%; no valid JSON call 3%; missing field 1%
+- **A1_irregular** (289 errors): numeral misread 93%; no valid JSON call 6%; same magnitude, numerals wrong 1%; round placeholder (power of 10) 0%; wrong magnitude 0%
+- **A2_compose** (254 errors): one component misread 80%; same magnitude, numerals wrong 11%; one component dropped 3%; no valid JSON call 3%; wrong magnitude 2%; missing field 0%
+- **A3_lakh_crore** (293 errors): one component misread 41%; numeral misread 26%; same magnitude, numerals wrong 14%; wrong magnitude 10%; no valid JSON call 5%; scale slip (x10^k) 2%; missing field 1%; one component dropped 1%; round placeholder (power of 10) 0%
+- **A4_frac_scale** (214 errors): fraction misread 53%; fraction dropped 35%; no valid JSON call 4%; same magnitude, numerals wrong 4%; scale slip (x10^k) 4%; wrong magnitude 0%
+- **A5_sau_over_ten** (158 errors): numeral misread 72%; same magnitude, numerals wrong 14%; wrong magnitude 6%; scale slip (x10^k) 4%; no valid JSON call 3%; missing field 1%
 - **A6_mixed** (70 errors): fraction misread 73%; no valid JSON call 16%; scale slip (x10^k) 11%
 - **D0_aaj** (27 errors): ignored the stated today 89%; no valid JSON call 7%; missing field 4%
 - **D1_deixis_tense** (95 errors): ignored the stated today 36%; tense flipped (past<->future) 34%; kal<->parson confused 21%; read as today 6%; no valid JSON call 2%; missing field 1%
