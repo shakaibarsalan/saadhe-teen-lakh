@@ -308,4 +308,7 @@ check("Gemini 3.6 Flash no thinking, words (98.8)", 98.8, round(NT["off"]["words
 check("... median output tokens (32)", 32, NT["off"]["median_out_tokens"], 0.5); check("... items (3900)", 3900, NT["off"]["n"], 0.5)
 check("thinking adds about one point (1.1)", 1.1, round(NT["on"]["words"] - NT["off"]["words"], 1), 0.35)
 check("subset table has the no-thinking row (1 = true)", 1, int("kaggle:google/gemini-3.6-flash (no thinking)" in S), 0.5)
+_d1 = X["d1_tense"]
+check("past-tense items answered with a future date, max over models (62)", 62, round(max(v["past"].get("future", 0) for v in _d1.values())), 0.5)
+check("future-tense items answered with a past date <= 4% for nine models (9)", 9, sum(v["future"].get("past", 0) <= 4.05 for v in _d1.values()), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

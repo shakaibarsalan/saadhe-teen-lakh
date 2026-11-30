@@ -149,3 +149,19 @@ Range within each tool: cal 31.3-35.3; rem 38.5-41.9; send 20.9-26.8; tix 8.1-12
 | Qwen3-8B | gemma-4-E2B-it | 282 | 146 | 4.7e-11 |
 | gemma-4-E2B-it | gemma-4-E4B-it | 432 | 87 | 5.5e-56 |
 | gemma-4-E4B-it | gemma-4-12B-it | 658 | 60 | 3.5e-128 |
+
+## 8. D1 (kal/parson) by tense: share of answers per resolved day
+
+| Model | past: right | past: today | past: future | future: right | future: today | future: past |
+|---|---|---|---|---|---|---|
+| Qwen3-1.7B | 13.1 | 59.7 | 10.7 | 18.1 | 51.5 | 26.1 |
+| Qwen3-4B | 6.4 | 44.0 | 49.6 | 44.5 | 34.7 | 0.0 |
+| Qwen3-8B | 27.2 | 13.9 | 44.3 | 47.2 | 19.5 | 1.1 |
+| Qwen3.5-2B | 0.0 | 88.8 | 8.8 | 18.1 | 77.9 | 0.0 |
+| Qwen3.5-4B | 2.4 | 35.7 | 61.6 | 45.3 | 31.5 | 0.3 |
+| Qwen3.5-9B | 32.3 | 21.3 | 37.6 | 56.3 | 19.7 | 0.5 |
+| Qalb-1.0-8B-Instruct | 0.3 | 53.6 | 44.0 | 35.7 | 36.5 | 0.0 |
+| gemma-4-12B-it | 67.5 | 18.9 | 4.3 | 91.2 | 4.3 | 1.3 |
+| gemma-4-E2B-it | 32.3 | 30.7 | 30.7 | 48.5 | 29.3 | 11.7 |
+| gemma-4-E4B-it | 18.4 | 16.3 | 62.1 | 69.3 | 16.5 | 4.0 |
+| Alif-1.0-8B-Instruct | 5.9 | 43.7 | 46.4 | 44.3 | 38.1 | 2.4 |

@@ -238,6 +238,31 @@ for lo, hi in zip(order, order[1:]):
     res["mcnemar"].append({"lower": lo, "higher": hi, "only_higher": n01, "only_lower": n10, "p": p})
     md.append(f"| {NAMES[lo]} | {NAMES[hi]} | {n01} | {n10} | {p:.2g} |")
 
+# 8. D1 by tense: where do the answers go? (reviewer W15: per-model deixis breakdown)
+import datetime as _dt
+res["d1_tense"] = {}
+md += ["", "## 8. D1 (kal/parson) by tense: share of answers per resolved day", "",
+       "| Model | past: right | past: today | past: future | future: right | future: today | future: past |", "|---|---|---|---|---|---|---|"]
+for m in res["models"]:
+    cnt = {"past": collections.Counter(), "future": collections.Counter()}
+    for i, it in ITEMS.items():
+        if not it["category"].startswith("D1"):
+            continue
+        tense = it["meta"]["tense"]
+        s1 = S[m][i]
+        if s1["value_ok"]:
+            cnt[tense]["right"] += 1
+            continue
+        try:
+            d = (_dt.date.fromisoformat(str(s1["pred"])[:10]) - _dt.date.fromisoformat(it["ref_date"])).days
+        except Exception:
+            cnt[tense]["other"] += 1
+            continue
+        cnt[tense]["today" if d == 0 else ("future" if d > 0 else "past")] += 1
+    r = {t: {k: 100.0 * v / sum(c.values()) for k, v in c.items()} for t, c in cnt.items()}
+    res["d1_tense"][m] = r
+    md.append(f"| {NAMES[m]} | {r['past'].get('right', 0):.1f} | {r['past'].get('today', 0):.1f} | {r['past'].get('future', 0):.1f} | "
+              f"{r['future'].get('right', 0):.1f} | {r['future'].get('today', 0):.1f} | {r['future'].get('past', 0):.1f} |")
 Path("results/v1/extra.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 Path("results/v1/extra.json").write_text(json.dumps(res, indent=1) + "\n", encoding="utf-8")
 print("\n".join(md))

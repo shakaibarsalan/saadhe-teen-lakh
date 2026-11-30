@@ -37,3 +37,15 @@ for k, v in sorted(r["roman_by_length"].items(), key=lambda kv: int(kv[0])):
 lines += ["\\bottomrule", "\\end{tabular}"]
 open(os.path.join(out, "extra_roman.tex"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 print("wrote extra_models.tex, extra_roman.tex")
+
+lines = ["\\begin{tabular}{@{}llrrrrrr@{}}", "\\toprule",
+         " & & \\multicolumn{3}{c}{past-tense items} & \\multicolumn{3}{c}{future-tense items}\\\\",
+         "Model & Size & right & today & future & right & today & past\\\\", "\\midrule"]
+for m in models:
+    name, size, _ = META.get(m, (m, "", 99))
+    d = r["d1_tense"][m]
+    lines.append(f"{name} & {size} & {d['past'].get('right', 0):.1f} & {d['past'].get('today', 0):.1f} & {d['past'].get('future', 0):.1f} & "
+                 f"{d['future'].get('right', 0):.1f} & {d['future'].get('today', 0):.1f} & {d['future'].get('past', 0):.1f}\\\\")
+lines += ["\\bottomrule", "\\end{tabular}"]
+open(os.path.join(out, "extra_d1.tex"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
+print("wrote extra_d1.tex")
