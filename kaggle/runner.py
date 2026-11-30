@@ -30,7 +30,7 @@ from transformers import AutoTokenizer, AutoModelForCausalLM
 
 mid, dtype, bs, budget, items_path, OUT = sys.argv[1], sys.argv[2], int(sys.argv[3]), float(sys.argv[4]), sys.argv[5], sys.argv[6]
 skip = set(json.loads(sys.argv[7])) if len(sys.argv) > 7 else set()
-FMT = sys.argv[8] if len(sys.argv) > 8 else "chat"   # "chat" | "alpaca" (Alif) | "think" (thinking on, sampled)
+FMT = sys.argv[8] if len(sys.argv) > 8 else "chat"   # "chat" | "alpaca" (Alif) | "think" (thinking on, sampled) | "llama3" (plain Llama-3 format, as for Qalb: no injected "Today Date")
 MAX_NEW = 3072 if FMT == "think" else 128
 GEN = dict(do_sample=True, temperature=0.6, top_p=0.95, top_k=20) if FMT == "think" else dict(do_sample=False)   # Qwen3 thinking-mode recommendation
 torch.manual_seed(0)
@@ -72,8 +72,8 @@ try:
               "<|start_header_id|>user<|end_header_id|>" + NL2 + "{u}<|eot_id|>"
               "<|start_header_id|>assistant<|end_header_id|>" + NL2)
     eos = [tok.eos_token_id]
-    if not tok.chat_template:
-        print("no chat_template: using Llama-3 format (base is Llama-3.1)", flush=True)
+    if not tok.chat_template or FMT == "llama3":
+        print("using the plain Llama-3 format (base is Llama-3.1)", flush=True)
         eot = tok.convert_tokens_to_ids("<|eot_id|>")
         if isinstance(eot, int) and eot >= 0:
             eos.append(eot)
@@ -85,7 +85,7 @@ try:
     def prompt(it):
         if FMT == "alpaca":
             return (tok.bos_token or "") + ALPACA.format(s=it["system"], u=it["user"])
-        if not tok.chat_template:
+        if not tok.chat_template or FMT == "llama3":
             return LLAMA3.format(s=it["system"], u=it["user"])
         msgs = [{"role": "system", "content": it["system"]}, {"role": "user", "content": it["user"]}]
         try:

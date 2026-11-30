@@ -55,7 +55,8 @@ argument by value (`"1,75,000"` and `175000` both count; strict typing is report
 uv run --with pytest pytest -q                                   # generator and parser tests
 PYTHONPATH=src uv run python -m stl.generate full /tmp/v1.jsonl   # regenerate v1 (fixed seed): same items as
                                                                  # data/v1, which only adds an empty "pending_native" field
-PYTHONPATH=src uv run python -m stl.score data/killtest.jsonl results/raw/v1/out_*.jsonl
+PYTHONPATH=src uv run python -m stl.score data/killtest.jsonl results/raw/v1/out_*.jsonl  # per-model accuracy on the 750-prompt
+                                                                 # diagnostic set; the last line is our week-1 go/no-go rule
 PYTHONPATH=src uv run --with matplotlib python tools/analyze_v1.py      # all v1 tables from raw outputs
 PYTHONPATH=src uv run --with matplotlib python tools/check_iclr_numbers.py  # recompute the numbers quoted in the paper text
 ```
