@@ -293,4 +293,8 @@ _ad = [k for k in HO["acc"] if k not in ("Qwen3-8B", "Gemma 4 E2B")]
 check("73 and 45 with the three-script adapters, min (75)", 75, round(min(HO["acc"][k][str(n)] if str(n) in HO["acc"][k] else HO["acc"][k][n] for k in _three for n in (73, 45))), 0.5)
 check("87 for every adapter, max (13)", 13, round(max(HO["acc"][k].get("87", HO["acc"][k].get(87, 0)) for k in _ad)), 0.5)
 check("items per held-out numeral, min (3)", 3, min(HO["n"].values()), 0.5); check("... max (18)", 18, max(HO["n"].values()), 0.5)
+FE = json.load(open("results/v1/fertility.json", encoding="utf-8"))   # tools/analyze_fertility.py (needs tokenizers; not rerun here)
+check("Qwen3 tokens per Devanagari word (4.67)", 4.67, round(FE["Qwen3"]["hi"], 2), 0.006); check("Qwen3 Roman (2.06)", 2.06, round(FE["Qwen3"]["rom"], 2), 0.006)
+check("Llama-3.1 Devanagari (2.71)", 2.71, round(FE["Llama-3.1 (Alif, Qalb)"]["hi"], 2), 0.006); check("Llama-3.1 Roman (2.03)", 2.03, round(FE["Llama-3.1 (Alif, Qalb)"]["rom"], 2), 0.006)
+check("Gemma 4 range min (1.54)", 1.54, round(min(FE["Gemma 4"].values()), 2), 0.006); check("Gemma 4 range max (1.85)", 1.85, round(max(FE["Gemma 4"].values()), 2), 0.006)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
