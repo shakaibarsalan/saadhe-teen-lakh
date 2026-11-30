@@ -285,4 +285,12 @@ def _tom(o):
     return len(ids), n
 _n, _t = _tom(_q8); check("diagnostic past-tense kal items (39)", 39, _n, 0.5); check("... Qwen3-8B answers tomorrow (26)", 26, _t, 0.5)
 check("... Gemma 4 E4B answers tomorrow (23)", 23, _tom(_e4)[1], 0.5)
+with contextlib.redirect_stdout(io.StringIO()):
+    _rp.run_path("tools/analyze_heldout.py")
+HO = json.load(open("results/v1/heldout.json", encoding="utf-8"))
+_three = ("+ all three", "+ all three, seed 1", "+ all three (Gemma)")
+_ad = [k for k in HO["acc"] if k not in ("Qwen3-8B", "Gemma 4 E2B")]
+check("73 and 45 with the three-script adapters, min (75)", 75, round(min(HO["acc"][k][str(n)] if str(n) in HO["acc"][k] else HO["acc"][k][n] for k in _three for n in (73, 45))), 0.5)
+check("87 for every adapter, max (13)", 13, round(max(HO["acc"][k].get("87", HO["acc"][k].get(87, 0)) for k in _ad)), 0.5)
+check("items per held-out numeral, min (3)", 3, min(HO["n"].values()), 0.5); check("... max (18)", 18, max(HO["n"].values()), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
