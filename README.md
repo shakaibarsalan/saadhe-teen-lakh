@@ -24,6 +24,10 @@ parser re-reads every surface string (the test suite requires both to agree on e
 | `results/raw/` | every model output behind the paper's numbers, one JSON line per item; `qlora/` also has the exact training and evaluation workers of each adapter run (adapter weights are not included) |
 | `results/v1/` | analysis tables (`analysis.md`, `fixes.md`) recomputed from the raw outputs |
 | `validation/` | blind LLM-judge validation of a stratified sample, CLDR reference check |
+| `data/v1/probe/`, `data/v1/paraphrase/`, `data/v1/codemix/` | robustness probes: three rewordings of the system prompt, and code-mixed Roman amounts (*1.75 lakh*, *1 lakh 75 hazaar*, *one lakh seventy five thousand*) |
+| `results/raw/nothink/`, `results/raw/thinkhosted/` | Gemini 3.6 Flash with thinking off; Gemini 3.5 Flash-Lite with thinking on (core items) |
+| `results/raw/itn_nemo/` | NVIDIA NeMo Hindi inverse text normalisation run on the Devanagari items (off-the-shelf baseline) |
+| `tools/analyze_extra.py`, `tools/judge_vs_eval.py`, `tools/analyze_heldout.py`, `tools/analyze_itn.py`, `tools/analyze_nothink.py`, `tools/analyze_fertility.py`, `tools/analyze_probe.py` | further analyses of the paper's appendix (all from the raw outputs) |
 | `kaggle/`, `mac/`, `colab/`, `api/` | the runners used for open and hosted models; `kaggle/qlora_runner.py` trains and evaluates the adapters |
 | `tools/` | analysis, table generation and number checks |
 
