@@ -1,7 +1,7 @@
 # v1 full-benchmark analysis
 
 Complete runs (all 9750 items): 11. Partial (not in tables): none.
-Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900): gemini:gemma-4-31b-it, kaggle:google/gemini-3.5-flash-lite, kaggle:google/gemini-3.6-flash, kaggle:gpt-oss-120b. Scored on the items returned: gemini:gemma-4-31b-it misses 5.
+Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900): gemini:gemma-4-31b-it, kaggle:google/gemini-3.5-flash-lite, kaggle:google/gemini-3.6-flash, kaggle:google/gemini-3.6-flash (no thinking), kaggle:gpt-oss-120b. Scored on the items returned: gemini:gemma-4-31b-it misses 5.
 
 ## 1. Main result, full v1 (9,750 items)
 
@@ -38,6 +38,7 @@ Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900
 | gemini:gemma-4-31b-it | 91.5 | 91.2 | 85.1 | 98.2 | 100.0 | +8.5 |
 | kaggle:google/gemini-3.5-flash-lite | 91.0 | 92.2 | 82.8 | 98.0 | 99.2 | +8.2 |
 | kaggle:google/gemini-3.6-flash | 99.9 | 99.8 | 100.0 | 100.0 | 100.0 | +0.1 |
+| kaggle:google/gemini-3.6-flash (no thinking) | 98.8 | 99.0 | 97.8 | 99.5 | 100.0 | +1.2 |
 | kaggle:gpt-oss-120b | 55.5 | 60.0 | 37.5 | 69.0 | 96.8 | +41.3 |
 
 ## 3. Accuracy by category and script (mean over the complete open-model runs)
@@ -77,12 +78,12 @@ Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900
 ## 4. Error taxonomy (frontier models, subset): share of errors per category
 
 - **A0_digits** (18 errors): no valid JSON call 67%; scale slip (x10^k) 33%
-- **A1_irregular** (289 errors): numeral misread 93%; no valid JSON call 6%; same magnitude, numerals wrong 1%; round placeholder (power of 10) 0%; wrong magnitude 0%
-- **A2_compose** (254 errors): one component misread 80%; same magnitude, numerals wrong 11%; one component dropped 3%; no valid JSON call 3%; wrong magnitude 2%; missing field 0%
-- **A3_lakh_crore** (293 errors): one component misread 41%; numeral misread 26%; same magnitude, numerals wrong 14%; wrong magnitude 10%; no valid JSON call 5%; scale slip (x10^k) 2%; missing field 1%; one component dropped 1%; round placeholder (power of 10) 0%
-- **A4_frac_scale** (214 errors): fraction misread 53%; fraction dropped 35%; no valid JSON call 4%; same magnitude, numerals wrong 4%; scale slip (x10^k) 4%; wrong magnitude 0%
-- **A5_sau_over_ten** (158 errors): numeral misread 72%; same magnitude, numerals wrong 14%; wrong magnitude 6%; scale slip (x10^k) 4%; no valid JSON call 3%; missing field 1%
-- **A6_mixed** (70 errors): fraction misread 73%; no valid JSON call 16%; scale slip (x10^k) 11%
+- **A1_irregular** (297 errors): numeral misread 93%; no valid JSON call 5%; same magnitude, numerals wrong 1%; round placeholder (power of 10) 0%; wrong magnitude 0%
+- **A2_compose** (256 errors): one component misread 80%; same magnitude, numerals wrong 11%; one component dropped 3%; no valid JSON call 3%; wrong magnitude 2%; missing field 0%
+- **A3_lakh_crore** (297 errors): one component misread 41%; numeral misread 26%; same magnitude, numerals wrong 14%; wrong magnitude 9%; no valid JSON call 5%; scale slip (x10^k) 2%; missing field 1%; one component dropped 1%; round placeholder (power of 10) 0%
+- **A4_frac_scale** (221 errors): fraction misread 54%; fraction dropped 34%; no valid JSON call 4%; same magnitude, numerals wrong 4%; scale slip (x10^k) 4%; wrong magnitude 0%
+- **A5_sau_over_ten** (161 errors): numeral misread 72%; same magnitude, numerals wrong 14%; wrong magnitude 6%; scale slip (x10^k) 4%; no valid JSON call 3%; missing field 1%
+- **A6_mixed** (72 errors): fraction misread 74%; no valid JSON call 15%; scale slip (x10^k) 11%
 - **D0_aaj** (27 errors): ignored the stated today 89%; no valid JSON call 7%; missing field 4%
 - **D1_deixis_tense** (95 errors): ignored the stated today 36%; tense flipped (past<->future) 34%; kal<->parson confused 21%; read as today 6%; no valid JSON call 2%; missing field 1%
 - **T0_digits** (6 errors): no valid JSON call 83%; missing field 17%

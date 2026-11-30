@@ -1540,6 +1540,63 @@
     "T3_minutes|rom": 99.0,
     "T3_minutes|hi": 100.0
    }
+  },
+  "kaggle:google/gemini-3.6-flash (no thinking)": {
+   "n": 3900,
+   "valid_json": 100.0,
+   "words": 98.75,
+   "words_ci": [
+    97.94782289854432,
+    99.24104314496174
+   ],
+   "digits": 100.0,
+   "gap": 1.25,
+   "by_script": {
+    "ur": 99.0,
+    "rom": 97.75,
+    "hi": 99.5
+   },
+   "cells": {
+    "A0_digits|ur": 100.0,
+    "A0_digits|rom": 100.0,
+    "A0_digits|hi": 100.0,
+    "A1_irregular|ur": 98.0,
+    "A1_irregular|rom": 94.0,
+    "A1_irregular|hi": 100.0,
+    "A2_compose|ur": 100.0,
+    "A2_compose|rom": 98.0,
+    "A2_compose|hi": 100.0,
+    "A3_lakh_crore|ur": 100.0,
+    "A3_lakh_crore|rom": 97.0,
+    "A3_lakh_crore|hi": 99.0,
+    "A4_frac_scale|ur": 98.0,
+    "A4_frac_scale|rom": 97.0,
+    "A4_frac_scale|hi": 98.0,
+    "A5_sau_over_ten|ur": 100.0,
+    "A5_sau_over_ten|rom": 97.0,
+    "A5_sau_over_ten|hi": 100.0,
+    "A6_mixed|ur": 100.0,
+    "A6_mixed|rom": 99.0,
+    "A6_mixed|hi": 99.0,
+    "D0_aaj|ur": 100.0,
+    "D0_aaj|rom": 100.0,
+    "D0_aaj|hi": 100.0,
+    "D1_deixis_tense|ur": 100.0,
+    "D1_deixis_tense|rom": 100.0,
+    "D1_deixis_tense|hi": 100.0,
+    "T0_digits|ur": 100.0,
+    "T0_digits|rom": 100.0,
+    "T0_digits|hi": 100.0,
+    "T1_plain_clock|ur": 100.0,
+    "T1_plain_clock|rom": 100.0,
+    "T1_plain_clock|hi": 100.0,
+    "T2_frac_clock|ur": 100.0,
+    "T2_frac_clock|rom": 100.0,
+    "T2_frac_clock|hi": 100.0,
+    "T3_minutes|ur": 100.0,
+    "T3_minutes|rom": 100.0,
+    "T3_minutes|hi": 100.0
+   }
   }
  },
  "partial": {},
@@ -1684,14 +1741,14 @@
    "no valid JSON call": 12
   },
   "A1_irregular": {
-   "numeral misread": 268,
+   "numeral misread": 276,
    "no valid JSON call": 16,
    "same magnitude, numerals wrong": 3,
    "round placeholder (power of 10)": 1,
    "wrong magnitude": 1
   },
   "A2_compose": {
-   "one component misread": 202,
+   "one component misread": 204,
    "wrong magnitude": 6,
    "same magnitude, numerals wrong": 29,
    "one component dropped": 8,
@@ -1700,34 +1757,34 @@
   },
   "A3_lakh_crore": {
    "same magnitude, numerals wrong": 42,
-   "one component misread": 121,
+   "one component misread": 122,
    "wrong magnitude": 28,
-   "scale slip (x10^k)": 5,
-   "numeral misread": 76,
+   "scale slip (x10^k)": 7,
+   "numeral misread": 77,
    "no valid JSON call": 16,
    "missing field": 2,
    "one component dropped": 2,
    "round placeholder (power of 10)": 1
   },
   "A4_frac_scale": {
-   "fraction misread": 113,
-   "fraction dropped": 75,
+   "fraction misread": 119,
+   "fraction dropped": 76,
    "same magnitude, numerals wrong": 8,
    "scale slip (x10^k)": 8,
    "no valid JSON call": 9,
    "wrong magnitude": 1
   },
   "A5_sau_over_ten": {
-   "numeral misread": 114,
+   "numeral misread": 116,
    "wrong magnitude": 10,
    "same magnitude, numerals wrong": 22,
    "missing field": 1,
    "no valid JSON call": 5,
-   "scale slip (x10^k)": 6
+   "scale slip (x10^k)": 7
   },
   "A6_mixed": {
    "scale slip (x10^k)": 8,
-   "fraction misread": 51,
+   "fraction misread": 53,
    "no valid JSON call": 11
   },
   "D1_deixis_tense": {
