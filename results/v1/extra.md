@@ -1,6 +1,6 @@
 # Extra analyses (round-0 reviewer)
 
-Complete open-model runs: 11.
+Complete open-model runs: 12.
 
 ## 1. Words: four headline categories vs all ten word categories
 
@@ -17,7 +17,8 @@ Complete open-model runs: 11.
 | gemma-4-E2B-it | 30.1 | 33.1 | 93.4 |
 | gemma-4-E4B-it | 41.6 | 50.3 | 90.3 |
 | Alif-1.0-8B-Instruct | 11.5 | 21.8 | 81.7 |
-| mean | 21.1 | 28.1 | 88.6 |
+| Nemotron-4-Mini-Hindi-4B-Instruct | 22.4 | 31.0 | 86.2 |
+| mean | 21.2 | 28.3 | 88.4 |
 
 ## 2. Answer validity (all 9,750 items)
 
@@ -34,6 +35,7 @@ Complete open-model runs: 11.
 | gemma-4-E2B-it | 99.4 | 99.3 | 0 | 62 |
 | gemma-4-E4B-it | 100.0 | 100.0 | 0 | 0 |
 | Alif-1.0-8B-Instruct | 100.0 | 99.3 | 0 | 1 |
+| Nemotron-4-Mini-Hindi-4B-Instruct | 100.0 | 99.1 | 0 | 1 |
 
 ## 3. Time items (T1-T3): answers exactly 12 hours off
 
@@ -50,6 +52,7 @@ Complete open-model runs: 11.
 | gemma-4-E2B-it | 2250 | 54.0 | 7 | 54.3 |
 | gemma-4-E4B-it | 2250 | 67.1 | 0 | 67.1 |
 | Alif-1.0-8B-Instruct | 2250 | 34.1 | 6 | 34.4 |
+| Nemotron-4-Mini-Hindi-4B-Instruct | 2250 | 30.7 | 58 | 33.2 |
 
 ## 4. Digit controls A0: Indian comma grouping vs plain digits
 
@@ -66,7 +69,8 @@ Complete open-model runs: 11.
 | gemma-4-E2B-it | 74.3 | 100.0 |
 | gemma-4-E4B-it | 61.0 | 100.0 |
 | Alif-1.0-8B-Instruct | 36.4 | 100.0 |
-| mean | 67.6 | 99.6 |
+| Nemotron-4-Mini-Hindi-4B-Instruct | 91.2 | 98.1 |
+| mean | 69.6 | 99.5 |
 
 ## 5. Roman word items: all main spellings vs at least one variant spelling
 
@@ -85,16 +89,17 @@ Items: 445 canonical, 2055 with a variant.
 | gemma-4-E2B-it | 33.0 | 13.8 | 31.6 | 50.6 |
 | gemma-4-E4B-it | 39.1 | 29.7 | 49.7 | 69.8 |
 | Alif-1.0-8B-Instruct | 18.4 | 8.7 | 24.1 | 31.0 |
-| mean | 27.0 | 14.2 | 28.4 | 39.4 |
+| Nemotron-4-Mini-Hindi-4B-Instruct | 31.5 | 20.3 | 14.6 | 56.0 |
+| mean | 27.4 | 14.7 | 27.3 | 40.8 |
 
 Same comparison within the same number of quantity words (4 = four or more), mean over models:
 
 | words | canonical items | variant items | canonical acc | variant acc |
 |---|---|---|---|---|
-| 1 | 271 | 198 | 33.8 | 26.5 |
-| 2 | 120 | 928 | 20.8 | 20.4 |
-| 3 | 29 | 376 | 5.6 | 3.2 |
-| 4 | 25 | 553 | 7.6 | 6.8 |
+| 1 | 271 | 198 | 33.5 | 26.6 |
+| 2 | 120 | 928 | 22.0 | 21.3 |
+| 3 | 29 | 376 | 8.6 | 3.5 |
+| 4 | 25 | 553 | 8.7 | 6.9 |
 
 ## 6. Word-item accuracy by sentence template (mean over models)
 
@@ -102,22 +107,22 @@ Templates: 14.
 
 | template | items | accuracy |
 |---|---|---|
-| cal0 | 279 | 35.3 |
-| cal1 | 225 | 31.8 |
-| cal2 | 246 | 31.3 |
-| rem0 | 729 | 38.5 |
-| rem1 | 771 | 38.9 |
-| rem2 | 750 | 41.9 |
-| send0 | 825 | 21.0 |
-| send1 | 759 | 26.8 |
-| send2 | 759 | 21.8 |
-| send3 | 864 | 22.5 |
-| send4 | 918 | 20.9 |
-| tix0 | 126 | 12.0 |
-| tix1 | 126 | 9.4 |
-| tix2 | 123 | 8.1 |
+| cal0 | 279 | 33.8 |
+| cal1 | 225 | 30.4 |
+| cal2 | 246 | 30.4 |
+| rem0 | 729 | 37.6 |
+| rem1 | 771 | 38.2 |
+| rem2 | 750 | 41.2 |
+| send0 | 825 | 21.9 |
+| send1 | 759 | 28.3 |
+| send2 | 759 | 22.7 |
+| send3 | 864 | 23.4 |
+| send4 | 918 | 21.6 |
+| tix0 | 126 | 14.0 |
+| tix1 | 126 | 10.7 |
+| tix2 | 123 | 9.1 |
 
-Range within each tool: cal 31.3-35.3; rem 38.5-41.9; send 20.9-26.8; tix 8.1-12.0
+Range within each tool: cal 30.4-33.8; rem 37.6-41.2; send 21.6-28.3; tix 9.1-14.0
 
 ## 7. Words (4 categories): Wilson CI vs CI clustered by specification (2,000 bootstrap draws)
 
@@ -134,6 +139,7 @@ Range within each tool: cal 31.3-35.3; rem 38.5-41.9; send 20.9-26.8; tix 8.1-12
 | gemma-4-E2B-it | 30.1 | [28.5, 31.8] | [28.0, 32.1] |
 | gemma-4-E4B-it | 41.6 | [39.9, 43.4] | [39.6, 43.6] |
 | Alif-1.0-8B-Instruct | 11.5 | [10.4, 12.7] | [10.0, 13.1] |
+| Nemotron-4-Mini-Hindi-4B-Instruct | 22.4 | [20.9, 23.9] | [20.6, 24.0] |
 
 ## 7b. Paired exact McNemar tests on the 3,000 Words items, neighbouring models by score
 
@@ -144,7 +150,8 @@ Range within each tool: cal 31.3-35.3; rem 38.5-41.9; send 20.9-26.8; tix 8.1-12
 | Qwen3.5-4B | Qwen3-4B | 119 | 83 | 0.014 |
 | Qwen3-4B | Alif-1.0-8B-Instruct | 170 | 136 | 0.059 |
 | Alif-1.0-8B-Instruct | Qalb-1.0-8B-Instruct | 110 | 101 | 0.58 |
-| Qalb-1.0-8B-Instruct | Qwen3.5-9B | 447 | 110 | 3.8e-49 |
+| Qalb-1.0-8B-Instruct | Nemotron-4-Mini-Hindi-4B-Instruct | 470 | 153 | 2.1e-38 |
+| Nemotron-4-Mini-Hindi-4B-Instruct | Qwen3.5-9B | 407 | 387 | 0.5 |
 | Qwen3.5-9B | Qwen3-8B | 325 | 249 | 0.0017 |
 | Qwen3-8B | gemma-4-E2B-it | 282 | 146 | 4.7e-11 |
 | gemma-4-E2B-it | gemma-4-E4B-it | 432 | 87 | 5.5e-56 |
@@ -165,3 +172,4 @@ Range within each tool: cal 31.3-35.3; rem 38.5-41.9; send 20.9-26.8; tix 8.1-12
 | gemma-4-E2B-it | 32.3 | 30.7 | 30.7 | 48.5 | 29.3 | 11.7 |
 | gemma-4-E4B-it | 18.4 | 16.3 | 62.1 | 69.3 | 16.5 | 4.0 |
 | Alif-1.0-8B-Instruct | 5.9 | 43.7 | 46.4 | 44.3 | 38.1 | 2.4 |
+| Nemotron-4-Mini-Hindi-4B-Instruct | 6.9 | 30.7 | 58.4 | 28.5 | 20.5 | 0.5 |

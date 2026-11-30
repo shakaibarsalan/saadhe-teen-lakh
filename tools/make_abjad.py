@@ -54,6 +54,7 @@ def widen_tables(tex):
         body = m.group(0)
         lab = re.search(r"\\label\{([^}]+)\}", body)
         if lab and lab.group(1) in NARROW_TABLES:
+            body = body.replace("\\begin{tabular}{@{}llr@{}}", "\\begin{tabular}{@{}l>{\\raggedright\\arraybackslash}p{0.63\\columnwidth}r@{}}", 1)
             return body.replace("\\centering\\small\n", "\\centering\\small\\setlength{\\tabcolsep}{3pt}\n", 1)
         return body.replace("\\begin{table}", "\\begin{table*}", 1).replace("\\end{table}", "\\end{table*}")
     return re.sub(r"\\begin\{table\}.*?\\end\{table\}", one, tex, flags=re.S)
@@ -74,7 +75,7 @@ def make_abjad(tex):
     # framing for an Arabic-script workshop
     tex = rep(tex, "none of these benchmarks is built around number words that the agent must convert into a value.\n",
               "none of these benchmarks is built around number words that the agent must convert into a value. Urdu is our focus: the same items in Devanagari Hindi "
-              "act as a parallel control for the script, and Roman Urdu, like Arabizi for Arabic, is how many users actually type.\n")
+              "act as a parallel control for the script, and Roman Urdu, like Arabizi for Arabic, is a common way to type Urdu.\n")
     # anonymous review: no links, future tense
     tex, n = re.subn(r"\n\\todo\{release links\.\}\n", "\n", tex)
     assert n == 1
@@ -133,8 +134,9 @@ def main():
     rc, js = run(["/opt/homebrew/bin/uv", "run", "-q", "--with", "pymupdf", "python", "-c",
                   "import pymupdf,re;d=pymupdf.open('main.pdf')\n"
                   "for i,p in enumerate(d):\n"
-                  "    t=re.sub(r'\\n\\d+\\n','\\n',p.get_text());k=t.find('Limitations\\nItems are synthetic')\n"
-                  "    if k>=0: print('LIM',i+1,len(t[:k].strip()))"], OUT)
+                  "    t=chr(10).join(l for l in p.get_text().split(chr(10)) if not l.strip().isdigit())\n"
+                  "    k=t.find('Limitations'+chr(10)+'Items are synthetic')\n"
+                  "    if k>=0: print('LIM',i+1,len(''.join(l.strip() for l in t[:k].split(chr(10)))))"], OUT)
     m = re.search(r"LIM (\d+) (\d+)", js)
     # the review ruler (gray 8pt sans, 3 digits) must sit in the page margins, not over the text (lineno v5.7 bug)
     rc, rj = run(["/opt/homebrew/bin/uv", "run", "-q", "--with", "pymupdf", "python", "-c",
@@ -150,7 +152,7 @@ def main():
     if nrul == 0 or nbad:
         sys.exit(f"line-number ruler problem: {nrul} numbers, {nbad} inside the text area")
     lim, before = int(m.group(1)), int(m.group(2))
-    content_end = lim if before > 40 else lim - 1   # any real text before Limitations on that page is main content
+    content_end = lim if before > 0 else lim - 1   # ANY text before Limitations on that page is main content (round-1 reviewer caught a 1-line spill)
     print(f"paper-abjad/main.pdf: {pages} pages; main content ends on page {content_end} (limit {PAGE_LIMIT}); Limitations starts on page {lim}")
     if content_end > PAGE_LIMIT:
         sys.exit(f"OVER THE LIMIT: main content ends on page {content_end} > {PAGE_LIMIT}")

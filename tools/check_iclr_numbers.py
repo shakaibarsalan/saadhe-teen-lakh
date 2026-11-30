@@ -311,4 +311,8 @@ check("subset table has the no-thinking row (1 = true)", 1, int("kaggle:google/g
 _d1 = X["d1_tense"]
 check("past-tense items answered with a future date, max over models (62)", 62, round(max(v["past"].get("future", 0) for v in _d1.values())), 0.5)
 check("future-tense items answered with a past date <= 4% for nine models (9)", 9, sum(v["future"].get("past", 0) <= 4.05 for v in _d1.values()), 0.5)
+_ql, _al = "enstazao/Qalb-1.0-8B-Instruct", "large-traversaal/Alif-1.0-8B-Instruct"
+check("Urdu models, grouped A0 min (35.6)", 35.6, round(min(X["a0_format"][m]["grouped"] for m in (_ql, _al)), 1)); check("... max (36.4)", 36.4, round(max(X["a0_format"][m]["grouped"] for m in (_ql, _al)), 1))
+check("Urdu models, plain A0 min (96.3)", 96.3, round(min(X["a0_format"][m]["plain"] for m in (_ql, _al)), 1)); check("... max (100)", 100, round(max(X["a0_format"][m]["plain"] for m in (_ql, _al)), 1))
+check("Gemini 3.6 Flash remaining errors without thinking (1.2)", 1.2, round(100 - NT["off"]["words"], 1)); check("... with thinking (0.1)", 0.1, round(100 - NT["on"]["words"], 1))
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
