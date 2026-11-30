@@ -41,7 +41,7 @@ parser re-reads every surface string (the test suite requires both to agree on e
 | T0 | digits control (*shaam 6:45 baje*) | 18:45 |
 | T1 | X *baje* (*raat nau baje*) | 21:00 |
 | T2 | fraction clock (*shaam paune saat baje*) | 18:45 |
-| T3 | minutes (*teen bajne mein das minute*) | 14:50 |
+| T3 | minutes (*dopahar teen bajne mein das minute*) | 14:50 |
 | D0 | *aaj* control | today |
 | D1 | *kal/parson* by tense | today +-1, +-2 |
 

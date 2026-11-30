@@ -39,7 +39,9 @@ key = lambda m: META.get(m, ("", "", 99))[2]
 head = ("\\begin{tabular}{@{}llrrrrrr@{}}\n\\toprule\nModel & Size & Words & Urdu & Roman & Devanagari & Digits & Gap\\\\\n\\midrule\n")
 full = head + "\n".join(row(m, res["complete"][m], ci=True) for m in sorted(res["complete"], key=key)) + "\n\\bottomrule\n\\end{tabular}\n"
 open(f"{out}/full_v1.tex", "w", encoding="utf-8").write(full)
-sub = head + "\n".join(row(m, res["subset"][m]) for m in sorted(res["subset"], key=key)) + "\n\\bottomrule\n\\end{tabular}\n"
+# subset table: only the models without a full run (the open models are within one point of Table 2 there, so
+# repeating them duplicated Table 2; round-0 reviewer)
+sub = head + "\n".join(row(m, res["subset"][m]) for m in sorted(res["subset"], key=key) if m not in res["complete"]) + "\n\\bottomrule\n\\end{tabular}\n"
 open(f"{out}/subset_v1.tex", "w", encoding="utf-8").write(sub)
 
 # category x script means over complete open models
