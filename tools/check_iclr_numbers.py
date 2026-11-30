@@ -322,4 +322,9 @@ check("NeMo Hindi ITN on A1/A4/T2 (97.7)", 97.7, round(IT["core"]["nemo"], 1)); 
 check("NeMo A6 (0)", 0, round(IT["by_cat"]["A6_mixed"]["nemo"], 1)); check("NeMo T3 (50.0)", 50.0, round(IT["by_cat"]["T3_minutes"]["nemo"], 1))
 check("NeMo digit controls (100)", 100, round(IT["digits"]["nemo"], 1)); check("NeMo items (2750)", 2750, IT["n_nemo"], 0.5)
 check("NeMo rewrites the verb do as 2 (95.8)", 95.8, round(IT["verb_do"]["pct"], 1))
+FLC = NT["flashlite_core"]
+check("Flash-Lite core items (1200)", 1200, FLC["on"]["n"], 0.5)
+check("Flash-Lite core, off (91.0)", 91.0, round(FLC["off"]["words"], 1)); check("... on (98.1)", 98.1, round(FLC["on"]["words"], 1))
+check("Flash-Lite A1 off (87.3)", 87.3, round(FLC["off"]["by_cat"]["A1"], 1)); check("... on (95.0)", 95.0, round(FLC["on"]["by_cat"]["A1"], 1))
+check("Flash-Lite Roman off (82.8)", 82.8, round(FLC["off"]["by_script"]["rom"], 1)); check("... on (98.2)", 98.2, round(FLC["on"]["by_script"]["rom"], 1))
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

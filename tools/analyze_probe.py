@@ -30,7 +30,7 @@ runs = load(sorted(glob.glob("results/raw/stl-probe/out_*.jsonl")))
 pct = lambda v: 100.0 * sum(v) / len(v) if v else float("nan")
 res = {"paraphrase": {}, "codemix": {}}
 for mid, o in runs.items():
-    name = "Qwen3-8B" if "qwen" in mid.lower() and "8b" in mid.lower() else mid
+    name = ("Qwen3-4B" if "4b" in mid.lower() else "Qwen3-8B") if "qwen" in mid.lower() else mid
     acc = {}
     for k in ("p0", "p1", "p2", "p3"):
         ids = [i for i in PROBE if i.endswith("#" + k) and i in o]
