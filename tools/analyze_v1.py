@@ -329,6 +329,7 @@ def main():
     ax.legend(handles=handles, fontsize=6, ncol=1, loc="upper left", bbox_to_anchor=(1.02, 1.0), frameon=False)
     fig.tight_layout()
     for fp in ("paper/figs/scaling_v1.pdf", "paper-iclr/figs/scaling_v1.pdf"):   # ACL and ICLR versions
+        os.makedirs(os.path.dirname(fp), exist_ok=True)   # the release tree has no paper folders
         fig.savefig(fp, bbox_inches="tight")
         print("figure:", fp)
 

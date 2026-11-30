@@ -91,10 +91,10 @@ def make_abjad(tex):
     ai = stm[stm.index("In this work we used"):stm.index("\\section*{Ethics statement}")]
     ai = ai.replace("for the following tasks for which the ICLR 2027 policy requires disclosure:", "for the following tasks:")
     ai = ai.replace("Among the tasks with recommended disclosure, the assistant", "In addition, the assistant")
-    ai = ai.replace("which are released with the benchmark;", "which will be released with the benchmark;")
+    ai = ai.replace("which are released with the benchmark, and", "which will be released with the benchmark, and")
     eth = stm[stm.index("\\section*{Ethics statement}") + len("\\section*{Ethics statement}"):stm.index("\\section*{Reproducibility statement}")]
     repro = stm[stm.index("\\section*{Reproducibility statement}") + len("\\section*{Reproducibility statement}"):]
-    repro = repro.replace(") are released.", ") will be released.")
+    repro = repro.replace("quoted in the text are released.", "quoted in the text will be released.")
     new = ("\\section*{Ethical considerations}\n" + eth.strip() + "\n" + repro.strip() + "\n\n"
            "\\paragraph{Use of AI assistants.}\n" + "\n".join(l for l in ai.strip().split("\n") if not l.lstrip().startswith("%")) + "\n\n")
     tex = tex[:a] + new + tex[b:]

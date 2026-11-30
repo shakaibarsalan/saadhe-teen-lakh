@@ -18,11 +18,13 @@ parser re-reads every surface string (the test suite requires both to agree on e
 | `data/v1/frontier_subset_ids.txt` | 3,900-item subset (300 per category) used for hosted models |
 | `data/killtest.jsonl` | 750-prompt diagnostic set (A1, A4, T2, D1 + digit controls) |
 | `data/v1/fixes/items_fixes.jsonl` | items of the fixes experiment (`#plain`, `#table`, `#itn`) |
+| `data/v1/fewshot/` | the 1,200 items of the few-shot baseline (five worked examples in each prompt) |
+| `data/v1/qlora/` | generated training sets of the LoRA adapters (`train_urhi`, `train_all`, `train_allm`, `train_tplm`) and their stats |
 | `src/stl/` | lexicon, generator, independent parser/normaliser, scorer |
-| `results/raw/` | every model output behind the paper's numbers, one JSON line per item |
+| `results/raw/` | every model output behind the paper's numbers, one JSON line per item; `qlora/` also has the exact training and evaluation workers of each adapter run (adapter weights are not included) |
 | `results/v1/` | analysis tables (`analysis.md`, `fixes.md`) recomputed from the raw outputs |
 | `validation/` | blind LLM-judge validation of a stratified sample, CLDR reference check |
-| `kaggle/`, `mac/`, `colab/`, `api/` | the runners used for open and hosted models |
+| `kaggle/`, `mac/`, `colab/`, `api/` | the runners used for open and hosted models; `kaggle/qlora_runner.py` trains and evaluates the adapters |
 | `tools/` | analysis, table generation and number checks |
 
 ## Categories
@@ -55,6 +57,7 @@ PYTHONPATH=src uv run python -m stl.generate full /tmp/v1.jsonl   # regenerate v
                                                                  # data/v1, which only adds an empty "pending_native" field
 PYTHONPATH=src uv run python -m stl.score data/killtest.jsonl results/raw/v1/out_*.jsonl
 PYTHONPATH=src uv run --with matplotlib python tools/analyze_v1.py      # all v1 tables from raw outputs
+PYTHONPATH=src uv run --with matplotlib python tools/check_iclr_numbers.py  # recompute the numbers quoted in the paper text
 ```
 
 To evaluate your own model, write one line per item, `{"id": ..., "out": "<raw model reply>"}`, to
