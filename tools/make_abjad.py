@@ -79,8 +79,8 @@ def make_abjad(tex):
     # anonymous review: no links, future tense
     tex, n = re.subn(r"\n\\todo\{release links\.\}\n", "\n", tex)
     assert n == 1
-    tex = rep(tex, "The benchmark, the generator and every raw model output are released so that",
-              "The benchmark, the generator and every raw model output will be released so that")
+    tex = rep(tex, "The benchmark, the generator and every raw model output are released so that other normalisers and training on real speech can be tested on the same items.",
+              "We will release the benchmark, the generator and all raw model outputs.")
     tex = rep(tex, "\\newcommand{\\todo}[1]{\\textcolor{red}{[TODO: #1]}}\n", "")
     # figure: one column
     tex = rep(tex, "\\includegraphics[width=0.8\\linewidth]{figs/scaling_v1.pdf}", "\\includegraphics[width=\\columnwidth]{figs/scaling_v1.pdf}")

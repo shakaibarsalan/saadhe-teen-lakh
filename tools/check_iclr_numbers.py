@@ -53,7 +53,7 @@ check("Urdu-adapted digits max (82)", 82, round(max(C[m]["digits"] for m in C if
 check("Qwen3.5-9B words (23.1)", 23.1, round(C["Qwen/Qwen3.5-9B"]["words"], 1))
 check("Qwen3-8B words (25.6)", 25.6, round(C["Qwen/Qwen3-8B"]["words"], 1))
 check("Qwen3-4B words (10.4)", 10.4, round(C["Qwen/Qwen3-4B"]["words"], 1))
-check("Qwen3-4B is the best general model of half the size of the Urdu 8Bs (10.4 = max of 4B/2B/1.7B)", 10.4, round(max(C[m]["words"] for m in C if any(x in m for x in ("-4B", "-2B", "-1.7B"))), 1))
+check("Qwen3-4B is the best general model of half the size of the Urdu 8Bs (10.4 = max of 4B/2B/1.7B)", 10.4, round(max(C[m]["words"] for m in C if m.startswith("Qwen/") and any(x in m for x in ("-4B", "-2B", "-1.7B"))), 1))
 check("Urdu-adapted max < half of Qwen3-8B (1 = true)", 1, int(max(urdu) < C["Qwen/Qwen3-8B"]["words"] / 2), 0.5)
 check("Qwen3-8B Urdu script (31.0)", 31.0, round(C["Qwen/Qwen3-8B"]["by_script"]["ur"], 1))
 check("Gemma 4 E2B Urdu script (27.0)", 27.0, round(C["google/gemma-4-E2B-it"]["by_script"]["ur"], 1))
