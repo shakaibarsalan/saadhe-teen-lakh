@@ -297,4 +297,8 @@ FE = json.load(open("results/v1/fertility.json", encoding="utf-8"))   # tools/an
 check("Qwen3 tokens per Devanagari word (4.67)", 4.67, round(FE["Qwen3"]["hi"], 2), 0.006); check("Qwen3 Roman (2.06)", 2.06, round(FE["Qwen3"]["rom"], 2), 0.006)
 check("Llama-3.1 Devanagari (2.71)", 2.71, round(FE["Llama-3.1 (Alif, Qalb)"]["hi"], 2), 0.006); check("Llama-3.1 Roman (2.03)", 2.03, round(FE["Llama-3.1 (Alif, Qalb)"]["rom"], 2), 0.006)
 check("Gemma 4 range min (1.54)", 1.54, round(min(FE["Gemma 4"].values()), 2), 0.006); check("Gemma 4 range max (1.85)", 1.85, round(max(FE["Gemma 4"].values()), 2), 0.006)
+AT = json.load(open("results/v1/attest_roman.json", encoding="utf-8"))   # tools/attest_roman.py (needs the Aksharantar urd.zip)
+check("lexicon entries (120)", 120, AT["entries"], 0.5); check("... in Aksharantar (102)", 102, AT["entries_in_aksharantar"], 0.5)
+check("Roman forms of covered entries (271)", 271, AT["forms_in_covered"], 0.5); check("... attested (93)", 93, AT["forms_attested"], 0.5)
+check("ek and paanch missing from Aksharantar (1 = true)", 1, int(all(not r["main_attested"] for r in AT["rows"] if r["key"] in (1, 5))), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

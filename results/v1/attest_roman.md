@@ -1,0 +1,97 @@
+# Roman spellings vs Aksharantar (Urdu)
+
+- Lexicon entries: 120; found in Aksharantar (any of our Urdu forms): 102 (90 numerals).
+- Of those, main Roman form attested: 37; at least one Roman form attested: 62.
+- Roman forms of the covered entries: 271; attested: 93.
+
+Unattested forms of covered entries:
+
+- 1: ek
+- 5: paanch, panch
+- 9: nau, naw
+- 11: gyarah, gyara, giyarah, gyaarah
+- 12: barah, bara, baarah, baara
+- 13: tera, tairah
+- 14: chaudah, chauda
+- 16: sola
+- 17: satra, sattrah
+- 18: athara, athaara
+- 19: unees, unnees, unnis, unis
+- 20: bees, bis
+- 21: ikkees, ikees, ikis
+- 22: baees, bais, baais
+- 23: teis
+- 24: chaubees, chobis
+- 25: pachees, pachchees, pachis
+- 26: chhabbees, chabbis
+- 27: sattaees, sataees, sattais
+- 28: athaees, atthaees, athais
+- 29: untees
+- 30: tees, tis
+- 31: iktis, ikattees
+- 33: tentis
+- 34: chauntees
+- 35: paintis
+- 36: chhattees, chattis
+- 38: artees, adtees, arhtees
+- 39: untaalees
+- 41: iktalees
+- 42: bayalees, beyalees, byalees
+- 43: taintalees
+- 44: chauwalees
+- 45: paintalees, pentalees, paintalis
+- 46: chhiyalis
+- 47: saintalees, sentalees
+- 48: artalees
+- 49: unanchas
+- 50: pachaas, pachas
+- 51: ikyawan, ikiawan, ikyavan
+- 52: bavan
+- 53: tirpan, terpan, tripan
+- 57: sattawan, sattavan
+- 58: athavan
+- 59: unsath, unsaath, unsatth
+- 61: iksaath
+- 62: baasath, basath
+- 63: tirsath, tresath, tirsaath
+- 64: chaunsath
+- 67: sadsath
+- 68: arsath
+- 69: unhattar, unhatar
+- 71: ikhattar, ikahattar
+- 72: bahattar, behattar
+- 73: tehattar
+- 74: chohattar
+- 75: pachattar
+- 76: chhihattar, chehattar
+- 77: satattar, sathattar
+- 78: athattar
+- 79: unaasi, unasi, unnasi
+- 81: ikyaasi, ikyasi, ikiasi
+- 82: bayaasi, beyasi
+- 83: tiraasi, tirasi
+- 84: chauraasi, chaurasi, chorasi
+- 85: pachaasi
+- 87: sattaasi, sattasi
+- 88: athaasi
+- 89: nawaasi
+- 90: nawway, nawwe, nawe, navve
+- 91: ikaanway, ikanwe, ikyanwe
+- 92: baanway
+- 94: chauraanway, choranwe
+- 95: pachaanway
+- 96: chhiyaanway, chiyanwe
+- 97: sattaanway, sattanwe
+- 98: athaanway, athanwe
+- 99: ninnanway
+- hazaar: hazar, hajar
+- lakh: lakh, lac, laakh
+- crore: crore, karor, karod, caror
+- saadhe: saadhe, saarhe, saray, sarhe
+- paune: paune, pone, ponay, paunay
+- derh: derh, dedh, dairh
+- dhai: dhai, dhaai, adhai
+- rupay: rupaye
+- baje: baje
+- subah: subah, subha
+- dopahar: dopehar

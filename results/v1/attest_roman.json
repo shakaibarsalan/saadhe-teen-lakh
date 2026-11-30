@@ -1,0 +1,1543 @@
+{
+ "entries": 120,
+ "entries_in_aksharantar": 102,
+ "main_attested": 37,
+ "forms_in_covered": 271,
+ "forms_attested": 93,
+ "entries_with_any_attested": 62,
+ "numerals_in_aksharantar": 90,
+ "rows": [
+  {
+   "key": 1,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "ek",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "ek"
+   ]
+  },
+  {
+   "key": 2,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "do",
+   "main_attested": true,
+   "forms": 1,
+   "attested": 1,
+   "unattested_forms": []
+  },
+  {
+   "key": 3,
+   "kind": "numeral",
+   "in_aksharantar": false,
+   "main": "teen",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "teen",
+    "tin"
+   ]
+  },
+  {
+   "key": 4,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chaar",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 2,
+   "unattested_forms": []
+  },
+  {
+   "key": 5,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "paanch",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "paanch",
+    "panch"
+   ]
+  },
+  {
+   "key": 6,
+   "kind": "numeral",
+   "in_aksharantar": false,
+   "main": "chhe",
+   "main_attested": false,
+   "forms": 5,
+   "attested": 0,
+   "unattested_forms": [
+    "chhe",
+    "chay",
+    "chhay",
+    "che",
+    "chhah"
+   ]
+  },
+  {
+   "key": 7,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "saat",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 2,
+   "unattested_forms": []
+  },
+  {
+   "key": 8,
+   "kind": "numeral",
+   "in_aksharantar": false,
+   "main": "aath",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "aath",
+    "aat",
+    "ath"
+   ]
+  },
+  {
+   "key": 9,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "nau",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 1,
+   "unattested_forms": [
+    "nau",
+    "naw"
+   ]
+  },
+  {
+   "key": 10,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "das",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 2,
+   "unattested_forms": []
+  },
+  {
+   "key": 11,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "gyarah",
+   "main_attested": false,
+   "forms": 4,
+   "attested": 0,
+   "unattested_forms": [
+    "gyarah",
+    "gyara",
+    "giyarah",
+    "gyaarah"
+   ]
+  },
+  {
+   "key": 12,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "barah",
+   "main_attested": false,
+   "forms": 4,
+   "attested": 0,
+   "unattested_forms": [
+    "barah",
+    "bara",
+    "baarah",
+    "baara"
+   ]
+  },
+  {
+   "key": 13,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "terah",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 1,
+   "unattested_forms": [
+    "tera",
+    "tairah"
+   ]
+  },
+  {
+   "key": 14,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chaudah",
+   "main_attested": false,
+   "forms": 4,
+   "attested": 2,
+   "unattested_forms": [
+    "chaudah",
+    "chauda"
+   ]
+  },
+  {
+   "key": 15,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "pandrah",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 2,
+   "unattested_forms": []
+  },
+  {
+   "key": 16,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "solah",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "sola"
+   ]
+  },
+  {
+   "key": 17,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "satrah",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 1,
+   "unattested_forms": [
+    "satra",
+    "sattrah"
+   ]
+  },
+  {
+   "key": 18,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "atharah",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 1,
+   "unattested_forms": [
+    "athara",
+    "athaara"
+   ]
+  },
+  {
+   "key": 19,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "unees",
+   "main_attested": false,
+   "forms": 4,
+   "attested": 0,
+   "unattested_forms": [
+    "unees",
+    "unnees",
+    "unnis",
+    "unis"
+   ]
+  },
+  {
+   "key": 20,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "bees",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "bees",
+    "bis"
+   ]
+  },
+  {
+   "key": 21,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "ikkees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "ikkees",
+    "ikees",
+    "ikis"
+   ]
+  },
+  {
+   "key": 22,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "baees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "baees",
+    "bais",
+    "baais"
+   ]
+  },
+  {
+   "key": 23,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "teyees",
+   "main_attested": true,
+   "forms": 4,
+   "attested": 3,
+   "unattested_forms": [
+    "teis"
+   ]
+  },
+  {
+   "key": 24,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chaubees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 1,
+   "unattested_forms": [
+    "chaubees",
+    "chobis"
+   ]
+  },
+  {
+   "key": 25,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "pachees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "pachees",
+    "pachchees",
+    "pachis"
+   ]
+  },
+  {
+   "key": 26,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chhabbees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 1,
+   "unattested_forms": [
+    "chhabbees",
+    "chabbis"
+   ]
+  },
+  {
+   "key": 27,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "sattaees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "sattaees",
+    "sataees",
+    "sattais"
+   ]
+  },
+  {
+   "key": 28,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "athaees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "athaees",
+    "atthaees",
+    "athais"
+   ]
+  },
+  {
+   "key": 29,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "untees",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "untees"
+   ]
+  },
+  {
+   "key": 30,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "tees",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "tees",
+    "tis"
+   ]
+  },
+  {
+   "key": 31,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "iktees",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 1,
+   "unattested_forms": [
+    "iktis",
+    "ikattees"
+   ]
+  },
+  {
+   "key": 32,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "battees",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 3,
+   "unattested_forms": []
+  },
+  {
+   "key": 33,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "tentees",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "tentis"
+   ]
+  },
+  {
+   "key": 34,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chauntees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "chauntees"
+   ]
+  },
+  {
+   "key": 35,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "paintees",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "paintis"
+   ]
+  },
+  {
+   "key": 36,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chhattees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 1,
+   "unattested_forms": [
+    "chhattees",
+    "chattis"
+   ]
+  },
+  {
+   "key": 37,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "saintees",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 3,
+   "unattested_forms": []
+  },
+  {
+   "key": 38,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "artees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "artees",
+    "adtees",
+    "arhtees"
+   ]
+  },
+  {
+   "key": 39,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "untalees",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "untaalees"
+   ]
+  },
+  {
+   "key": 40,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chaalees",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 3,
+   "unattested_forms": []
+  },
+  {
+   "key": 41,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "iktalees",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "iktalees"
+   ]
+  },
+  {
+   "key": 42,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "bayalees",
+   "main_attested": false,
+   "forms": 4,
+   "attested": 1,
+   "unattested_forms": [
+    "bayalees",
+    "beyalees",
+    "byalees"
+   ]
+  },
+  {
+   "key": 43,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "tentalees",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "taintalees"
+   ]
+  },
+  {
+   "key": 44,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chawalees",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "chauwalees"
+   ]
+  },
+  {
+   "key": 45,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "paintalees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "paintalees",
+    "pentalees",
+    "paintalis"
+   ]
+  },
+  {
+   "key": 46,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chhiyalees",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "chhiyalis"
+   ]
+  },
+  {
+   "key": 47,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "saintalees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 1,
+   "unattested_forms": [
+    "saintalees",
+    "sentalees"
+   ]
+  },
+  {
+   "key": 48,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "artalees",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "artalees"
+   ]
+  },
+  {
+   "key": 49,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "unchaas",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "unanchas"
+   ]
+  },
+  {
+   "key": 50,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "pachaas",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "pachaas",
+    "pachas"
+   ]
+  },
+  {
+   "key": 51,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "ikyawan",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "ikyawan",
+    "ikiawan",
+    "ikyavan"
+   ]
+  },
+  {
+   "key": 52,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "bawan",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "bavan"
+   ]
+  },
+  {
+   "key": 53,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "tirpan",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "tirpan",
+    "terpan",
+    "tripan"
+   ]
+  },
+  {
+   "key": 54,
+   "kind": "numeral",
+   "in_aksharantar": false,
+   "main": "chauwan",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "chauwan",
+    "chawan",
+    "chovan"
+   ]
+  },
+  {
+   "key": 55,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "pachpan",
+   "main_attested": true,
+   "forms": 1,
+   "attested": 1,
+   "unattested_forms": []
+  },
+  {
+   "key": 56,
+   "kind": "numeral",
+   "in_aksharantar": false,
+   "main": "chhappan",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "chhappan",
+    "chappan"
+   ]
+  },
+  {
+   "key": 57,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "sattawan",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 1,
+   "unattested_forms": [
+    "sattawan",
+    "sattavan"
+   ]
+  },
+  {
+   "key": 58,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "athawan",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "athavan"
+   ]
+  },
+  {
+   "key": 59,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "unsath",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "unsath",
+    "unsaath",
+    "unsatth"
+   ]
+  },
+  {
+   "key": 60,
+   "kind": "numeral",
+   "in_aksharantar": false,
+   "main": "saath",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "saath",
+    "sath"
+   ]
+  },
+  {
+   "key": 61,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "iksath",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "iksaath"
+   ]
+  },
+  {
+   "key": 62,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "baasath",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "baasath",
+    "basath"
+   ]
+  },
+  {
+   "key": 63,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "tirsath",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "tirsath",
+    "tresath",
+    "tirsaath"
+   ]
+  },
+  {
+   "key": 64,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chaunsath",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "chaunsath"
+   ]
+  },
+  {
+   "key": 65,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "painsath",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 2,
+   "unattested_forms": []
+  },
+  {
+   "key": 66,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chhiyasath",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 2,
+   "unattested_forms": []
+  },
+  {
+   "key": 67,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "sarsath",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "sadsath"
+   ]
+  },
+  {
+   "key": 68,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "arsath",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "arsath"
+   ]
+  },
+  {
+   "key": 69,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "unhattar",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "unhattar",
+    "unhatar"
+   ]
+  },
+  {
+   "key": 70,
+   "kind": "numeral",
+   "in_aksharantar": false,
+   "main": "sattar",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "sattar",
+    "satar"
+   ]
+  },
+  {
+   "key": 71,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "ikhattar",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "ikhattar",
+    "ikahattar"
+   ]
+  },
+  {
+   "key": 72,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "bahattar",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "bahattar",
+    "behattar"
+   ]
+  },
+  {
+   "key": 73,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "tihattar",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "tehattar"
+   ]
+  },
+  {
+   "key": 74,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chauhattar",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "chohattar"
+   ]
+  },
+  {
+   "key": 75,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "pachhattar",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "pachattar"
+   ]
+  },
+  {
+   "key": 76,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chhihattar",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "chhihattar",
+    "chehattar"
+   ]
+  },
+  {
+   "key": 77,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "satattar",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "satattar",
+    "sathattar"
+   ]
+  },
+  {
+   "key": 78,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "athattar",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "athattar"
+   ]
+  },
+  {
+   "key": 79,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "unaasi",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "unaasi",
+    "unasi",
+    "unnasi"
+   ]
+  },
+  {
+   "key": 80,
+   "kind": "numeral",
+   "in_aksharantar": false,
+   "main": "assi",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "assi",
+    "assee",
+    "asi"
+   ]
+  },
+  {
+   "key": 81,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "ikyaasi",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "ikyaasi",
+    "ikyasi",
+    "ikiasi"
+   ]
+  },
+  {
+   "key": 82,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "bayaasi",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 1,
+   "unattested_forms": [
+    "bayaasi",
+    "beyasi"
+   ]
+  },
+  {
+   "key": 83,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "tiraasi",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "tiraasi",
+    "tirasi"
+   ]
+  },
+  {
+   "key": 84,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chauraasi",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "chauraasi",
+    "chaurasi",
+    "chorasi"
+   ]
+  },
+  {
+   "key": 85,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "pachaasi",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "pachaasi"
+   ]
+  },
+  {
+   "key": 86,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chhiyaasi",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 2,
+   "unattested_forms": []
+  },
+  {
+   "key": 87,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "sattaasi",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "sattaasi",
+    "sattasi"
+   ]
+  },
+  {
+   "key": 88,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "athaasi",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "athaasi"
+   ]
+  },
+  {
+   "key": 89,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "nawaasi",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "nawaasi"
+   ]
+  },
+  {
+   "key": 90,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "nawway",
+   "main_attested": false,
+   "forms": 4,
+   "attested": 0,
+   "unattested_forms": [
+    "nawway",
+    "nawwe",
+    "nawe",
+    "navve"
+   ]
+  },
+  {
+   "key": 91,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "ikaanway",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "ikaanway",
+    "ikanwe",
+    "ikyanwe"
+   ]
+  },
+  {
+   "key": 92,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "baanway",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "baanway"
+   ]
+  },
+  {
+   "key": 93,
+   "kind": "numeral",
+   "in_aksharantar": false,
+   "main": "tiraanway",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "tiraanway",
+    "tiranwe"
+   ]
+  },
+  {
+   "key": 94,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chauraanway",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "chauraanway",
+    "choranwe"
+   ]
+  },
+  {
+   "key": 95,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "pachaanway",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "pachaanway"
+   ]
+  },
+  {
+   "key": 96,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "chhiyaanway",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "chhiyaanway",
+    "chiyanwe"
+   ]
+  },
+  {
+   "key": 97,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "sattaanway",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "sattaanway",
+    "sattanwe"
+   ]
+  },
+  {
+   "key": 98,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "athaanway",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "athaanway",
+    "athanwe"
+   ]
+  },
+  {
+   "key": 99,
+   "kind": "numeral",
+   "in_aksharantar": true,
+   "main": "ninaanway",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "ninnanway"
+   ]
+  },
+  {
+   "key": "sau",
+   "kind": "word",
+   "in_aksharantar": false,
+   "main": "sau",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "sau",
+    "so",
+    "sou"
+   ]
+  },
+  {
+   "key": "hazaar",
+   "kind": "word",
+   "in_aksharantar": true,
+   "main": "hazaar",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 1,
+   "unattested_forms": [
+    "hazar",
+    "hajar"
+   ]
+  },
+  {
+   "key": "lakh",
+   "kind": "word",
+   "in_aksharantar": true,
+   "main": "lakh",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "lakh",
+    "lac",
+    "laakh"
+   ]
+  },
+  {
+   "key": "crore",
+   "kind": "word",
+   "in_aksharantar": true,
+   "main": "crore",
+   "main_attested": false,
+   "forms": 4,
+   "attested": 0,
+   "unattested_forms": [
+    "crore",
+    "karor",
+    "karod",
+    "caror"
+   ]
+  },
+  {
+   "key": "sawa",
+   "kind": "word",
+   "in_aksharantar": false,
+   "main": "sawa",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "sawa",
+    "sava",
+    "swa"
+   ]
+  },
+  {
+   "key": "saadhe",
+   "kind": "word",
+   "in_aksharantar": true,
+   "main": "saadhe",
+   "main_attested": false,
+   "forms": 5,
+   "attested": 1,
+   "unattested_forms": [
+    "saadhe",
+    "saarhe",
+    "saray",
+    "sarhe"
+   ]
+  },
+  {
+   "key": "paune",
+   "kind": "word",
+   "in_aksharantar": true,
+   "main": "paune",
+   "main_attested": false,
+   "forms": 4,
+   "attested": 0,
+   "unattested_forms": [
+    "paune",
+    "pone",
+    "ponay",
+    "paunay"
+   ]
+  },
+  {
+   "key": "derh",
+   "kind": "word",
+   "in_aksharantar": true,
+   "main": "derh",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "derh",
+    "dedh",
+    "dairh"
+   ]
+  },
+  {
+   "key": "dhai",
+   "kind": "word",
+   "in_aksharantar": true,
+   "main": "dhai",
+   "main_attested": false,
+   "forms": 4,
+   "attested": 1,
+   "unattested_forms": [
+    "dhai",
+    "dhaai",
+    "adhai"
+   ]
+  },
+  {
+   "key": "rupay",
+   "kind": "word",
+   "in_aksharantar": true,
+   "main": "rupay",
+   "main_attested": true,
+   "forms": 3,
+   "attested": 2,
+   "unattested_forms": [
+    "rupaye"
+   ]
+  },
+  {
+   "key": "baje",
+   "kind": "word",
+   "in_aksharantar": true,
+   "main": "baje",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "baje"
+   ]
+  },
+  {
+   "key": "bajkar",
+   "kind": "word",
+   "in_aksharantar": false,
+   "main": "baj kar",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "baj kar",
+    "bajkar",
+    "baj ke"
+   ]
+  },
+  {
+   "key": "bajne_mein",
+   "kind": "word",
+   "in_aksharantar": false,
+   "main": "bajne mein",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "bajne mein",
+    "bajne main",
+    "bajne me"
+   ]
+  },
+  {
+   "key": "minute",
+   "kind": "word",
+   "in_aksharantar": false,
+   "main": "minute",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "minute",
+    "mint"
+   ]
+  },
+  {
+   "key": "subah",
+   "kind": "word",
+   "in_aksharantar": true,
+   "main": "subah",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "subah",
+    "subha"
+   ]
+  },
+  {
+   "key": "dopahar",
+   "kind": "word",
+   "in_aksharantar": true,
+   "main": "dopahar",
+   "main_attested": true,
+   "forms": 2,
+   "attested": 1,
+   "unattested_forms": [
+    "dopehar"
+   ]
+  },
+  {
+   "key": "shaam",
+   "kind": "word",
+   "in_aksharantar": false,
+   "main": "shaam",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "shaam",
+    "sham"
+   ]
+  },
+  {
+   "key": "raat",
+   "kind": "word",
+   "in_aksharantar": false,
+   "main": "raat",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "raat",
+    "rat"
+   ]
+  },
+  {
+   "key": "aaj",
+   "kind": "word",
+   "in_aksharantar": false,
+   "main": "aaj",
+   "main_attested": false,
+   "forms": 2,
+   "attested": 0,
+   "unattested_forms": [
+    "aaj",
+    "aj"
+   ]
+  },
+  {
+   "key": "kal",
+   "kind": "word",
+   "in_aksharantar": true,
+   "main": "kal",
+   "main_attested": true,
+   "forms": 1,
+   "attested": 1,
+   "unattested_forms": []
+  },
+  {
+   "key": "parson",
+   "kind": "word",
+   "in_aksharantar": false,
+   "main": "parson",
+   "main_attested": false,
+   "forms": 3,
+   "attested": 0,
+   "unattested_forms": [
+    "parson",
+    "parsoon",
+    "parso"
+   ]
+  }
+ ]
+}
