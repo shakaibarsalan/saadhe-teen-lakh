@@ -105,9 +105,11 @@ def main():
     cols = ["words ur", "words hi", "words rom", "digits", "A1 seen", "A1 held"]
     # Table 9 keeps the main adapters, the size-matched control and the other model family; the seed and
     # held-out-template controls are reported in the text (results/v1/qlora.md has every row)
-    table_rows = ("Qwen3-8B", "+ adapter (ur+hi)", "+ adapter (all three)", "+ adapter (all three, same size)",
+    table_rows = ("Qwen3-8B", "+ adapter (ur+hi)", "+ adapter (all three)", "+ adapter (all three, seed 1)",
+                  "+ adapter (all three, same size)", "+ adapter (all three, same size, 4 templates held out)",
                   "Gemma 4 E2B", "Gemma 4 E2B + adapter (all three)")
-    label = {"Gemma 4 E2B + adapter (all three)": "+ adapter (all three)"}
+    label = {"Gemma 4 E2B + adapter (all three)": "+ adapter (all three)",
+             "+ adapter (all three, same size, 4 templates held out)": "+ adapter (same size, 4 templates held out)"}
     rows = []
     for name in table_rows:
         if name not in js:
