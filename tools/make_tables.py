@@ -29,9 +29,14 @@ META = {
 }
 
 
+# 95% intervals clustered by specification (tools/analyze_extra.py), wider than Wilson; round-0/1 reviewers asked for them
+_extra = json.load(open("results/v1/extra.json", encoding="utf-8")) if os.path.exists("results/v1/extra.json") else {"ci": {}}
+
+
 def row(m, r, ci=False):
     name, size, _ = META.get(m, (m, "", 99))
-    w = f"{r['words']:.1f}" + (f" {{\\scriptsize[{r['words_ci'][0]:.1f}, {r['words_ci'][1]:.1f}]}}" if ci else "")
+    lo, hi = _extra["ci"][m]["cluster"] if m in _extra.get("ci", {}) else r["words_ci"]
+    w = f"{r['words']:.1f}" + (f" {{\\scriptsize[{lo:.1f}, {hi:.1f}]}}" if ci else "")
     b = r["by_script"]
     return f"{name} & {size} & {w} & {b['ur']:.1f} & {b['rom']:.1f} & {b['hi']:.1f} & {r['digits']:.1f} & {r['gap']:+.1f}\\\\"
 
