@@ -231,4 +231,57 @@ check("about one in eleven (9.1% vs 8.5-9.0)", 1, int(8.4 <= 100 / 11 <= 9.2 and
 check("these two are the best no-thinking hosted subset models (1 = true)", 1, int(sorted([g31["words"], fl["words"], go["words"]])[-2:] == sorted([g31["words"], fl["words"]])), 0.5)
 check("held-out Qwen range min, five adapters (23.3)", 23.3, round(min(d["A1 held"]["acc"] for d in (qa, q3, qm, qs1, qt)), 1)); check("held-out Qwen range max (55.6)", 55.6, round(max(d["A1 held"]["acc"] for d in (qa, q3, qm, qs1, qt)), 1))
 check("words-digits gap range on the full benchmark min (37)", 37, round(min(v["digits"] - v["words"] for v in C.values())), 0.5); check("... max (89)", 89, round(max(v["digits"] - v["words"] for v in C.values())), 0.5)
+# round-0 reviewer fixes (1 Dec): judge vs evaluated Flash-Lite, all ten word categories, A0 format, Roman spelling,
+# validity, 12-hour slips, templates, clustered CIs, McNemar, diagnostic denominators, month-crossing dates
+import runpy as _rp
+with contextlib.redirect_stdout(io.StringIO()):
+    _rp.run_path("tools/analyze_extra.py"); _rp.run_path("tools/judge_vs_eval.py")
+X = json.load(open("results/v1/extra.json", encoding="utf-8")); JV = json.load(open("results/v1/judge_vs_eval.json", encoding="utf-8"))
+check("judge vs eval: shared word items (162)", 162, JV["shared_word_items"]["n"], 0.5)
+check("... judge right (160)", 160, JV["shared_word_items"]["judge_ok"], 0.5); check("... evaluated right (146)", 146, JV["shared_word_items"]["eval_ok"], 0.5)
+check("judge median output tokens (562)", 562, JV["tokens"]["judge_median_out_tokens"], 0.5)
+check("all ten word categories, mean over open models (28.1)", 28.1, round(X["all_word_mean"]["words10"], 1))
+check("four core categories, mean over open models (21.1)", 21.1, round(X["all_word_mean"]["words4"], 1))
+_w10 = {m: X["all_word"][m]["words10"] for m in X["models"]}
+check("ten-category order of Qwen3-8B / Qwen3.5-9B / E2B differs from the four-category order (1 = true)", 1,
+      int(sorted(["Qwen/Qwen3-8B", "Qwen/Qwen3.5-9B", "google/gemma-4-E2B-it"], key=_w10.get) != sorted(["Qwen/Qwen3-8B", "Qwen/Qwen3.5-9B", "google/gemma-4-E2B-it"], key=lambda m: X["all_word"][m]["words4"])), 0.5)
+_mc = {(d["lower"], d["higher"]): d["p"] for d in X["mcnemar"]}
+check("McNemar Qwen3.5-9B vs Qwen3-8B, p (0.002)", 0.002, round(_mc[("Qwen/Qwen3.5-9B", "Qwen/Qwen3-8B")], 3), 0.0006)
+check("A0 grouped, mean over models (67.6)", 67.6, round(X["a0_format_mean"]["grouped"], 1)); check("A0 plain (99.6)", 99.6, round(X["a0_format_mean"]["plain"], 1))
+_gaps = [v["canonical"] - v["variant"] for v in X["roman_by_length"].values()]
+check("Roman main-vs-variant gap within length, min (0.4)", 0.4, round(min(_gaps), 1)); check("... max (7.3)", 7.3, round(max(_gaps), 1))
+check("Roman raw main spellings (27.0)", 27.0, round(X["roman_spelling_mean"]["canonical"], 1)); check("Roman raw variant (14.2)", 14.2, round(X["roman_spelling_mean"]["variant"], 1))
+check("most replies without a tool call (67, Qalb)", 67, max(v["no_json"] for v in X["validity"].values()), 0.5)
+check("most right-value-wrong-tool replies (10)", 10, max(v["value_ok_tool_wrong"] for v in X["validity"].values()), 0.5)
+check("most 12-hour slips per model (25)", 25, max(v["off12"] for v in X["twelve_hour"].values()), 0.5)
+check("largest lenient-time change (1.1)", 1.1, round(max(v["lenient"] - v["right"] for v in X["twelve_hour"].values()), 1))
+check("template spread within a tool, max (5.9)", 5.9, round(max(b - a for a, b in X["template_spread"].values()), 1))
+_ratio = sum((c["cluster"][1] - c["cluster"][0]) / (c["wilson"][1] - c["wilson"][0]) for c in X["ci"].values()) / len(X["ci"])
+check("clustered CI about a third wider (1 = ratio in 1.25-1.40)", 1, int(1.25 <= _ratio <= 1.40), 0.5)
+_items = [json.loads(l) for l in _gz.open("data/v1/items.jsonl.gz", "rt", encoding="utf-8")]
+_d1 = [x for x in _items if x["category"].startswith("D1")]
+check("D1 items moving to another month (33)", 33, sum(x["gold"]["arguments"]["date"][:7] != x["ref_date"][:7] for x in _d1), 0.5)
+check("... to another year (0)", 0, sum(x["gold"]["arguments"]["date"][:4] != x["ref_date"][:4] for x in _d1), 0.5)
+check("first and last 'today' (2026-01-01 .. 2027-12-01; 1 = true)", 1, int(min(x["ref_date"] for x in _items) == "2026-01-01" and max(x["ref_date"] for x in _items) == "2027-12-01"), 0.5)
+_kt = {json.loads(l)["id"]: json.loads(l) for l in open("data/killtest.jsonl", encoding="utf-8")}
+_g12 = {}
+for _f in ("results/raw/v2/out_google__gemma-4-12B-it.jsonl", "results/raw/v4/out_google__gemma-4-12B-it.jsonl"):
+    for l in open(_f, encoding="utf-8"):
+        _g12[json.loads(l)["id"]] = 1
+_g12w = [i for i in _g12 if i in _kt and _kt[i]["category"] in ("A1_irregular", "A4_frac_scale", "T2_frac_clock", "D1_deixis_tense")]
+check("diagnostic Gemma 12B word prompts (594)", 594, len(_g12w), 0.5); check("... Roman (194)", 194, sum(_kt[i]["script"] == "rom" for i in _g12w), 0.5)
+import datetime as _dt
+_q8 = {json.loads(l)["id"]: json.loads(l)["out"] for l in open("results/raw/v1/out_Qwen__Qwen3-8B.jsonl", encoding="utf-8")}
+_e4 = {json.loads(l)["id"]: json.loads(l)["out"] for l in open("results/raw/v2/out_google__gemma-4-E4B-it.jsonl", encoding="utf-8")}
+def _tom(o):
+    ids = [i for i in o if i in _kt and _kt[i]["category"].startswith("D1") and _kt[i]["meta"].get("tense") == "past" and _kt[i]["meta"].get("day") == "kal"]
+    n = 0
+    for i in ids:
+        try:
+            n += (_dt.date.fromisoformat(str(_so(_kt[i], o[i])["pred"])[:10]) - _dt.date.fromisoformat(_kt[i]["ref_date"])).days == 1
+        except Exception:
+            pass
+    return len(ids), n
+_n, _t = _tom(_q8); check("diagnostic past-tense kal items (39)", 39, _n, 0.5); check("... Qwen3-8B answers tomorrow (26)", 26, _t, 0.5)
+check("... Gemma 4 E4B answers tomorrow (23)", 23, _tom(_e4)[1], 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

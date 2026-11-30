@@ -1,0 +1,87 @@
+{
+ "n_judged": 507,
+ "judge_ok": 503,
+ "n_both": 213,
+ "on_shared_items": {
+  "judge_ok": 211,
+  "eval_ok": 197
+ },
+ "shared_word_items": {
+  "n": 162,
+  "judge_ok": 160,
+  "eval_ok": 146,
+  "eval_only_wrong": 15,
+  "judge_only_wrong": 1
+ },
+ "by_cat": {
+  "A0": {
+   "n": 18,
+   "judge": 100.0,
+   "eval": 100.0
+  },
+  "A1": {
+   "n": 19,
+   "judge": 100.0,
+   "eval": 89.5
+  },
+  "A2": {
+   "n": 20,
+   "judge": 95.0,
+   "eval": 80.0
+  },
+  "A3": {
+   "n": 16,
+   "judge": 100.0,
+   "eval": 62.5
+  },
+  "A4": {
+   "n": 15,
+   "judge": 100.0,
+   "eval": 86.7
+  },
+  "A5": {
+   "n": 15,
+   "judge": 93.3,
+   "eval": 100.0
+  },
+  "A6": {
+   "n": 14,
+   "judge": 100.0,
+   "eval": 100.0
+  },
+  "D0": {
+   "n": 17,
+   "judge": 100.0,
+   "eval": 100.0
+  },
+  "D1": {
+   "n": 14,
+   "judge": 100.0,
+   "eval": 100.0
+  },
+  "T0": {
+   "n": 16,
+   "judge": 100.0,
+   "eval": 100.0
+  },
+  "T1": {
+   "n": 15,
+   "judge": 100.0,
+   "eval": 100.0
+  },
+  "T2": {
+   "n": 17,
+   "judge": 100.0,
+   "eval": 88.2
+  },
+  "T3": {
+   "n": 17,
+   "judge": 100.0,
+   "eval": 100.0
+  }
+ },
+ "tokens": {
+  "judge_median_out_tokens": 562,
+  "eval_median_out_tokens": 32
+ }
+}

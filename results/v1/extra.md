@@ -1,0 +1,151 @@
+# Extra analyses (round-0 reviewer)
+
+Complete open-model runs: 11.
+
+## 1. Words: four headline categories vs all ten word categories
+
+| Model | Words (A1, A4, T2, D1) | All 10 word categories | Digits (A0, T0) |
+|---|---|---|---|
+| Qwen3-1.7B | 4.3 | 9.9 | 82.7 |
+| Qwen3-4B | 10.4 | 17.9 | 83.5 |
+| Qwen3-8B | 25.6 | 30.5 | 92.3 |
+| Qwen3.5-2B | 3.0 | 10.2 | 92.3 |
+| Qwen3.5-4B | 9.2 | 20.2 | 88.3 |
+| Qwen3.5-9B | 23.1 | 33.7 | 93.6 |
+| Qalb-1.0-8B-Instruct | 11.8 | 18.1 | 78.7 |
+| gemma-4-12B-it | 61.6 | 63.2 | 98.3 |
+| gemma-4-E2B-it | 30.1 | 33.1 | 93.4 |
+| gemma-4-E4B-it | 41.6 | 50.3 | 90.3 |
+| Alif-1.0-8B-Instruct | 11.5 | 21.8 | 81.7 |
+| mean | 21.1 | 28.1 | 88.6 |
+
+## 2. Answer validity (all 9,750 items)
+
+| Model | valid JSON | right tool | right value, wrong tool | no JSON at all |
+|---|---|---|---|---|
+| Qwen3-1.7B | 100.0 | 100.0 | 0 | 2 |
+| Qwen3-4B | 100.0 | 99.3 | 2 | 2 |
+| Qwen3-8B | 100.0 | 99.9 | 10 | 0 |
+| Qwen3.5-2B | 99.6 | 98.3 | 0 | 36 |
+| Qwen3.5-4B | 100.0 | 100.0 | 0 | 0 |
+| Qwen3.5-9B | 100.0 | 100.0 | 0 | 2 |
+| Qalb-1.0-8B-Instruct | 99.3 | 93.9 | 0 | 67 |
+| gemma-4-12B-it | 100.0 | 100.0 | 0 | 0 |
+| gemma-4-E2B-it | 99.4 | 99.3 | 0 | 62 |
+| gemma-4-E4B-it | 100.0 | 100.0 | 0 | 0 |
+| Alif-1.0-8B-Instruct | 100.0 | 99.3 | 0 | 1 |
+
+## 3. Time items (T1-T3): answers exactly 12 hours off
+
+| Model | time word items | right | 12 h off | lenient (12 h off counted right) |
+|---|---|---|---|---|
+| Qwen3-1.7B | 2250 | 11.9 | 21 | 12.8 |
+| Qwen3-4B | 2250 | 25.6 | 25 | 26.7 |
+| Qwen3-8B | 2250 | 45.9 | 18 | 46.7 |
+| Qwen3.5-2B | 2250 | 17.5 | 5 | 17.7 |
+| Qwen3.5-4B | 2250 | 31.6 | 20 | 32.4 |
+| Qwen3.5-9B | 2250 | 47.6 | 4 | 47.7 |
+| Qalb-1.0-8B-Instruct | 2250 | 27.6 | 3 | 27.7 |
+| gemma-4-12B-it | 2250 | 74.5 | 0 | 74.5 |
+| gemma-4-E2B-it | 2250 | 54.0 | 7 | 54.3 |
+| gemma-4-E4B-it | 2250 | 67.1 | 0 | 67.1 |
+| Alif-1.0-8B-Instruct | 2250 | 34.1 | 6 | 34.4 |
+
+## 4. Digit controls A0: Indian comma grouping vs plain digits
+
+| Model | grouped (2,50,000) | plain (250000) |
+|---|---|---|
+| Qwen3-1.7B | 67.9 | 100.0 |
+| Qwen3-4B | 61.8 | 100.0 |
+| Qwen3-8B | 96.3 | 100.0 |
+| Qwen3.5-2B | 86.1 | 100.0 |
+| Qwen3.5-4B | 57.2 | 99.5 |
+| Qwen3.5-9B | 74.3 | 100.0 |
+| Qalb-1.0-8B-Instruct | 35.6 | 96.3 |
+| gemma-4-12B-it | 93.3 | 100.0 |
+| gemma-4-E2B-it | 74.3 | 100.0 |
+| gemma-4-E4B-it | 61.0 | 100.0 |
+| Alif-1.0-8B-Instruct | 36.4 | 100.0 |
+| mean | 67.6 | 99.6 |
+
+## 5. Roman word items: all main spellings vs at least one variant spelling
+
+Items: 445 canonical, 2055 with a variant.
+
+| Model | Roman, canonical | Roman, variant | Urdu (same categories) | Devanagari (same categories) |
+|---|---|---|---|---|
+| Qwen3-1.7B | 10.1 | 5.0 | 9.2 | 14.8 |
+| Qwen3-4B | 21.8 | 6.0 | 19.2 | 25.7 |
+| Qwen3-8B | 32.4 | 11.5 | 33.0 | 43.2 |
+| Qwen3.5-2B | 12.6 | 4.7 | 8.0 | 16.4 |
+| Qwen3.5-4B | 24.3 | 8.4 | 21.6 | 27.8 |
+| Qwen3.5-9B | 36.4 | 18.4 | 35.0 | 44.3 |
+| Qalb-1.0-8B-Instruct | 12.8 | 6.0 | 20.2 | 26.9 |
+| gemma-4-12B-it | 56.0 | 44.0 | 60.7 | 82.9 |
+| gemma-4-E2B-it | 33.0 | 13.8 | 31.6 | 50.6 |
+| gemma-4-E4B-it | 39.1 | 29.7 | 49.7 | 69.8 |
+| Alif-1.0-8B-Instruct | 18.4 | 8.7 | 24.1 | 31.0 |
+| mean | 27.0 | 14.2 | 28.4 | 39.4 |
+
+Same comparison within the same number of quantity words (4 = four or more), mean over models:
+
+| words | canonical items | variant items | canonical acc | variant acc |
+|---|---|---|---|---|
+| 1 | 271 | 198 | 33.8 | 26.5 |
+| 2 | 120 | 928 | 20.8 | 20.4 |
+| 3 | 29 | 376 | 5.6 | 3.2 |
+| 4 | 25 | 553 | 7.6 | 6.8 |
+
+## 6. Word-item accuracy by sentence template (mean over models)
+
+Templates: 14.
+
+| template | items | accuracy |
+|---|---|---|
+| cal0 | 279 | 35.3 |
+| cal1 | 225 | 31.8 |
+| cal2 | 246 | 31.3 |
+| rem0 | 729 | 38.5 |
+| rem1 | 771 | 38.9 |
+| rem2 | 750 | 41.9 |
+| send0 | 825 | 21.0 |
+| send1 | 759 | 26.8 |
+| send2 | 759 | 21.8 |
+| send3 | 864 | 22.5 |
+| send4 | 918 | 20.9 |
+| tix0 | 126 | 12.0 |
+| tix1 | 126 | 9.4 |
+| tix2 | 123 | 8.1 |
+
+Range within each tool: cal 31.3-35.3; rem 38.5-41.9; send 20.9-26.8; tix 8.1-12.0
+
+## 7. Words (4 categories): Wilson CI vs CI clustered by specification (2,000 bootstrap draws)
+
+| Model | Words | Wilson 95% | cluster bootstrap 95% |
+|---|---|---|---|
+| Qwen3-1.7B | 4.3 | [3.7, 5.1] | [3.4, 5.3] |
+| Qwen3-4B | 10.4 | [9.4, 11.5] | [8.9, 11.9] |
+| Qwen3-8B | 25.6 | [24.1, 27.2] | [23.5, 27.8] |
+| Qwen3.5-2B | 3.0 | [2.4, 3.6] | [2.3, 3.7] |
+| Qwen3.5-4B | 9.2 | [8.2, 10.3] | [7.6, 10.8] |
+| Qwen3.5-9B | 23.1 | [21.6, 24.6] | [21.0, 25.2] |
+| Qalb-1.0-8B-Instruct | 11.8 | [10.7, 13.0] | [10.4, 13.3] |
+| gemma-4-12B-it | 61.6 | [59.8, 63.3] | [59.5, 63.7] |
+| gemma-4-E2B-it | 30.1 | [28.5, 31.8] | [28.0, 32.1] |
+| gemma-4-E4B-it | 41.6 | [39.9, 43.4] | [39.6, 43.6] |
+| Alif-1.0-8B-Instruct | 11.5 | [10.4, 12.7] | [10.0, 13.1] |
+
+## 7b. Paired exact McNemar tests on the 3,000 Words items, neighbouring models by score
+
+| lower | higher | only higher right | only lower right | p |
+|---|---|---|---|---|
+| Qwen3.5-2B | Qwen3-1.7B | 96 | 55 | 0.0011 |
+| Qwen3-1.7B | Qwen3.5-4B | 196 | 50 | 1.3e-21 |
+| Qwen3.5-4B | Qwen3-4B | 119 | 83 | 0.014 |
+| Qwen3-4B | Alif-1.0-8B-Instruct | 170 | 136 | 0.059 |
+| Alif-1.0-8B-Instruct | Qalb-1.0-8B-Instruct | 110 | 101 | 0.58 |
+| Qalb-1.0-8B-Instruct | Qwen3.5-9B | 447 | 110 | 3.8e-49 |
+| Qwen3.5-9B | Qwen3-8B | 325 | 249 | 0.0017 |
+| Qwen3-8B | gemma-4-E2B-it | 282 | 146 | 4.7e-11 |
+| gemma-4-E2B-it | gemma-4-E4B-it | 432 | 87 | 5.5e-56 |
+| gemma-4-E4B-it | gemma-4-12B-it | 658 | 60 | 3.5e-128 |

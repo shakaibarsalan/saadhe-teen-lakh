@@ -81,6 +81,8 @@ def call(provider, model, system, user, effort="low", max_out=None):
         body = {"model": model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
         if max_out:
             body["max_tokens"] = max_out
+        if os.environ.get("STL_KAGGLE_REASONING"):   # e.g. "none": Gemini 3.6 Flash with thinking off (reviewer W7, 1 Dec)
+            body["reasoning_effort"] = os.environ["STL_KAGGLE_REASONING"]
         d = _post(f"{base}/openapi/chat/completions", {"Authorization": f"Bearer {os.environ['MODEL_PROXY_API_KEY']}"}, body)
         u = d.get("usage") or {}
         cost_nd = sum(v for v in (u.get("cost") or {}).values() if isinstance(v, (int, float)))

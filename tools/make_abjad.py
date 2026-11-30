@@ -72,8 +72,8 @@ def make_abjad(tex):
     tex = rep(tex, "\\title{Saadhe Teen Lakh: Do LLM Agents Turn Hindustani\\\\Numbers, Money and Clock Times into\\\\Correct Tool Arguments?}",
               "\\title{Saadhe Teen Lakh: Do LLM Agents Turn Hindustani Numbers,\\\\Money and Clock Times into Correct Tool Arguments?}")
     # framing for an Arabic-script workshop
-    tex = rep(tex, "None checks that the \\emph{value} is numerically correct.\n",
-              "None checks that the \\emph{value} is numerically correct. Urdu is our focus: the same items in Devanagari Hindi "
+    tex = rep(tex, "none of these benchmarks is built around number words that the agent must convert into a value.\n",
+              "none of these benchmarks is built around number words that the agent must convert into a value. Urdu is our focus: the same items in Devanagari Hindi "
               "act as a parallel control for the script, and Roman Urdu, like Arabizi for Arabic, is how many users actually type.\n")
     # anonymous review: no links, future tense
     tex, n = re.subn(r"\n\\todo\{release links\.\}\n", "\n", tex)
@@ -118,8 +118,11 @@ def main():
         if (OUT / d).exists():
             shutil.rmtree(OUT / d)
         shutil.copytree(ICLR / d, OUT / d)
+    # four xelatex passes: lineno's pagewise ("switch") mode reads each line's column from the .aux of the previous
+    # pass, so after edits the ruler needs one more pass than the references do
     for cmd in (["xelatex", "-interaction=nonstopmode", "main.tex"], ["bibtex", "main"],
-                ["xelatex", "-interaction=nonstopmode", "main.tex"], ["xelatex", "-interaction=nonstopmode", "main.tex"]):
+                ["xelatex", "-interaction=nonstopmode", "main.tex"], ["xelatex", "-interaction=nonstopmode", "main.tex"],
+                ["xelatex", "-interaction=nonstopmode", "main.tex"]):
         rc, log = run(cmd, OUT)
     full = (OUT / "main.log").read_text(encoding="utf-8", errors="replace")
     bad = [l for l in full.splitlines() if l.startswith("!") or "Missing character" in l or "There were undefined" in l]
@@ -147,7 +150,7 @@ def main():
     if nrul == 0 or nbad:
         sys.exit(f"line-number ruler problem: {nrul} numbers, {nbad} inside the text area")
     lim, before = int(m.group(1)), int(m.group(2))
-    content_end = lim if before > 300 else lim - 1
+    content_end = lim if before > 40 else lim - 1   # any real text before Limitations on that page is main content
     print(f"paper-abjad/main.pdf: {pages} pages; main content ends on page {content_end} (limit {PAGE_LIMIT}); Limitations starts on page {lim}")
     if content_end > PAGE_LIMIT:
         sys.exit(f"OVER THE LIMIT: main content ends on page {content_end} > {PAGE_LIMIT}")

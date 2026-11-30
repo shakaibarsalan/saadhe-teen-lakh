@@ -1,0 +1,660 @@
+{
+ "models": [
+  "Qwen/Qwen3-1.7B",
+  "Qwen/Qwen3-4B",
+  "Qwen/Qwen3-8B",
+  "Qwen/Qwen3.5-2B",
+  "Qwen/Qwen3.5-4B",
+  "Qwen/Qwen3.5-9B",
+  "enstazao/Qalb-1.0-8B-Instruct",
+  "google/gemma-4-12B-it",
+  "google/gemma-4-E2B-it",
+  "google/gemma-4-E4B-it",
+  "large-traversaal/Alif-1.0-8B-Instruct"
+ ],
+ "all_word": {
+  "Qwen/Qwen3-1.7B": {
+   "words4": 4.333333333333333,
+   "words10": 9.946666666666667,
+   "digits": 82.66666666666667
+  },
+  "Qwen/Qwen3-4B": {
+   "words4": 10.4,
+   "words10": 17.906666666666666,
+   "digits": 83.53333333333333
+  },
+  "Qwen/Qwen3-8B": {
+   "words4": 25.6,
+   "words10": 30.48,
+   "digits": 92.26666666666667
+  },
+  "Qwen/Qwen3.5-2B": {
+   "words4": 2.966666666666667,
+   "words10": 10.16,
+   "digits": 92.33333333333333
+  },
+  "Qwen/Qwen3.5-4B": {
+   "words4": 9.2,
+   "words10": 20.213333333333335,
+   "digits": 88.33333333333333
+  },
+  "Qwen/Qwen3.5-9B": {
+   "words4": 23.066666666666666,
+   "words10": 33.666666666666664,
+   "digits": 93.6
+  },
+  "enstazao/Qalb-1.0-8B-Instruct": {
+   "words4": 11.833333333333334,
+   "words10": 18.093333333333334,
+   "digits": 78.66666666666667
+  },
+  "google/gemma-4-12B-it": {
+   "words4": 61.56666666666667,
+   "words10": 63.24,
+   "digits": 98.33333333333333
+  },
+  "google/gemma-4-E2B-it": {
+   "words4": 30.133333333333333,
+   "words10": 33.14666666666667,
+   "digits": 93.4
+  },
+  "google/gemma-4-E4B-it": {
+   "words4": 41.63333333333333,
+   "words10": 50.29333333333334,
+   "digits": 90.26666666666667
+  },
+  "large-traversaal/Alif-1.0-8B-Instruct": {
+   "words4": 11.533333333333333,
+   "words10": 21.826666666666668,
+   "digits": 81.66666666666667
+  }
+ },
+ "all_word_mean": {
+  "words4": 21.115151515151517,
+  "words10": 28.08848484848485,
+  "digits": 88.64242424242424
+ },
+ "validity": {
+  "Qwen/Qwen3-1.7B": {
+   "valid_json": 99.97948717948718,
+   "tool_ok": 99.96923076923076,
+   "value_ok_tool_wrong": 0,
+   "no_json": 2
+  },
+  "Qwen/Qwen3-4B": {
+   "valid_json": 99.97948717948718,
+   "tool_ok": 99.33333333333333,
+   "value_ok_tool_wrong": 2,
+   "no_json": 2
+  },
+  "Qwen/Qwen3-8B": {
+   "valid_json": 100.0,
+   "tool_ok": 99.8974358974359,
+   "value_ok_tool_wrong": 10,
+   "no_json": 0
+  },
+  "Qwen/Qwen3.5-2B": {
+   "valid_json": 99.63076923076923,
+   "tool_ok": 98.27692307692308,
+   "value_ok_tool_wrong": 0,
+   "no_json": 36
+  },
+  "Qwen/Qwen3.5-4B": {
+   "valid_json": 100.0,
+   "tool_ok": 100.0,
+   "value_ok_tool_wrong": 0,
+   "no_json": 0
+  },
+  "Qwen/Qwen3.5-9B": {
+   "valid_json": 99.97948717948718,
+   "tool_ok": 99.97948717948718,
+   "value_ok_tool_wrong": 0,
+   "no_json": 2
+  },
+  "enstazao/Qalb-1.0-8B-Instruct": {
+   "valid_json": 99.31282051282051,
+   "tool_ok": 93.94871794871794,
+   "value_ok_tool_wrong": 0,
+   "no_json": 67
+  },
+  "google/gemma-4-12B-it": {
+   "valid_json": 100.0,
+   "tool_ok": 100.0,
+   "value_ok_tool_wrong": 0,
+   "no_json": 0
+  },
+  "google/gemma-4-E2B-it": {
+   "valid_json": 99.36410256410257,
+   "tool_ok": 99.33333333333333,
+   "value_ok_tool_wrong": 0,
+   "no_json": 62
+  },
+  "google/gemma-4-E4B-it": {
+   "valid_json": 100.0,
+   "tool_ok": 100.0,
+   "value_ok_tool_wrong": 0,
+   "no_json": 0
+  },
+  "large-traversaal/Alif-1.0-8B-Instruct": {
+   "valid_json": 99.98974358974358,
+   "tool_ok": 99.26153846153846,
+   "value_ok_tool_wrong": 0,
+   "no_json": 1
+  }
+ },
+ "twelve_hour": {
+  "Qwen/Qwen3-1.7B": {
+   "n": 2250,
+   "right": 11.866666666666667,
+   "off12": 21,
+   "lenient": 12.8
+  },
+  "Qwen/Qwen3-4B": {
+   "n": 2250,
+   "right": 25.555555555555557,
+   "off12": 25,
+   "lenient": 26.666666666666668
+  },
+  "Qwen/Qwen3-8B": {
+   "n": 2250,
+   "right": 45.86666666666667,
+   "off12": 18,
+   "lenient": 46.666666666666664
+  },
+  "Qwen/Qwen3.5-2B": {
+   "n": 2250,
+   "right": 17.466666666666665,
+   "off12": 5,
+   "lenient": 17.68888888888889
+  },
+  "Qwen/Qwen3.5-4B": {
+   "n": 2250,
+   "right": 31.555555555555557,
+   "off12": 20,
+   "lenient": 32.44444444444444
+  },
+  "Qwen/Qwen3.5-9B": {
+   "n": 2250,
+   "right": 47.55555555555556,
+   "off12": 4,
+   "lenient": 47.733333333333334
+  },
+  "enstazao/Qalb-1.0-8B-Instruct": {
+   "n": 2250,
+   "right": 27.6,
+   "off12": 3,
+   "lenient": 27.733333333333334
+  },
+  "google/gemma-4-12B-it": {
+   "n": 2250,
+   "right": 74.53333333333333,
+   "off12": 0,
+   "lenient": 74.53333333333333
+  },
+  "google/gemma-4-E2B-it": {
+   "n": 2250,
+   "right": 54.0,
+   "off12": 7,
+   "lenient": 54.31111111111111
+  },
+  "google/gemma-4-E4B-it": {
+   "n": 2250,
+   "right": 67.11111111111111,
+   "off12": 0,
+   "lenient": 67.11111111111111
+  },
+  "large-traversaal/Alif-1.0-8B-Instruct": {
+   "n": 2250,
+   "right": 34.08888888888889,
+   "off12": 6,
+   "lenient": 34.355555555555554
+  }
+ },
+ "a0_format": {
+  "Qwen/Qwen3-1.7B": {
+   "grouped": 67.9144385026738,
+   "plain": 100.0,
+   "n_grouped": 374,
+   "n_plain": 376
+  },
+  "Qwen/Qwen3-4B": {
+   "grouped": 61.76470588235294,
+   "plain": 100.0,
+   "n_grouped": 374,
+   "n_plain": 376
+  },
+  "Qwen/Qwen3-8B": {
+   "grouped": 96.2566844919786,
+   "plain": 100.0,
+   "n_grouped": 374,
+   "n_plain": 376
+  },
+  "Qwen/Qwen3.5-2B": {
+   "grouped": 86.09625668449198,
+   "plain": 100.0,
+   "n_grouped": 374,
+   "n_plain": 376
+  },
+  "Qwen/Qwen3.5-4B": {
+   "grouped": 57.219251336898395,
+   "plain": 99.46808510638297,
+   "n_grouped": 374,
+   "n_plain": 376
+  },
+  "Qwen/Qwen3.5-9B": {
+   "grouped": 74.33155080213903,
+   "plain": 100.0,
+   "n_grouped": 374,
+   "n_plain": 376
+  },
+  "enstazao/Qalb-1.0-8B-Instruct": {
+   "grouped": 35.56149732620321,
+   "plain": 96.27659574468085,
+   "n_grouped": 374,
+   "n_plain": 376
+  },
+  "google/gemma-4-12B-it": {
+   "grouped": 93.31550802139037,
+   "plain": 100.0,
+   "n_grouped": 374,
+   "n_plain": 376
+  },
+  "google/gemma-4-E2B-it": {
+   "grouped": 74.33155080213903,
+   "plain": 100.0,
+   "n_grouped": 374,
+   "n_plain": 376
+  },
+  "google/gemma-4-E4B-it": {
+   "grouped": 60.962566844919785,
+   "plain": 100.0,
+   "n_grouped": 374,
+   "n_plain": 376
+  },
+  "large-traversaal/Alif-1.0-8B-Instruct": {
+   "grouped": 36.36363636363637,
+   "plain": 100.0,
+   "n_grouped": 374,
+   "n_plain": 376
+  }
+ },
+ "a0_format_mean": {
+  "grouped": 67.6470588235294,
+  "plain": 99.61315280464216
+ },
+ "roman_spelling": {
+  "Qwen/Qwen3-1.7B": {
+   "canonical": 10.112359550561798,
+   "variant": 4.963503649635037,
+   "ur": 9.2,
+   "hi": 14.76
+  },
+  "Qwen/Qwen3-4B": {
+   "canonical": 21.797752808988765,
+   "variant": 5.985401459854015,
+   "ur": 19.2,
+   "hi": 25.72
+  },
+  "Qwen/Qwen3-8B": {
+   "canonical": 32.359550561797754,
+   "variant": 11.48418491484185,
+   "ur": 33.0,
+   "hi": 43.24
+  },
+  "Qwen/Qwen3.5-2B": {
+   "canonical": 12.584269662921349,
+   "variant": 4.671532846715328,
+   "ur": 8.04,
+   "hi": 16.36
+  },
+  "Qwen/Qwen3.5-4B": {
+   "canonical": 24.269662921348313,
+   "variant": 8.369829683698297,
+   "ur": 21.64,
+   "hi": 27.8
+  },
+  "Qwen/Qwen3.5-9B": {
+   "canonical": 36.40449438202247,
+   "variant": 18.442822384428222,
+   "ur": 35.04,
+   "hi": 44.32
+  },
+  "enstazao/Qalb-1.0-8B-Instruct": {
+   "canonical": 12.808988764044944,
+   "variant": 5.985401459854015,
+   "ur": 20.16,
+   "hi": 26.92
+  },
+  "google/gemma-4-12B-it": {
+   "canonical": 55.95505617977528,
+   "variant": 43.990267639902676,
+   "ur": 60.68,
+   "hi": 82.92
+  },
+  "google/gemma-4-E2B-it": {
+   "canonical": 33.03370786516854,
+   "variant": 13.819951338199514,
+   "ur": 31.64,
+   "hi": 50.56
+  },
+  "google/gemma-4-E4B-it": {
+   "canonical": 39.10112359550562,
+   "variant": 29.683698296836983,
+   "ur": 49.68,
+   "hi": 69.84
+  },
+  "large-traversaal/Alif-1.0-8B-Instruct": {
+   "canonical": 18.426966292134832,
+   "variant": 8.661800486618004,
+   "ur": 24.12,
+   "hi": 30.96
+  }
+ },
+ "roman_spelling_mean": {
+  "canonical": 26.986721144024514,
+  "variant": 14.187126741871266,
+  "ur": 28.4,
+  "hi": 39.400000000000006
+ },
+ "roman_counts": {
+  "canonical": 445,
+  "variant": 2055
+ },
+ "roman_by_length": {
+  "1": {
+   "n_c": 271,
+   "n_v": 198,
+   "canonical": 33.78061053337806,
+   "variant": 26.492194674012854
+  },
+  "2": {
+   "n_c": 120,
+   "n_v": 928,
+   "canonical": 20.833333333333332,
+   "variant": 20.44474921630094
+  },
+  "3": {
+   "n_c": 29,
+   "n_v": 376,
+   "canonical": 5.6426332288401255,
+   "variant": 3.1914893617021276
+  },
+  "4": {
+   "n_c": 25,
+   "n_v": 553,
+   "canonical": 7.636363636363637,
+   "variant": 6.7565346046358705
+  }
+ },
+ "templates": {
+  "cal0": {
+   "n": 279,
+   "acc": 35.25578364288042
+  },
+  "cal1": {
+   "n": 225,
+   "acc": 31.838383838383837
+  },
+  "cal2": {
+   "n": 246,
+   "acc": 31.263858093126384
+  },
+  "rem0": {
+   "n": 729,
+   "acc": 38.483601446564414
+  },
+  "rem1": {
+   "n": 771,
+   "acc": 38.851550524702276
+  },
+  "rem2": {
+   "n": 750,
+   "acc": 41.89090909090909
+  },
+  "send0": {
+   "n": 825,
+   "acc": 21.013774104683197
+  },
+  "send1": {
+   "n": 759,
+   "acc": 26.841537908731585
+  },
+  "send2": {
+   "n": 759,
+   "acc": 21.787040364115462
+  },
+  "send3": {
+   "n": 864,
+   "acc": 22.474747474747474
+  },
+  "send4": {
+   "n": 918,
+   "acc": 20.90512972865914
+  },
+  "tix0": {
+   "n": 126,
+   "acc": 11.976911976911977
+  },
+  "tix1": {
+   "n": 126,
+   "acc": 9.37950937950938
+  },
+  "tix2": {
+   "n": 123,
+   "acc": 8.130081300813009
+  }
+ },
+ "template_spread": {
+  "cal": [
+   31.263858093126384,
+   35.25578364288042
+  ],
+  "rem": [
+   38.483601446564414,
+   41.89090909090909
+  ],
+  "send": [
+   20.90512972865914,
+   26.841537908731585
+  ],
+  "tix": [
+   8.130081300813009,
+   11.976911976911977
+  ]
+ },
+ "ci": {
+  "Qwen/Qwen3-1.7B": {
+   "words": 4.333333333333333,
+   "wilson": [
+    3.661267754324285,
+    5.1222047163945446
+   ],
+   "cluster": [
+    3.4,
+    5.3
+   ]
+  },
+  "Qwen/Qwen3-4B": {
+   "words": 10.4,
+   "wilson": [
+    9.357808060010532,
+    11.543480476642
+   ],
+   "cluster": [
+    8.933333333333334,
+    11.933333333333334
+   ]
+  },
+  "Qwen/Qwen3-8B": {
+   "words": 25.6,
+   "wilson": [
+    24.070176677021593,
+    27.192233431420888
+   ],
+   "cluster": [
+    23.5,
+    27.766666666666666
+   ]
+  },
+  "Qwen/Qwen3.5-2B": {
+   "words": 2.966666666666667,
+   "wilson": [
+    2.417089485503511,
+    3.6365453000324517
+   ],
+   "cluster": [
+    2.2666666666666666,
+    3.7333333333333334
+   ]
+  },
+  "Qwen/Qwen3.5-4B": {
+   "words": 9.2,
+   "wilson": [
+    8.21725820961021,
+    10.287099676637856
+   ],
+   "cluster": [
+    7.633333333333334,
+    10.833333333333334
+   ]
+  },
+  "Qwen/Qwen3.5-9B": {
+   "words": 23.066666666666666,
+   "wilson": [
+    21.59422439587972,
+    24.60799878393109
+   ],
+   "cluster": [
+    21.033333333333335,
+    25.233333333333334
+   ]
+  },
+  "enstazao/Qalb-1.0-8B-Instruct": {
+   "words": 11.833333333333334,
+   "wilson": [
+    10.726003746253049,
+    13.038285289493711
+   ],
+   "cluster": [
+    10.366666666666667,
+    13.266666666666667
+   ]
+  },
+  "google/gemma-4-12B-it": {
+   "words": 61.56666666666667,
+   "wilson": [
+    59.81223122022854,
+    63.29151699339233
+   ],
+   "cluster": [
+    59.46666666666667,
+    63.7
+   ]
+  },
+  "google/gemma-4-E2B-it": {
+   "words": 30.133333333333333,
+   "wilson": [
+    28.51766654463393,
+    31.79981490978098
+   ],
+   "cluster": [
+    27.966666666666665,
+    32.13333333333333
+   ]
+  },
+  "google/gemma-4-E4B-it": {
+   "words": 41.63333333333333,
+   "wilson": [
+    39.88112970408525,
+    43.40693715003916
+   ],
+   "cluster": [
+    39.6,
+    43.63333333333333
+   ]
+  },
+  "large-traversaal/Alif-1.0-8B-Instruct": {
+   "words": 11.533333333333333,
+   "wilson": [
+    10.439157173157644,
+    12.725899199988
+   ],
+   "cluster": [
+    10.033333333333333,
+    13.1
+   ]
+  }
+ },
+ "mcnemar": [
+  {
+   "lower": "Qwen/Qwen3.5-2B",
+   "higher": "Qwen/Qwen3-1.7B",
+   "only_higher": 96,
+   "only_lower": 55,
+   "p": 0.0010647254407627966
+  },
+  {
+   "lower": "Qwen/Qwen3-1.7B",
+   "higher": "Qwen/Qwen3.5-4B",
+   "only_higher": 196,
+   "only_lower": 50,
+   "p": 1.2969663088548248e-21
+  },
+  {
+   "lower": "Qwen/Qwen3.5-4B",
+   "higher": "Qwen/Qwen3-4B",
+   "only_higher": 119,
+   "only_lower": 83,
+   "p": 0.01359503941721217
+  },
+  {
+   "lower": "Qwen/Qwen3-4B",
+   "higher": "large-traversaal/Alif-1.0-8B-Instruct",
+   "only_higher": 170,
+   "only_lower": 136,
+   "p": 0.059052419558335505
+  },
+  {
+   "lower": "large-traversaal/Alif-1.0-8B-Instruct",
+   "higher": "enstazao/Qalb-1.0-8B-Instruct",
+   "only_higher": 110,
+   "only_lower": 101,
+   "p": 0.5819149929677933
+  },
+  {
+   "lower": "enstazao/Qalb-1.0-8B-Instruct",
+   "higher": "Qwen/Qwen3.5-9B",
+   "only_higher": 447,
+   "only_lower": 110,
+   "p": 3.780054926325361e-49
+  },
+  {
+   "lower": "Qwen/Qwen3.5-9B",
+   "higher": "Qwen/Qwen3-8B",
+   "only_higher": 325,
+   "only_lower": 249,
+   "p": 0.001721688048482342
+  },
+  {
+   "lower": "Qwen/Qwen3-8B",
+   "higher": "google/gemma-4-E2B-it",
+   "only_higher": 282,
+   "only_lower": 146,
+   "p": 4.6949778366248806e-11
+  },
+  {
+   "lower": "google/gemma-4-E2B-it",
+   "higher": "google/gemma-4-E4B-it",
+   "only_higher": 432,
+   "only_lower": 87,
+   "p": 5.479829337917342e-56
+  },
+  {
+   "lower": "google/gemma-4-E4B-it",
+   "higher": "google/gemma-4-12B-it",
+   "only_higher": 658,
+   "only_lower": 60,
+   "p": 3.537421515650635e-128
+  }
+ ]
+}
