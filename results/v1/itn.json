@@ -1,84 +1,89 @@
 {
  "n_items": 2750,
- "n_nemo": 0,
+ "n_nemo": 2750,
  "by_cat": {
   "A0_digits": {
    "n": 250,
    "own": 100.0,
-   "nemo": NaN,
-   "nemo_unchanged": NaN
+   "nemo": 100.0,
+   "nemo_unchanged": 36.4
   },
   "A1_irregular": {
    "n": 250,
    "own": 100.0,
-   "nemo": NaN,
-   "nemo_unchanged": NaN
+   "nemo": 100.0,
+   "nemo_unchanged": 0.0
   },
   "A2_compose": {
    "n": 250,
    "own": 100.0,
-   "nemo": NaN,
-   "nemo_unchanged": NaN
+   "nemo": 100.0,
+   "nemo_unchanged": 0.0
   },
   "A3_lakh_crore": {
    "n": 250,
    "own": 100.0,
-   "nemo": NaN,
-   "nemo_unchanged": NaN
+   "nemo": 100.0,
+   "nemo_unchanged": 0.0
   },
   "A4_frac_scale": {
    "n": 250,
    "own": 100.0,
-   "nemo": NaN,
-   "nemo_unchanged": NaN
+   "nemo": 93.2,
+   "nemo_unchanged": 0.0
   },
   "A5_sau_over_ten": {
    "n": 250,
    "own": 100.0,
-   "nemo": NaN,
-   "nemo_unchanged": NaN
+   "nemo": 100.0,
+   "nemo_unchanged": 0.0
   },
   "A6_mixed": {
    "n": 250,
    "own": 0.0,
-   "nemo": NaN,
-   "nemo_unchanged": NaN
+   "nemo": 0.0,
+   "nemo_unchanged": 0.0
   },
   "T0_digits": {
    "n": 250,
    "own": 100.0,
-   "nemo": NaN,
-   "nemo_unchanged": NaN
+   "nemo": 100.0,
+   "nemo_unchanged": 34.8
   },
   "T1_plain_clock": {
    "n": 250,
    "own": 100.0,
-   "nemo": NaN,
-   "nemo_unchanged": NaN
+   "nemo": 100.0,
+   "nemo_unchanged": 0.0
   },
   "T2_frac_clock": {
    "n": 250,
    "own": 100.0,
-   "nemo": NaN,
-   "nemo_unchanged": NaN
+   "nemo": 100.0,
+   "nemo_unchanged": 0.0
   },
   "T3_minutes": {
    "n": 250,
    "own": 100.0,
-   "nemo": NaN,
-   "nemo_unchanged": NaN
+   "nemo": 50.0,
+   "nemo_unchanged": 0.0
   }
  },
  "word": {
   "own": 88.88888888888889,
-  "nemo": NaN
+  "nemo": 82.57777777777778
  },
  "core": {
   "own": 100.0,
-  "nemo": NaN
+  "nemo": 97.73333333333333
  },
  "digits": {
   "own": 100.0,
-  "nemo": NaN
+  "nemo": 100.0
+ },
+ "verb_do": {
+  "n": 1817,
+  "rewritten": 1740,
+  "pct": 95.76224545954871
  }
 }

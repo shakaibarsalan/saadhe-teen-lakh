@@ -315,4 +315,11 @@ _ql, _al = "enstazao/Qalb-1.0-8B-Instruct", "large-traversaal/Alif-1.0-8B-Instru
 check("Urdu models, grouped A0 min (35.6)", 35.6, round(min(X["a0_format"][m]["grouped"] for m in (_ql, _al)), 1)); check("... max (36.4)", 36.4, round(max(X["a0_format"][m]["grouped"] for m in (_ql, _al)), 1))
 check("Urdu models, plain A0 min (96.3)", 96.3, round(min(X["a0_format"][m]["plain"] for m in (_ql, _al)), 1)); check("... max (100)", 100, round(max(X["a0_format"][m]["plain"] for m in (_ql, _al)), 1))
 check("Gemini 3.6 Flash remaining errors without thinking (1.2)", 1.2, round(100 - NT["off"]["words"], 1)); check("... with thinking (0.1)", 0.1, round(100 - NT["on"]["words"], 1))
+with contextlib.redirect_stdout(io.StringIO()):
+    _rp.run_path("tools/analyze_itn.py")
+IT = json.load(open("results/v1/itn.json", encoding="utf-8"))
+check("NeMo Hindi ITN on A1/A4/T2 (97.7)", 97.7, round(IT["core"]["nemo"], 1)); check("our normaliser on A1/A4/T2 Devanagari (100)", 100, round(IT["core"]["own"], 1))
+check("NeMo A6 (0)", 0, round(IT["by_cat"]["A6_mixed"]["nemo"], 1)); check("NeMo T3 (50.0)", 50.0, round(IT["by_cat"]["T3_minutes"]["nemo"], 1))
+check("NeMo digit controls (100)", 100, round(IT["digits"]["nemo"], 1)); check("NeMo items (2750)", 2750, IT["n_nemo"], 0.5)
+check("NeMo rewrites the verb do as 2 (95.8)", 95.8, round(IT["verb_do"]["pct"], 1))
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

@@ -1,0 +1,1 @@
+nvidia/Nemotron-4-Mini-Hindi-4B-Instruct	fp16	3312s

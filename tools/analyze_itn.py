@@ -71,6 +71,11 @@ for name, cs in (("word", word), ("core", core), ("digits", [c for c in rows if 
     res[name] = {"own": pct([x for c in cs for x in rows[c]["own"]]),
                  "nemo": pct([x for c in cs for x in rows[c].get("nemo", [])])}
     md.append(f"| **{name}** | {sum(len(rows[c]['own']) for c in cs)} | {res[name]['own']:.1f} | {res[name]['nemo']:.1f} | |")
+import re as _re
+verb = [i for i in nemo if _re.search(r"(^|\s)दो(\s|$|[,।])", ITEMS[i]["user"])]
+hit = [i for i in verb if _re.search(r"(कर|भेज|लगा|दिला|दे)\s*२", nemo[i])]
+res["verb_do"] = {"n": len(verb), "rewritten": len(hit), "pct": 100.0 * len(hit) / len(verb) if verb else float("nan")}
+md += ["", f"NeMo rewrites the imperative दो ('give') as the digit २ in {len(hit)} of the {len(verb)} requests that contain it."]
 Path("results/v1/itn.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 Path("results/v1/itn.json").write_text(json.dumps(res, indent=1) + "\n", encoding="utf-8")
 print("\n".join(md))
