@@ -39,7 +39,7 @@ def tax(which, c, e):
 
 
 print(f"complete open-model runs: {len(C)} ({', '.join(sorted(C))})")
-check("number of complete open models ('eleven')", 11, len(C), 0.5)
+check("number of complete open models ('thirteen')", 13, len(C), 0.5)
 dig = [v["digits"] for v in C.values()]
 wor = [v["words"] for v in C.values()]
 gap = [v["gap"] for v in C.values()]
@@ -69,19 +69,20 @@ check("Gemma 4 E4B Urdu script (36.0)", 36.0, round(C["google/gemma-4-E4B-it"]["
 best_hi = sum(max(v["by_script"], key=v["by_script"].get) == "hi" for v in C.values())
 worst_rom = sum(min(v["by_script"], key=v["by_script"].get) == "rom" for v in C.values())
 check("Devanagari best for all", len(C), best_hi, 0.5)
-check("Roman worst for ten", 10, worst_rom, 0.5)
+check("Roman worst for eleven", 11, worst_rom, 0.5)
 rom_exc = [m for m, v in C.items() if min(v["by_script"], key=v["by_script"].get) != "rom"]
-check("Roman exception is Qwen3.5-2B (1 = true)", 1, int(rom_exc == ["Qwen/Qwen3.5-2B"]), 0.5)
-for c, p, nd in (("D0_aaj", 99, 0), ("T0_digits", 94, 0), ("T1_plain_clock", 72, 0), ("A1_irregular", 10, 0),
-                 ("T2_frac_clock", 23, 0), ("A3_lakh_crore", 11, 0), ("A4_frac_scale", 19.0, 1), ("A6_mixed", 47.1, 1), ("A0_digits", 84, 0)):
+check("Roman exceptions are Qwen3.5-2B and Nemotron (1 = true)", 1, int(sorted(rom_exc) == ["Qwen/Qwen3.5-2B", "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct"]), 0.5)
+check("Nemotron weakest script is Urdu (1 = true)", 1, int(min(C["nvidia/Nemotron-4-Mini-Hindi-4B-Instruct"]["by_script"], key=C["nvidia/Nemotron-4-Mini-Hindi-4B-Instruct"]["by_script"].get) == "ur"), 0.5)
+for c, p, nd in (("D0_aaj", 98, 0), ("T0_digits", 93, 0), ("T1_plain_clock", 71, 0), ("A1_irregular", 11, 0),
+                 ("T2_frac_clock", 22, 0), ("A3_lakh_crore", 12, 0), ("A4_frac_scale", 19.2, 1), ("A6_mixed", 47.3, 1), ("A0_digits", 84, 0)):
     check(f"category mean {c}", p, round(cat_mean(c), nd), 0.5 if nd == 0 else 0.051)
-check("A0 errors that are x10^k", 94, round(tax("taxonomy_open", "A0_digits", "scale slip (x10^k)")), 0.5)
-check("A1 numeral misread", 92, round(tax("taxonomy_open", "A1_irregular", "numeral misread")), 0.5)
-check("A4 fraction dropped", 34, round(tax("taxonomy_open", "A4_frac_scale", "fraction dropped")), 0.5)
-check("A4 fraction misread", 48, round(tax("taxonomy_open", "A4_frac_scale", "fraction misread")), 0.5)
-check("T2 minutes dropped", 42, round(tax("taxonomy_open", "T2_frac_clock", "minutes dropped (on the hour)")), 0.5)
-check("D1 read as today", 53, round(tax("taxonomy_open", "D1_deixis_tense", "read as today")), 0.5)
-check("D1 tense flipped", 19, round(tax("taxonomy_open", "D1_deixis_tense", "tense flipped (past<->future)")), 0.5)
+check("A0 errors that are x10^k", 93, round(tax("taxonomy_open", "A0_digits", "scale slip (x10^k)")), 0.5)
+check("A1 numeral misread", 91, round(tax("taxonomy_open", "A1_irregular", "numeral misread")), 0.5)
+check("A4 fraction dropped", 33, round(tax("taxonomy_open", "A4_frac_scale", "fraction dropped")), 0.5)
+check("A4 fraction misread", 46, round(tax("taxonomy_open", "A4_frac_scale", "fraction misread")), 0.5)
+check("T2 minutes dropped", 41, round(tax("taxonomy_open", "T2_frac_clock", "minutes dropped (on the hour)")), 0.5)
+check("D1 read as today", 52, round(tax("taxonomy_open", "D1_deixis_tense", "read as today")), 0.5)
+check("D1 tense flipped", 18, round(tax("taxonomy_open", "D1_deixis_tense", "tense flipped (past<->future)")), 0.5)
 check("T3 bajne mein as past, open models (26)", 26, round(tax("taxonomy_open", "T3_minutes", "'bajne mein' (to) read as past")), 0.5)
 check("frontier T3 'bajne mein' as past", 37, round(tax("taxonomy_frontier", "T3_minutes", "'bajne mein' (to) read as past")), 0.5)
 # gpt-oss real-date answers on D items of the subset
@@ -106,7 +107,7 @@ _g36 = an.load(["results/raw/v1api/out_kaggle__google__gemini-3.6-flash.jsonl"])
 check("Gemini 3.6 Flash errors on the subset (4)", 4, sum(not _so(an.ITEMS[i], _g36[i])["value_ok"] for i in an.SUBSET), 0.5)
 check("Gemma 4 31B scored items (3895)", 3895, sum(1 for i in an.SUBSET if i in an.load(["results/raw/v1api/out_gemini__gemma-4-31b-it.jsonl"])["gemini:gemma-4-31b-it"]), 0.5)
 within = max(abs(S[m]["words"] - C[m]["words"]) for m in C)
-check("open models subset vs full: max |diff| <= 1 point (1 = true)", 1, int(within <= 1.0), 0.5)
+check("open models subset vs full: max |diff| (1.2)", 1.2, round(within, 1))
 # fixes and thinking (results/v1/fixes.json from tools/analyze_fixes.py, results/v1/thinking.json from tools/analyze_thinking.py)
 fx = json.load(open("results/v1/fixes.json", encoding="utf-8"))
 th = json.load(open("results/v1/thinking.json", encoding="utf-8"))
@@ -241,22 +242,22 @@ X = json.load(open("results/v1/extra.json", encoding="utf-8")); JV = json.load(o
 check("judge vs eval: shared word items (162)", 162, JV["shared_word_items"]["n"], 0.5)
 check("... judge right (160)", 160, JV["shared_word_items"]["judge_ok"], 0.5); check("... evaluated right (146)", 146, JV["shared_word_items"]["eval_ok"], 0.5)
 check("judge median output tokens (562)", 562, JV["tokens"]["judge_median_out_tokens"], 0.5)
-check("all ten word categories, mean over open models (28.1)", 28.1, round(X["all_word_mean"]["words10"], 1))
-check("four core categories, mean over open models (21.1)", 21.1, round(X["all_word_mean"]["words4"], 1))
+check("all ten word categories, mean over open models (28.2)", 28.2, round(X["all_word_mean"]["words10"], 1))
+check("four core categories, mean over open models (21.2)", 21.2, round(X["all_word_mean"]["words4"], 1))
 _w10 = {m: X["all_word"][m]["words10"] for m in X["models"]}
 check("ten-category order of Qwen3-8B / Qwen3.5-9B / E2B differs from the four-category order (1 = true)", 1,
       int(sorted(["Qwen/Qwen3-8B", "Qwen/Qwen3.5-9B", "google/gemma-4-E2B-it"], key=_w10.get) != sorted(["Qwen/Qwen3-8B", "Qwen/Qwen3.5-9B", "google/gemma-4-E2B-it"], key=lambda m: X["all_word"][m]["words4"])), 0.5)
 _mc = {(d["lower"], d["higher"]): d["p"] for d in X["mcnemar"]}
 check("McNemar Qwen3.5-9B vs Qwen3-8B, p (0.002)", 0.002, round(_mc[("Qwen/Qwen3.5-9B", "Qwen/Qwen3-8B")], 3), 0.0006)
-check("A0 grouped, mean over models (67.6)", 67.6, round(X["a0_format_mean"]["grouped"], 1)); check("A0 plain (99.6)", 99.6, round(X["a0_format_mean"]["plain"], 1))
+check("A0 grouped, mean over models (68.0)", 68.0, round(X["a0_format_mean"]["grouped"], 1)); check("A0 plain (99.5)", 99.5, round(X["a0_format_mean"]["plain"], 1))
 _gaps = [v["canonical"] - v["variant"] for v in X["roman_by_length"].values()]
-check("Roman main-vs-variant gap within length, min (0.4)", 0.4, round(min(_gaps), 1)); check("... max (7.3)", 7.3, round(max(_gaps), 1))
-check("Roman raw main spellings (27.0)", 27.0, round(X["roman_spelling_mean"]["canonical"], 1)); check("Roman raw variant (14.2)", 14.2, round(X["roman_spelling_mean"]["variant"], 1))
-check("most replies without a tool call (67, Qalb)", 67, max(v["no_json"] for v in X["validity"].values()), 0.5)
+check("Roman main-vs-variant gap within length, min (0.9)", 0.9, round(min(_gaps), 1)); check("... max (7.6)", 7.6, round(max(_gaps), 1))
+check("Roman raw main spellings (27.6)", 27.6, round(X["roman_spelling_mean"]["canonical"], 1)); check("Roman raw variant (14.5)", 14.5, round(X["roman_spelling_mean"]["variant"], 1))
+check("most replies without a tool call (174, Llama-3.1)", 174, max(v["no_json"] for v in X["validity"].values()), 0.5)
 check("most right-value-wrong-tool replies (10)", 10, max(v["value_ok_tool_wrong"] for v in X["validity"].values()), 0.5)
-check("most 12-hour slips per model (25)", 25, max(v["off12"] for v in X["twelve_hour"].values()), 0.5)
-check("largest lenient-time change (1.1)", 1.1, round(max(v["lenient"] - v["right"] for v in X["twelve_hour"].values()), 1))
-check("template spread within a tool, max (5.9)", 5.9, round(max(b - a for a, b in X["template_spread"].values()), 1))
+check("most 12-hour slips per model (58)", 58, max(v["off12"] for v in X["twelve_hour"].values()), 0.5)
+check("largest lenient-time change (2.6)", 2.6, round(max(v["lenient"] - v["right"] for v in X["twelve_hour"].values()), 1))
+check("template spread within a tool, max (7.0)", 7.0, round(max(b - a for a, b in X["template_spread"].values()), 1))
 _ratio = sum((c["cluster"][1] - c["cluster"][0]) / (c["wilson"][1] - c["wilson"][0]) for c in X["ci"].values()) / len(X["ci"])
 check("clustered CI about a third wider (1 = ratio in 1.25-1.40)", 1, int(1.25 <= _ratio <= 1.40), 0.5)
 _items = [json.loads(l) for l in _gz.open("data/v1/items.jsonl.gz", "rt", encoding="utf-8")]
@@ -310,7 +311,7 @@ check("thinking adds about one point (1.1)", 1.1, round(NT["on"]["words"] - NT["
 check("subset table has the no-thinking row (1 = true)", 1, int("kaggle:google/gemini-3.6-flash (no thinking)" in S), 0.5)
 _d1 = X["d1_tense"]
 check("past-tense items answered with a future date, max over models (62)", 62, round(max(v["past"].get("future", 0) for v in _d1.values())), 0.5)
-check("future-tense items answered with a past date <= 4% for nine models (9)", 9, sum(v["future"].get("past", 0) <= 4.05 for v in _d1.values()), 0.5)
+check("future-tense items answered with a past date <= 4% for ten models (10)", 10, sum(v["future"].get("past", 0) <= 4.05 for v in _d1.values()), 0.5)
 _ql, _al = "enstazao/Qalb-1.0-8B-Instruct", "large-traversaal/Alif-1.0-8B-Instruct"
 check("Urdu models, grouped A0 min (35.6)", 35.6, round(min(X["a0_format"][m]["grouped"] for m in (_ql, _al)), 1)); check("... max (36.4)", 36.4, round(max(X["a0_format"][m]["grouped"] for m in (_ql, _al)), 1))
 check("Urdu models, plain A0 min (96.3)", 96.3, round(min(X["a0_format"][m]["plain"] for m in (_ql, _al)), 1)); check("... max (100)", 100, round(max(X["a0_format"][m]["plain"] for m in (_ql, _al)), 1))
@@ -327,4 +328,29 @@ check("Flash-Lite core items (1200)", 1200, FLC["on"]["n"], 0.5)
 check("Flash-Lite core, off (91.0)", 91.0, round(FLC["off"]["words"], 1)); check("... on (98.1)", 98.1, round(FLC["on"]["words"], 1))
 check("Flash-Lite A1 off (87.3)", 87.3, round(FLC["off"]["by_cat"]["A1"], 1)); check("... on (95.0)", 95.0, round(FLC["on"]["by_cat"]["A1"], 1))
 check("Flash-Lite Roman off (82.8)", 82.8, round(FLC["off"]["by_script"]["rom"], 1)); check("... on (98.2)", 98.2, round(FLC["on"]["by_script"]["rom"], 1))
+# Llama-3.1-8B-Instruct and Nemotron-Mini-Hindi-4B (added 1 Dec, reviewer W7)
+_ll, _nh = C["unsloth/Llama-3.1-8B-Instruct"], C["nvidia/Nemotron-4-Mini-Hindi-4B-Instruct"]
+check("Llama-3.1-8B-Instruct words (21.3)", 21.3, round(_ll["words"], 1)); check("... Urdu script (16.7)", 16.7, round(_ll["by_script"]["ur"], 1))
+_ratio_ur = max(C[m]["words"] for m in ("enstazao/Qalb-1.0-8B-Instruct", "large-traversaal/Alif-1.0-8B-Instruct")) / _ll["words"]
+check("Urdu adaptation roughly halved words (1 = ratio 0.45-0.6)", 1, int(0.45 <= _ratio_ur <= 0.6), 0.5)
+check("Nemotron Devanagari (43.2)", 43.2, round(_nh["by_script"]["hi"], 1)); check("Nemotron Urdu script (8.3)", 8.3, round(_nh["by_script"]["ur"], 1))
+_r4 = [_nh["by_script"]["hi"] / C[m]["by_script"]["hi"] for m in ("Qwen/Qwen3-4B", "Qwen/Qwen3.5-4B")]
+check("three to four times the general 4B models (1 = all ratios in 3-4)", 1, int(all(3 <= x <= 4 for x in _r4)), 0.5)
+check("Devanagari easiest for all thirteen (13)", 13, sum(max(v["by_script"], key=v["by_script"].get) == "hi" for v in C.values()), 0.5)
+_t0 = {sc: sum(C[m]["cells"][f"T0_digits|{sc}"] for m in C) / len(C) for sc in ("ur", "rom", "hi")}
+check("Roman T0 (86.6)", 86.6, round(_t0["rom"], 1)); check("T0 other scripts min (94.3)", 94.3, round(min(_t0["ur"], _t0["hi"]), 1)); check("... max (97.0)", 97.0, round(max(_t0["ur"], _t0["hi"]), 1))
+_runs = {m: o for m, o in an.load(sorted(x for x in __import__("glob").glob("results/raw/v1full/*/out_*.jsonl") if "__recheck" not in x)).items() if len(o) == len(an.ITEMS)}
+_rt0 = _h12 = 0
+for _m, _o in _runs.items():
+    for _i, _it in an.ITEMS.items():
+        if _it["category"] == "T0_digits" and _it["script"] == "rom":
+            _sc = _so(_it, _o[_i])
+            if not _sc["value_ok"]:
+                _rt0 += 1
+                try:
+                    _gh, _gm = map(int, _it["gold"]["arguments"]["time"].split(":")); _ph, _pm = map(int, str(_sc["pred"]).split(":")[:2])
+                    _h12 += (_ph - _gh) % 24 == 12 and _pm == _gm
+                except Exception:
+                    pass
+check("Roman T0 errors across open models (436)", 436, _rt0, 0.5); check("... exactly 12 h off (334)", 334, _h12, 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

@@ -1,6 +1,6 @@
 # v1 full-benchmark analysis
 
-Complete runs (all 9750 items): 12. Partial (not in tables): none.
+Complete runs (all 9750 items): 13. Partial (not in tables): none.
 Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900): gemini:gemma-4-31b-it, kaggle:google/gemini-3.5-flash-lite, kaggle:google/gemini-3.6-flash, kaggle:google/gemini-3.6-flash (no thinking), kaggle:gpt-oss-120b. Scored on the items returned: gemini:gemma-4-31b-it misses 5.
 
 ## 1. Main result, full v1 (9,750 items)
@@ -11,6 +11,7 @@ Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900
 | Gemma 4 E4B | 41.6 [39.9, 43.4] | 36.0 | 20.5 | 68.4 | 90.3 | +48.6 | 100.0 |
 | Gemma 4 12B | 61.6 [59.8, 63.3] | 58.6 | 39.7 | 86.4 | 98.3 | +36.8 | 100.0 |
 | Nemotron-Mini-Hindi 4B | 22.4 [20.9, 23.9] | 8.3 | 15.7 | 43.2 | 86.2 | +63.8 | 100.0 |
+| Llama-3.1 8B | 21.3 [19.9, 22.8] | 16.7 | 9.8 | 37.4 | 85.5 | +64.2 | 98.2 |
 | Qwen3 1.7B | 4.3 [3.7, 5.1] | 3.2 | 2.1 | 7.7 | 82.7 | +78.3 | 100.0 |
 | Qwen3 4B | 10.4 [9.4, 11.5] | 11.2 | 6.3 | 13.7 | 83.5 | +73.1 | 100.0 |
 | Qwen3 8B | 25.6 [24.1, 27.2] | 31.0 | 10.4 | 35.4 | 92.3 | +66.7 | 100.0 |
@@ -28,6 +29,7 @@ Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900
 | Gemma 4 E4B | 42.2 | 36.5 | 19.5 | 70.5 | 90.7 | +48.5 |
 | Gemma 4 12B | 61.4 | 58.2 | 38.5 | 87.5 | 98.2 | +36.8 |
 | Nemotron-Mini-Hindi 4B | 23.6 | 11.2 | 16.0 | 43.5 | 86.7 | +63.1 |
+| Llama-3.1 8B | 22.1 | 19.0 | 10.2 | 37.0 | 85.8 | +63.8 |
 | Qwen3 1.7B | 4.5 | 3.5 | 2.0 | 8.0 | 83.7 | +79.2 |
 | Qwen3 4B | 10.5 | 11.5 | 6.0 | 14.0 | 83.8 | +73.3 |
 | Qwen3 8B | 25.5 | 31.8 | 9.8 | 35.0 | 92.8 | +67.3 |
@@ -47,35 +49,35 @@ Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900
 
 | Category | Urdu | Roman | Devanagari | All | min model | max model |
 |---|---|---|---|---|---|---|
-| A0_digits | 85.6 | 83.3 | 84.9 | 84.6 | 66.0 | 98.1 |
-| A1_irregular | 5.4 | 3.8 | 25.2 | 11.5 | 0.0 | 45.7 |
-| A2_compose | 15.9 | 5.5 | 31.9 | 17.8 | 2.1 | 49.5 |
-| A3_lakh_crore | 10.5 | 5.5 | 19.6 | 11.9 | 2.0 | 37.6 |
-| A4_frac_scale | 23.9 | 4.8 | 30.4 | 19.7 | 0.8 | 52.0 |
-| A5_sau_over_ten | 24.6 | 8.6 | 45.2 | 26.2 | 3.2 | 64.9 |
-| A6_mixed | 48.0 | 42.9 | 52.2 | 47.7 | 23.9 | 79.7 |
-| D0_aaj | 98.3 | 96.2 | 99.1 | 97.9 | 82.4 | 100.0 |
-| D1_deixis_tense | 23.2 | 29.2 | 42.5 | 31.7 | 9.1 | 79.3 |
-| T0_digits | 94.1 | 85.9 | 96.8 | 92.3 | 77.7 | 100.0 |
-| T1_plain_clock | 72.5 | 48.6 | 90.7 | 70.6 | 29.5 | 98.1 |
-| T2_frac_clock | 25.0 | 8.7 | 32.5 | 22.1 | 0.0 | 69.2 |
-| T3_minutes | 23.4 | 11.8 | 37.7 | 24.3 | 6.1 | 56.3 |
+| A0_digits | 84.8 | 82.7 | 83.9 | 83.8 | 66.0 | 98.1 |
+| A1_irregular | 5.6 | 3.6 | 25.1 | 11.4 | 0.0 | 45.7 |
+| A2_compose | 15.7 | 5.3 | 31.1 | 17.4 | 2.1 | 49.5 |
+| A3_lakh_crore | 10.7 | 5.5 | 19.6 | 11.9 | 2.0 | 37.6 |
+| A4_frac_scale | 23.1 | 4.6 | 30.0 | 19.2 | 0.8 | 52.0 |
+| A5_sau_over_ten | 24.5 | 8.0 | 43.0 | 25.2 | 3.2 | 64.9 |
+| A6_mixed | 47.2 | 43.3 | 51.5 | 47.3 | 23.9 | 79.7 |
+| D0_aaj | 97.5 | 96.1 | 99.0 | 97.5 | 82.4 | 100.0 |
+| D1_deixis_tense | 23.8 | 29.5 | 44.4 | 32.6 | 9.1 | 79.3 |
+| T0_digits | 94.3 | 86.6 | 97.0 | 92.6 | 77.7 | 100.0 |
+| T1_plain_clock | 73.3 | 48.8 | 91.4 | 71.2 | 29.5 | 98.1 |
+| T2_frac_clock | 24.2 | 8.3 | 32.5 | 21.7 | 0.0 | 69.2 |
+| T3_minutes | 23.7 | 11.4 | 38.0 | 24.4 | 6.1 | 56.3 |
 
 ## 4. Error taxonomy (open models, full v1): share of errors per category
 
-- **A0_digits** (1387 errors): scale slip (x10^k) 94%; wrong magnitude 2%; same magnitude, numerals wrong 1%; missing field 1%; no valid JSON call 0%; one component misread 0%; one component dropped 0%; fraction misread 0%; round placeholder (power of 10) 0%
-- **A1_irregular** (7968 errors): numeral misread 91%; round placeholder (power of 10) 3%; same magnitude, numerals wrong 3%; wrong magnitude 1%; missing field 1%; no valid JSON call 0%; scale slip (x10^k) 0%
-- **A2_compose** (7402 errors): one component misread 35%; same magnitude, numerals wrong 31%; wrong magnitude 12%; round placeholder (power of 10) 7%; one component dropped 7%; numeral misread 6%; missing field 1%; no valid JSON call 0%; scale slip (x10^k) 0%; other 0%
-- **A3_lakh_crore** (7930 errors): same magnitude, numerals wrong 22%; numeral misread 22%; wrong magnitude 21%; one component misread 12%; round placeholder (power of 10) 11%; scale slip (x10^k) 7%; one component dropped 3%; missing field 1%; no valid JSON call 1%
-- **A4_frac_scale** (7226 errors): fraction misread 47%; fraction dropped 33%; same magnitude, numerals wrong 11%; wrong magnitude 5%; scale slip (x10^k) 2%; round placeholder (power of 10) 2%; missing field 0%; other 0%; no valid JSON call 0%
-- **A5_sau_over_ten** (6646 errors): numeral misread 54%; wrong magnitude 19%; same magnitude, numerals wrong 11%; scale slip (x10^k) 11%; round placeholder (power of 10) 4%; missing field 1%; other 0%; no valid JSON call 0%
-- **A6_mixed** (4708 errors): scale slip (x10^k) 43%; fraction misread 43%; same magnitude, numerals wrong 8%; wrong magnitude 5%; no valid JSON call 1%; missing field 0%; round placeholder (power of 10) 0%
-- **D0_aaj** (190 errors): kal<->parson confused 60%; other 17%; missing field 13%; no valid JSON call 6%; ignored the stated today 4%
-- **D1_deixis_tense** (6151 errors): read as today 51%; kal<->parson confused 23%; tense flipped (past<->future) 19%; other 4%; ignored the stated today 1%; missing field 1%; unparseable date 0%; no valid JSON call 0%
-- **T0_digits** (694 errors): AM/PM (12 h) 62%; hour misread 23%; missing field 6%; hour off by one 4%; unparseable time 3%; minutes wrong 1%; paune hour not decremented 0%; other 0%; minutes dropped (on the hour) 0%; hour off by one + AM/PM 0%
-- **T1_plain_clock** (2646 errors): hour misread 54%; hour off by one 22%; minutes wrong 7%; missing field 5%; other 5%; AM/PM (12 h) 4%; hour off by one + AM/PM 1%; unparseable time 0%; no valid JSON call 0%
-- **T2_frac_clock** (7015 errors): minutes dropped (on the hour) 41%; minutes wrong 39%; other 6%; hour misread 5%; hour off by one 4%; missing field 2%; unparseable time 0%; AM/PM (12 h) 0%; paune hour not decremented 0%; no valid JSON call 0%; hour off by one + AM/PM 0%
-- **T3_minutes** (6812 errors): 'bajne mein' (to) read as past 25%; other 21%; minutes dropped (on the hour) 19%; minutes wrong 19%; hour misread 5%; unparseable time 4%; hour off by one 4%; missing field 2%; AM/PM (12 h) 0%; hour off by one + AM/PM 0%; no valid JSON call 0%
+- **A0_digits** (1581 errors): scale slip (x10^k) 93%; wrong magnitude 2%; same magnitude, numerals wrong 1%; missing field 1%; fraction misread 1%; no valid JSON call 1%; one component misread 1%; one component dropped 0%; fraction dropped 0%; round placeholder (power of 10) 0%
+- **A1_irregular** (8636 errors): numeral misread 91%; round placeholder (power of 10) 3%; same magnitude, numerals wrong 3%; wrong magnitude 1%; missing field 1%; no valid JSON call 0%; scale slip (x10^k) 0%; non-numeric (copied words) 0%
+- **A2_compose** (8057 errors): one component misread 34%; same magnitude, numerals wrong 32%; wrong magnitude 12%; one component dropped 7%; round placeholder (power of 10) 7%; numeral misread 6%; missing field 1%; no valid JSON call 0%; scale slip (x10^k) 0%; other 0%
+- **A3_lakh_crore** (8589 errors): same magnitude, numerals wrong 23%; numeral misread 22%; wrong magnitude 21%; one component misread 12%; round placeholder (power of 10) 11%; scale slip (x10^k) 7%; one component dropped 3%; no valid JSON call 1%; missing field 1%
+- **A4_frac_scale** (7876 errors): fraction misread 46%; fraction dropped 33%; same magnitude, numerals wrong 12%; wrong magnitude 5%; scale slip (x10^k) 2%; round placeholder (power of 10) 2%; missing field 0%; no valid JSON call 0%; other 0%
+- **A5_sau_over_ten** (7295 errors): numeral misread 51%; wrong magnitude 20%; scale slip (x10^k) 13%; same magnitude, numerals wrong 12%; round placeholder (power of 10) 4%; missing field 1%; other 0%; no valid JSON call 0%; non-numeric (copied words) 0%
+- **A6_mixed** (5137 errors): fraction misread 43%; scale slip (x10^k) 42%; same magnitude, numerals wrong 8%; wrong magnitude 5%; no valid JSON call 1%; missing field 0%; round placeholder (power of 10) 0%
+- **D0_aaj** (240 errors): kal<->parson confused 60%; other 14%; no valid JSON call 13%; missing field 10%; ignored the stated today 3%
+- **D1_deixis_tense** (6573 errors): read as today 52%; kal<->parson confused 23%; tense flipped (past<->future) 18%; other 4%; ignored the stated today 1%; missing field 1%; no valid JSON call 0%; unparseable date 0%
+- **T0_digits** (717 errors): AM/PM (12 h) 62%; hour misread 22%; missing field 6%; hour off by one 4%; unparseable time 3%; no valid JSON call 1%; minutes wrong 1%; paune hour not decremented 0%; other 0%; minutes dropped (on the hour) 0%; hour off by one + AM/PM 0%
+- **T1_plain_clock** (2812 errors): hour misread 54%; hour off by one 23%; minutes wrong 7%; missing field 5%; other 5%; AM/PM (12 h) 4%; hour off by one + AM/PM 1%; no valid JSON call 1%; unparseable time 0%
+- **T2_frac_clock** (7636 errors): minutes dropped (on the hour) 41%; minutes wrong 40%; other 6%; hour misread 5%; hour off by one 4%; missing field 2%; no valid JSON call 0%; unparseable time 0%; AM/PM (12 h) 0%; paune hour not decremented 0%; hour off by one + AM/PM 0%
+- **T3_minutes** (7375 errors): 'bajne mein' (to) read as past 26%; other 21%; minutes dropped (on the hour) 19%; minutes wrong 19%; hour misread 5%; hour off by one 4%; unparseable time 4%; missing field 2%; AM/PM (12 h) 0%; no valid JSON call 0%; hour off by one + AM/PM 0%
 
 ## 4. Error taxonomy (frontier models, subset): share of errors per category
 
