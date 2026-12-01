@@ -65,6 +65,27 @@ mean = lambda xs: sum(xs) / len(xs)
 res["all_word_mean"] = {k: mean([res["all_word"][m][k] for m in res["models"]]) for k in ("words4", "words10", "digits")}
 md += [f"| mean | {res['all_word_mean']['words4']:.1f} | {res['all_word_mean']['words10']:.1f} | {res['all_word_mean']['digits']:.1f} |", ""]
 
+# 1b. Words without deixis (A1, A4, T2: the categories with matched digit twins) and full-call accuracy on word items:
+# right tool AND right target value AND, for reminders, the right date too (round-2 reviewers A and C)
+from stl.score import extract_call as _xc, _args as _ar, date_value as _dv
+res["words3"] = {}
+res["call"] = {}
+for m in res["models"]:
+    w3 = [S[m][i]["value_ok"] for i, it in ITEMS.items() if it["category"][:2] in ("A1", "A4", "T2")]
+    res["words3"][m] = pct(sum(w3), len(w3))
+    okc = []
+    for i, it in ITEMS.items():
+        if it["category"] not in WORD_CATS:
+            continue
+        sc = S[m][i]
+        good = sc["value_ok"] and sc["tool_ok"]
+        if good and it["gold"]["name"] == "set_reminder":
+            good = _dv(_ar(_xc(complete[m][i])).get("date")) == it["gold"]["arguments"]["date"]
+        okc.append(good)
+    res["call"][m] = pct(sum(okc), len(okc))
+res["words3_mean"] = mean(list(res["words3"].values()))
+res["call_gap"] = max(res["all_word"][m]["words4"] - res["call"][m] for m in res["models"])
+
 # 2. validity
 res["validity"] = {}
 md += ["## 2. Answer validity (all 9,750 items)", "",

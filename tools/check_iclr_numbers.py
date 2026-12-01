@@ -363,4 +363,6 @@ check("A1-A3 unseen min (64.1)", 64.1, round(min(OV[c]["unseen"]["acc"] for c in
 check("Llama-3.1 Devanagari (37.4)", 37.4, round(_ll["by_script"]["hi"], 1))
 check("Urdu models Devanagari min (19.0)", 19.0, round(min(C[m]["by_script"]["hi"] for m in (_ql, _al)), 1)); check("... max (19.2)", 19.2, round(max(C[m]["by_script"]["hi"] for m in (_ql, _al)), 1))
 check("Urdu models Urdu script min (10.7)", 10.7, round(min(C[m]["by_script"]["ur"] for m in (_ql, _al)), 1)); check("... max (13.5)", 13.5, round(max(C[m]["by_script"]["ur"] for m in (_ql, _al)), 1))
+check("Words without D1, mean (17.4)", 17.4, round(X["words3_mean"], 1)); check("Words mean (21.2) for that sentence", 21.2, round(X["all_word_mean"]["words4"], 1))
+check("full-call accuracy costs at most (3.7)", 3.7, round(X["call_gap"], 1))
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

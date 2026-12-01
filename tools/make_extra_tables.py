@@ -17,15 +17,15 @@ r = json.load(open("results/v1/extra.json", encoding="utf-8"))
 key = lambda m: META.get(m, ("", "", 99))[2]
 models = sorted(r["models"], key=key)
 
-lines = ["\\begin{tabular}{@{}llrrrrrrrr@{}}", "\\toprule",
-         "Model & Size & Words & All 10 & Digits & A0 grouped & A0 plain & JSON & Tool & Clustered CI\\\\", "\\midrule"]
+lines = ["\\begin{tabular}{@{}llrrrrrrrrrr@{}}", "\\toprule",
+         "Model & Size & Words & No D1 & Call & All 10 & Digits & A0 grp. & A0 plain & JSON & Tool & Clustered CI\\\\", "\\midrule"]
 for m in models:
     name, size, _ = META.get(m, (m, "", 99))
     a, v, g, c = r["all_word"][m], r["validity"][m], r["a0_format"][m], r["ci"][m]
-    lines.append(f"{name} & {size} & {a['words4']:.1f} & {a['words10']:.1f} & {a['digits']:.1f} & {g['grouped']:.1f} & {g['plain']:.1f} & "
+    lines.append(f"{name} & {size} & {a['words4']:.1f} & {r['words3'][m]:.1f} & {r['call'][m]:.1f} & {a['words10']:.1f} & {a['digits']:.1f} & {g['grouped']:.1f} & {g['plain']:.1f} & "
                  f"{v['valid_json']:.1f} & {v['tool_ok']:.1f} & [{c['cluster'][0]:.1f}, {c['cluster'][1]:.1f}]\\\\")
 mw, mg = r["all_word_mean"], r["a0_format_mean"]
-lines += ["\\midrule", f"Mean & & {mw['words4']:.1f} & {mw['words10']:.1f} & {mw['digits']:.1f} & {mg['grouped']:.1f} & {mg['plain']:.1f} & & & \\\\",
+lines += ["\\midrule", f"Mean & & {mw['words4']:.1f} & {r['words3_mean']:.1f} & & {mw['words10']:.1f} & {mw['digits']:.1f} & {mg['grouped']:.1f} & {mg['plain']:.1f} & & & \\\\",
           "\\bottomrule", "\\end{tabular}"]
 open(os.path.join(out, "extra_models.tex"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 

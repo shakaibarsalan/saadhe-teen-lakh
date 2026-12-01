@@ -86,6 +86,38 @@
   "words10": 28.21948717948718,
   "digits": 88.21538461538461
  },
+ "words3": {
+  "Qwen/Qwen3-1.7B": 0.5777777777777777,
+  "Qwen/Qwen3-4B": 5.377777777777778,
+  "Qwen/Qwen3-8B": 21.733333333333334,
+  "Qwen/Qwen3.5-2B": 0.9333333333333333,
+  "Qwen/Qwen3.5-4B": 4.311111111111111,
+  "Qwen/Qwen3.5-9B": 16.0,
+  "enstazao/Qalb-1.0-8B-Instruct": 9.777777777777779,
+  "google/gemma-4-12B-it": 55.644444444444446,
+  "google/gemma-4-E2B-it": 26.711111111111112,
+  "google/gemma-4-E4B-it": 40.888888888888886,
+  "large-traversaal/Alif-1.0-8B-Instruct": 7.022222222222222,
+  "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct": 23.955555555555556,
+  "unsloth/Llama-3.1-8B-Instruct": 13.822222222222223
+ },
+ "call": {
+  "Qwen/Qwen3-1.7B": 4.333333333333333,
+  "Qwen/Qwen3-4B": 9.866666666666667,
+  "Qwen/Qwen3-8B": 25.2,
+  "Qwen/Qwen3.5-2B": 2.8,
+  "Qwen/Qwen3.5-4B": 9.2,
+  "Qwen/Qwen3.5-9B": 21.866666666666667,
+  "enstazao/Qalb-1.0-8B-Instruct": 11.7,
+  "google/gemma-4-12B-it": 61.06666666666667,
+  "google/gemma-4-E2B-it": 28.033333333333335,
+  "google/gemma-4-E4B-it": 37.93333333333333,
+  "large-traversaal/Alif-1.0-8B-Instruct": 11.5,
+  "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct": 20.9,
+  "unsloth/Llama-3.1-8B-Instruct": 20.466666666666665
+ },
+ "words3_mean": 17.442735042735045,
+ "call_gap": 3.700000000000003,
  "validity": {
   "Qwen/Qwen3-1.7B": {
    "valid_json": 99.97948717948718,
