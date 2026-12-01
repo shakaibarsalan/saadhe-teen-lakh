@@ -139,7 +139,7 @@ def time_error(it, pred):
         return "minutes wrong"
     kind, hh, mm = it["meta"].get("kind"), it["meta"].get("hour"), it["meta"].get("minute")
     if kind == "bajne_mein" and pm == mm and (ph - gh) % 12 == 1:
-        return "'bajne mein' (to) read as past"
+        return "bajne mein (to) read as past"
     if pm == 0 and gm != 0:
         return "minutes dropped (on the hour)"
     if pm == gm:
@@ -312,8 +312,8 @@ def main():
     from matplotlib.ticker import NullFormatter
     # Okabe-Ito colours (colour-blind safe); E2B/E4B at Google's effective sizes; open models only
     fam_style = {"Qwen3": ("#0072B2", "o"), "Qwen3.5": ("#E69F00", "s"), "Gemma 4": ("#009E73", "^"),
-                 "Llama-3.1 and Urdu-tuned": ("#D55E00", "D"), "Hindi-tuned": ("#CC79A7", "v")}
-    grp = lambda m: "Llama-3.1 and Urdu-tuned" if META.get(m, (0, ""))[1] in ("Urdu-tuned", "Llama-3.1 and Urdu-tuned") else META.get(m, (0, ""))[1]
+                 "Llama-3.1": ("#56B4E9", "P"), "Urdu-tuned (Llama-3.1)": ("#D55E00", "D"), "Hindi-tuned": ("#CC79A7", "v")}
+    grp = lambda m: {"Urdu-tuned": "Urdu-tuned (Llama-3.1)", "Llama-3.1 and Urdu-tuned": "Llama-3.1"}.get(META.get(m, (0, ""))[1], META.get(m, (0, ""))[1])
     plt.rcParams.update({"font.size": 8})
     fig, ax = plt.subplots(figsize=(3.3, 2.6))
     handles = []
@@ -321,7 +321,7 @@ def main():
         ms = sorted((META[m][2], m) for m in order if grp(m) == fam)
         if not ms:
             continue
-        xs = [x * (1 + 0.05 * j) if fam == "Llama-3.1 and Urdu-tuned" else x for j, (x, _) in enumerate(ms)]   # three 8B models
+        xs = [x * (1 + 0.05 * (j + (1 if fam == "Urdu-tuned (Llama-3.1)" else 0))) if fam in ("Llama-3.1", "Urdu-tuned (Llama-3.1)") else x for j, (x, _) in enumerate(ms)]   # three 8B models side by side
         ls_w = "-" if fam in ("Qwen3", "Qwen3.5", "Gemma 4") else "none"
         ax.plot(xs, [res["complete"][m]["words"] for _, m in ms], marker=mk, color=col, ls=ls_w, ms=4)
         ax.plot(xs, [res["complete"][m]["digits"] for _, m in ms], marker=mk, color=col, ls="--" if ls_w == "-" else "none",
@@ -339,7 +339,7 @@ def main():
     ax.set_ylim(0, 102)
     ax.set_yticks(range(0, 101, 20))
     ax.grid(alpha=0.3)
-    ax.legend(handles=handles, fontsize=7, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.22), frameon=False,
+    ax.legend(handles=handles, fontsize=7, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.30), frameon=False,
               handlelength=1.6, columnspacing=1.0)
     fig.tight_layout()
     for fp in ("paper/figs/scaling_v1.pdf", "paper-iclr/figs/scaling_v1.pdf"):   # ACL and ICLR versions

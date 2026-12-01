@@ -83,8 +83,8 @@ check("A4 fraction misread", 46, round(tax("taxonomy_open", "A4_frac_scale", "fr
 check("T2 minutes dropped", 41, round(tax("taxonomy_open", "T2_frac_clock", "minutes dropped (on the hour)")), 0.5)
 check("D1 read as today", 52, round(tax("taxonomy_open", "D1_deixis_tense", "read as today")), 0.5)
 check("D1 tense flipped", 18, round(tax("taxonomy_open", "D1_deixis_tense", "tense flipped (past<->future)")), 0.5)
-check("T3 bajne mein as past, open models (26)", 26, round(tax("taxonomy_open", "T3_minutes", "'bajne mein' (to) read as past")), 0.5)
-check("frontier T3 'bajne mein' as past", 37, round(tax("taxonomy_frontier", "T3_minutes", "'bajne mein' (to) read as past")), 0.5)
+check("T3 bajne mein as past, open models (26)", 26, round(tax("taxonomy_open", "T3_minutes", "bajne mein (to) read as past")), 0.5)
+check("frontier T3 'bajne mein' as past", 37, round(tax("taxonomy_frontier", "T3_minutes", "bajne mein (to) read as past")), 0.5)
 # gpt-oss real-date answers on D items of the subset
 oss = an.load(["results/raw/api/out_kaggle__gpt-oss-120b.jsonl"])["kaggle:gpt-oss-120b"]
 dids = [i for i in an.SUBSET if an.ITEMS[i]["category"].startswith("D")]
@@ -353,4 +353,14 @@ for _m, _o in _runs.items():
                 except Exception:
                     pass
 check("Roman T0 errors across open models (436)", 436, _rt0, 0.5); check("... exactly 12 h off (334)", 334, _h12, 0.5)
+with contextlib.redirect_stdout(io.StringIO()):
+    _rp.run_path("tools/analyze_overlap.py")
+OV = json.load(open("results/v1/overlap.json", encoding="utf-8"))["all three"]
+check("adapter, phrase unseen (81.1)", 81.1, round(OV["all"]["unseen"]["acc"], 1)); check("... seen (96.0)", 96.0, round(OV["all"]["seen"]["acc"], 1))
+check("abstract: 81% where the phrase never occurred (81)", 81, round(OV["all"]["unseen"]["acc"]), 0.5)
+check("A4 unseen (99.3)", 99.3, round(OV["A4"]["unseen"]["acc"], 1)); check("T2 unseen (100)", 100, round(OV["T2"]["unseen"]["acc"], 1))
+check("A1-A3 unseen min (64.1)", 64.1, round(min(OV[c]["unseen"]["acc"] for c in ("A1", "A2", "A3")), 1)); check("... max (67.7)", 67.7, round(max(OV[c]["unseen"]["acc"] for c in ("A1", "A2", "A3")), 1))
+check("Llama-3.1 Devanagari (37.4)", 37.4, round(_ll["by_script"]["hi"], 1))
+check("Urdu models Devanagari min (19.0)", 19.0, round(min(C[m]["by_script"]["hi"] for m in (_ql, _al)), 1)); check("... max (19.2)", 19.2, round(max(C[m]["by_script"]["hi"] for m in (_ql, _al)), 1))
+check("Urdu models Urdu script min (10.7)", 10.7, round(min(C[m]["by_script"]["ur"] for m in (_ql, _al)), 1)); check("... max (13.5)", 13.5, round(max(C[m]["by_script"]["ur"] for m in (_ql, _al)), 1))
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

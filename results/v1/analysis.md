@@ -77,7 +77,7 @@ Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900
 - **T0_digits** (717 errors): AM/PM (12 h) 62%; hour misread 22%; missing field 6%; hour off by one 4%; unparseable time 3%; no valid JSON call 1%; minutes wrong 1%; paune hour not decremented 0%; other 0%; minutes dropped (on the hour) 0%; hour off by one + AM/PM 0%
 - **T1_plain_clock** (2812 errors): hour misread 54%; hour off by one 23%; minutes wrong 7%; missing field 5%; other 5%; AM/PM (12 h) 4%; hour off by one + AM/PM 1%; no valid JSON call 1%; unparseable time 0%
 - **T2_frac_clock** (7636 errors): minutes dropped (on the hour) 41%; minutes wrong 40%; other 6%; hour misread 5%; hour off by one 4%; missing field 2%; no valid JSON call 0%; unparseable time 0%; AM/PM (12 h) 0%; paune hour not decremented 0%; hour off by one + AM/PM 0%
-- **T3_minutes** (7375 errors): 'bajne mein' (to) read as past 26%; other 21%; minutes dropped (on the hour) 19%; minutes wrong 19%; hour misread 5%; hour off by one 4%; unparseable time 4%; missing field 2%; AM/PM (12 h) 0%; no valid JSON call 0%; hour off by one + AM/PM 0%
+- **T3_minutes** (7375 errors): bajne mein (to) read as past 26%; other 21%; minutes dropped (on the hour) 19%; minutes wrong 19%; hour misread 5%; hour off by one 4%; unparseable time 4%; missing field 2%; AM/PM (12 h) 0%; no valid JSON call 0%; hour off by one + AM/PM 0%
 
 ## 4. Error taxonomy (frontier models, subset): share of errors per category
 
@@ -93,4 +93,4 @@ Frontier models (subset: 3,900 items, 300 per category, minus 0 stale ids = 3900
 - **T0_digits** (6 errors): no valid JSON call 83%; missing field 17%
 - **T1_plain_clock** (12 errors): hour misread 33%; no valid JSON call 25%; missing field 25%; hour off by one 17%
 - **T2_frac_clock** (146 errors): minutes wrong 52%; other 25%; minutes dropped (on the hour) 10%; hour off by one 8%; no valid JSON call 2%; hour misread 1%; paune hour not decremented 1%; missing field 1%
-- **T3_minutes** (169 errors): minutes dropped (on the hour) 46%; 'bajne mein' (to) read as past 37%; minutes wrong 11%; no valid JSON call 2%; other 2%; missing field 1%; hour misread 1%
+- **T3_minutes** (169 errors): minutes dropped (on the hour) 46%; bajne mein (to) read as past 37%; minutes wrong 11%; no valid JSON call 2%; other 2%; missing field 1%; hour misread 1%

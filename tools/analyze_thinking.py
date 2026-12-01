@@ -101,11 +101,11 @@ def main():
         g = lambda k, c: js[model].get(k, {}).get(c)
         f = lambda v: "--" if v is None else f"{v:.1f}"
         rows.append(f"{NAMES.get(model, model)} & {f(g('all', 'off'))} & {f(g('all', 'on'))} & {f(g('rom', 'off'))} & {f(g('rom', 'on'))} & "
-                    f"{f(g('A1', 'on'))} & {f(g('A4', 'on'))} & {f(g('T2', 'on'))} & {f(g('D1', 'on'))} & {acc['all'][3]} \\\\")
+                    + " & ".join(f"{f(g(c, 'off'))}/{f(g(c, 'on'))}" for c in ("A1", "A4", "T2", "D1")) + f" & {acc['all'][3]} \\\\")
     open("results/v1/thinking.md", "w", encoding="utf-8").write("\n".join(report) + "\n")
     json.dump(js, open("results/v1/thinking.json", "w", encoding="utf-8"), indent=1)
     tex = ["\\begin{tabular}{@{}lrrrrrrrrr@{}}", "\\toprule",
-           " & \\multicolumn{2}{c}{all four} & \\multicolumn{2}{c}{Roman} & \\multicolumn{4}{c}{thinking on, by category} & \\\\",
+           " & \\multicolumn{2}{c}{all four} & \\multicolumn{2}{c}{Roman} & \\multicolumn{4}{c}{by category, off/on} & \\\\",
            "Model & off & on & off & on & A1 & A4 & T2 & D1 & trunc. \\\\", "\\midrule", *rows, "\\bottomrule", "\\end{tabular}"]
     open("paper-iclr/tables/thinking.tex", "w", encoding="utf-8").write("\n".join(tex) + "\n")
     print("\n".join(report))

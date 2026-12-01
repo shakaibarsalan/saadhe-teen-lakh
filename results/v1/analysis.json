@@ -1899,7 +1899,7 @@
   },
   "T3_minutes": {
    "minutes wrong": 1367,
-   "'bajne mein' (to) read as past": 1908,
+   "bajne mein (to) read as past": 1908,
    "other": 1560,
    "minutes dropped (on the hour)": 1382,
    "hour off by one": 279,
@@ -2047,7 +2047,7 @@
    "missing field": 2,
    "hour misread": 1,
    "minutes wrong": 19,
-   "'bajne mein' (to) read as past": 63,
+   "bajne mein (to) read as past": 63,
    "minutes dropped (on the hour)": 78,
    "no valid JSON call": 3,
    "other": 3
