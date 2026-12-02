@@ -16,8 +16,69 @@ from math import sqrt
 _THINK = re.compile(r"<think>.*?</think>", re.S)
 
 
+_GEMMA_CALL = re.compile(r"<\|tool_call>\s*call:([A-Za-z_][\w.-]*)\s*\{")
+_GQ = '<|"|>'
+
+
+def _gemma_value(t, i):
+    """One value of Gemma 4's native call syntax at t[i]: <|"|>string<|"|>, {k:v,...}, [v,...] or a bare scalar."""
+    if t.startswith(_GQ, i):
+        j = t.find(_GQ, i + len(_GQ))
+        if j == -1:
+            raise ValueError("unclosed string")
+        return t[i + len(_GQ):j], j + len(_GQ)
+    if t[i] == "{":
+        obj, i = {}, i + 1
+        while True:
+            while t[i] in " ,\n":
+                i += 1
+            if t[i] == "}":
+                return obj, i + 1
+            k = t.find(":", i)
+            key = t[i:k].strip().strip('"')
+            obj[key], i = _gemma_value(t, k + 1)
+    if t[i] == "[":
+        arr, i = [], i + 1
+        while True:
+            while t[i] in " ,\n":
+                i += 1
+            if t[i] == "]":
+                return arr, i + 1
+            v, i = _gemma_value(t, i)
+            arr.append(v)
+    j = i
+    while j < len(t) and t[j] not in ",}]":
+        j += 1
+    raw = t[i:j].strip()
+    low = raw.lower()
+    if low in ("true", "false"):
+        return low == "true", j
+    if low in ("null", "none"):
+        return None, j
+    try:
+        return (int(raw) if re.fullmatch(r"-?\d+", raw) else float(raw)), j
+    except ValueError:
+        return raw, j
+
+
+def gemma_native_call(text: str):
+    """Gemma 4's native tool call, '<|tool_call>call:send_money{amount:1000,recipient:<|"|>Bilal<|"|>}<tool_call|>',
+    as {"name": ..., "arguments": {...}}; None if there is no such call or it does not parse."""
+    m = _GEMMA_CALL.search(text or "")
+    if not m:
+        return None
+    try:
+        args, _ = _gemma_value(text, m.end() - 1)
+    except (ValueError, IndexError):
+        return None
+    return {"name": m.group(1), "arguments": args}
+
+
 def extract_call(text: str):
     t = _THINK.sub("", text or "")
+    g = gemma_native_call(t)
+    if g:
+        return g
     t = t.replace("```json", "```").strip()
     start = t.find("{")
     while start != -1:
