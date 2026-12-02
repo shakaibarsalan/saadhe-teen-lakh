@@ -31,9 +31,13 @@ from transformers import AutoTokenizer, AutoModelForCausalLM
 mid, dtype, bs, budget, items_path, OUT = sys.argv[1], sys.argv[2], int(sys.argv[3]), float(sys.argv[4]), sys.argv[5], sys.argv[6]
 skip = set(json.loads(sys.argv[7])) if len(sys.argv) > 7 else set()
 FMT = sys.argv[8] if len(sys.argv) > 8 else "chat"   # "chat" | "alpaca" (Alif) | "think" (thinking on, sampled) | "llama3" (plain Llama-3 format, as for Qalb: no injected "Today Date")
-MAX_NEW = 3072 if FMT == "think" else 128
-GEN = dict(do_sample=True, temperature=0.6, top_p=0.95, top_k=20) if FMT == "think" else dict(do_sample=False)   # Qwen3 thinking-mode recommendation
-torch.manual_seed(0)
+# round 3 (2 Dec): "sample:SEED" = thinking off, sampled exactly like the thinking runs (decoding confound);
+# "tools" = the model's native tool-calling chat template (items carry "system_native" and "tools")
+SEED = int(FMT.split(":")[1]) if FMT.startswith("sample:") else 0
+MAX_NEW = 3072 if FMT == "think" else 192 if FMT == "tools" else 128
+GEN = (dict(do_sample=True, temperature=0.6, top_p=0.95, top_k=20) if FMT == "think" or FMT.startswith("sample")
+       else dict(do_sample=False))   # Qwen3 thinking-mode recommendation
+torch.manual_seed(SEED)
 items = [json.loads(l) for l in open(items_path, encoding="utf-8")]
 items = [it for it in items if it["id"] not in skip]
 log = open(f"{OUT}/run_log.txt", "a")
@@ -42,7 +46,7 @@ ngpu = torch.cuda.device_count()
 max_memory = {i: ("12GiB" if i == 0 else "13GiB") for i in range(ngpu)}
 max_memory["cpu"] = "1GiB"
 
-slug = mid.replace("/", "__")
+slug = mid.replace("/", "__") + ("__" + FMT.replace(":", "") if FMT.startswith("sample") or FMT == "tools" else "")
 out_path = f"{OUT}/out_{slug}.jsonl"
 done = set()
 if os.path.exists(out_path):
@@ -72,6 +76,10 @@ try:
               "<|start_header_id|>user<|end_header_id|>" + NL2 + "{u}<|eot_id|>"
               "<|start_header_id|>assistant<|end_header_id|>" + NL2)
     eos = [tok.eos_token_id]
+    gce = getattr(model.generation_config, "eos_token_id", None)   # end-of-turn ids the model's own config lists (Gemma 4 12B
+    for e in (gce if isinstance(gce, list) else [gce]):              # never stopped without them); greedy text is unchanged
+        if isinstance(e, int) and e not in eos:
+            eos.append(e)
     if not tok.chat_template or FMT == "llama3":
         print("using the plain Llama-3 format (base is Llama-3.1)", flush=True)
         eot = tok.convert_tokens_to_ids("<|eot_id|>")
@@ -87,6 +95,9 @@ try:
             return (tok.bos_token or "") + ALPACA.format(s=it["system"], u=it["user"])
         if not tok.chat_template or FMT == "llama3":
             return LLAMA3.format(s=it["system"], u=it["user"])
+        if FMT == "tools":
+            msgs = [{"role": "system", "content": it["system_native"]}, {"role": "user", "content": it["user"]}]
+            return tok.apply_chat_template(msgs, tools=it["tools"], tokenize=False, add_generation_prompt=True, enable_thinking=False)
         msgs = [{"role": "system", "content": it["system"]}, {"role": "user", "content": it["user"]}]
         try:
             return tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True, enable_thinking=(FMT == "think"))
@@ -106,9 +117,9 @@ try:
             tb = time.time()
             with torch.no_grad():
                 gen = model.generate(**enc, max_new_tokens=MAX_NEW, **GEN, pad_token_id=tok.pad_token_id, eos_token_id=eos)
-            texts = tok.batch_decode(gen[:, enc["input_ids"].shape[1]:], skip_special_tokens=True)
+            texts = tok.batch_decode(gen[:, enc["input_ids"].shape[1]:], skip_special_tokens=(FMT != "tools"))   # native calls (Gemma 4) use special tokens
             for (it, _), txt in zip(batch, texts):
-                f.write(json.dumps({"id": it["id"], "model": mid, "dtype": dtype, "out": txt}, ensure_ascii=False) + "\n")
+                f.write(json.dumps({"id": it["id"], "model": mid, "dtype": dtype, "out": txt, **({"fmt": FMT} if FMT != "chat" else {})}, ensure_ascii=False) + "\n")
             f.flush()
             if b == 0:
                 print("sample:", texts[0][:200], flush=True)
