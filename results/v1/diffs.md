@@ -1,0 +1,50 @@
+# Paired differences (bootstrap over specifications, 2,000 draws)
+
+| comparison | A | B | B - A | 95% CI | n |
+|---|---|---|---|---|---|
+| Gemma 4 E2B: +table vs plain (4 core) | 30.2 | 53.4 | +23.2 | [+20.2, +26.2] | 1200 |
+| Gemma 4 E2B: +table vs plain (A1) | 8.7 | 28.3 | +19.7 | [+14.7, +24.3] | 300 |
+| Gemma 4 E2B: +table vs plain (A4) | 26.3 | 31.7 | +5.3 | [+1.7, +9.0] | 300 |
+| Gemma 4 E2B: +table vs plain (T2) | 45.0 | 78.0 | +33.0 | [+28.3, +38.0] | 300 |
+| Gemma 4 E2B: +table vs plain (D1) | 41.0 | 75.7 | +34.7 | [+27.0, +42.0] | 300 |
+| Gemma 4 E2B: normaliser vs plain (A1, A4, T2) | 26.7 | 99.8 | +73.1 | [+69.8, +76.6] | 900 |
+| Qwen3-8B: +table vs plain (4 core) | 25.5 | 48.2 | +22.8 | [+18.7, +26.6] | 1200 |
+| Qwen3-8B: +table vs plain (A1) | 4.3 | 24.0 | +19.7 | [+14.3, +25.3] | 300 |
+| Qwen3-8B: +table vs plain (A4) | 22.7 | 39.7 | +17.0 | [+11.7, +22.3] | 300 |
+| Qwen3-8B: +table vs plain (T2) | 39.0 | 75.0 | +36.0 | [+30.3, +41.7] | 300 |
+| Qwen3-8B: +table vs plain (D1) | 36.0 | 54.3 | +18.3 | [+6.3, +30.7] | 300 |
+| Qwen3-8B: normaliser vs plain (A1, A4, T2) | 22.0 | 94.0 | +72.0 | [+68.0, +76.2] | 900 |
+| Qalb-1.0 8B: +table vs plain (4 core) | 12.1 | 18.2 | +6.1 | [+3.8, +8.4] | 1200 |
+| Qalb-1.0 8B: +table vs plain (A1) | 11.7 | 18.7 | +7.0 | [+3.3, +11.0] | 300 |
+| Qalb-1.0 8B: +table vs plain (A4) | 15.3 | 13.0 | -2.3 | [-6.3, +2.0] | 300 |
+| Qalb-1.0 8B: +table vs plain (T2) | 2.0 | 8.3 | +6.3 | [+3.0, +9.7] | 300 |
+| Qalb-1.0 8B: +table vs plain (D1) | 19.3 | 32.7 | +13.3 | [+7.3, +20.0] | 300 |
+| Qalb-1.0 8B: normaliser vs plain (A1, A4, T2) | 9.7 | 94.6 | +84.9 | [+82.2, +87.3] | 900 |
+| Qwen3-4B: thinking on vs off (4 core) | 10.5 | 18.3 | +7.8 | [+5.8, +9.9] | 1200 |
+| Qwen3-4B: thinking on vs off (T2) | 6.0 | 20.0 | +14.0 | [+9.3, +19.0] | 300 |
+| Qwen3-4B: thinking on vs off (D1) | 26.0 | 40.7 | +14.7 | [+10.0, +19.7] | 300 |
+| Qwen3-8B: thinking on vs off (4 core) | 25.5 | 29.5 | +4.0 | [+1.7, +6.3] | 1200 |
+| Qwen3-8B: thinking on vs off (T2) | 39.0 | 36.7 | -2.3 | [-6.0, +1.0] | 300 |
+| Qwen3-8B: thinking on vs off (D1) | 36.0 | 47.7 | +11.7 | [+5.3, +18.3] | 300 |
+| Gemini 3.5 Flash-Lite: high thinking vs off (4 core) | 91.0 | 98.1 | +7.1 | [+5.2, +8.9] | 1200 |
+| Gemini 3.6 Flash: default thinking vs off (4 core) | 98.8 | 99.9 | +1.2 | [+0.5, +1.9] | 1200 |
+| Qwen3-8B: three-script adapter vs base (4 core) | 25.5 | 94.3 | +68.8 | [+65.0, +72.3] | 1200 |
+| Qwen3-8B adapter: all three vs ur+hi, Roman | 40.0 | 91.8 | +51.8 | [+46.8, +56.8] | 400 |
+| Qwen3-8B adapter: seed 1 vs seed 0 (4 core) | 94.3 | 94.4 | +0.1 | [-1.0, +1.2] | 1200 |
+| Qwen3-8B adapter: all three vs same size, Urdu | 86.5 | 95.0 | +8.5 | [+5.8, +11.5] | 400 |
+| Qwen3-8B adapter: all three vs same size, Devanagari | 88.5 | 96.2 | +7.8 | [+5.2, +10.5] | 400 |
+| Qwen3-8B adapter: templates held out vs trained (items with those templates) | 83.2 | 83.8 | +0.6 | [-3.2, +4.4] | 339 |
+| Full benchmark Words: Qwen3.5-9B vs Qwen3-8B | 25.6 | 23.1 | -2.5 | [-4.2, -0.7] | 3000 |
+| Full benchmark all ten: Qwen3.5-9B vs Qwen3-8B | 30.5 | 33.7 | +3.2 | [+2.1, +4.2] | 7500 |
+| Full benchmark Words: Gemma 4 E2B vs Qwen3-8B | 25.6 | 30.1 | +4.5 | [+3.1, +6.1] | 3000 |
+| Full benchmark all ten: Gemma 4 E2B vs Qwen3-8B | 30.5 | 33.1 | +2.7 | [+1.6, +3.8] | 7500 |
+
+## Three-script adapter, 1,200 core items: number phrase seen in training or not
+
+| category | seen | unseen |
+|---|---|---|
+| A1 | 87.4 (n=199) | 61.4 (n=101) |
+| A4 | 100.0 (n=149) | 99.3 (n=151) |
+| T2 | 100.0 (n=207) | 100.0 (n=93) |
+| D1 | 99.0 (n=300) | - |
+| all | 96.7 (n=855) | 88.4 (n=345) |

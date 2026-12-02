@@ -21,10 +21,10 @@ META = {
     "large-traversaal/Alif-1.0-8B-Instruct": ("Alif-1.0 (Urdu)", "8B", 11),
     "unsloth/Llama-3.1-8B-Instruct": ("Llama-3.1", "8B", 9.5),
     "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct": ("Nemotron-Mini (Hindi)", "4B", 12),
-    "kaggle:gpt-oss-120b": ("gpt-oss (low reasoning)", "120B MoE", 20),
+    "kaggle:gpt-oss-120b": ("gpt-oss (open, default reasoning)", "120B MoE", 20),   # Kaggle proxy: no reasoning_effort sent (round 3)
     "kaggle:google/gemini-3.5-flash-lite": ("Gemini 3.5 Flash-Lite", "API", 21),
-    "gemini:gemma-4-31b-it": ("Gemma 4 (free API)", "31B", 19),
-    "kaggle:google/gemini-3.6-flash": ("Gemini 3.6 Flash (thinking)", "API", 22),
+    "gemini:gemma-4-31b-it": ("Gemma 4 (open, free API)", "31B", 19),
+    "kaggle:google/gemini-3.6-flash": ("Gemini 3.6 Flash (default thinking)", "API", 22),
     "kaggle:google/gemini-3.6-flash (no thinking)": ("Gemini 3.6 Flash (no thinking)", "API", 21.5),
 }
 

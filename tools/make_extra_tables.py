@@ -25,7 +25,11 @@ for m in models:
     lines.append(f"{name} & {size} & {a['words4']:.1f} & {r['words3'][m]:.1f} & {r['call'][m]:.1f} & {a['words10']:.1f} & {a['digits']:.1f} & {g['grouped']:.1f} & {g['plain']:.1f} & "
                  f"{v['valid_json']:.1f} & {v['tool_ok']:.1f} & [{c['cluster'][0]:.1f}, {c['cluster'][1]:.1f}]\\\\")
 mw, mg = r["all_word_mean"], r["a0_format_mean"]
-lines += ["\\midrule", f"Mean & & {mw['words4']:.1f} & {r['words3_mean']:.1f} & & {mw['words10']:.1f} & {mw['digits']:.1f} & {mg['grouped']:.1f} & {mg['plain']:.1f} & & & \\\\",
+mean = lambda xs: sum(xs) / len(xs)
+mcall = mean([r["call"][m] for m in models])                       # round-3 reviewers: Mean row lacked Call/JSON/Tool
+mjson = mean([r["validity"][m]["valid_json"] for m in models])
+mtool = mean([r["validity"][m]["tool_ok"] for m in models])
+lines += ["\\midrule", f"Mean & & {mw['words4']:.1f} & {r['words3_mean']:.1f} & {mcall:.1f} & {mw['words10']:.1f} & {mw['digits']:.1f} & {mg['grouped']:.1f} & {mg['plain']:.1f} & {mjson:.1f} & {mtool:.1f} & \\\\",
           "\\bottomrule", "\\end{tabular}"]
 open(os.path.join(out, "extra_models.tex"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
