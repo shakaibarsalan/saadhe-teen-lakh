@@ -19,3 +19,16 @@ def test_qwen_tags_and_refusal():
     assert extract_call(out)["arguments"]["amount"] == 98000
     assert extract_call("I can't send money to a contact directly.<|im_end|><|endoftext|>") is None
     assert gemma_native_call('<|tool_call>call:f{a:<|"|>open') is None
+
+
+def test_qwen35_xml_call():
+    """Qwen3.5-9B in native mode (stl-r3-native, 3 Dec 2026) answers in the Qwen3-Coder XML format."""
+    out = ('<tool_call>\n<function=book_tickets>\n<parameter=event>\nشو\n</parameter>\n<parameter=count>\n23\n</parameter>\n'
+           '</function>\n</tool_call><|im_end|><|endoftext|><|endoftext|>')
+    assert extract_call(out) == {"name": "book_tickets", "arguments": {"event": "شو", "count": 23}}
+    out = ('<tool_call>\n<function=set_reminder>\n<parameter=date>\n2026-11-10\n</parameter>\n<parameter=time>\n18:45\n'
+           '</parameter>\n<parameter=text>\nbank, jana\n</parameter>\n</function>\n</tool_call>')
+    assert extract_call(out)["arguments"] == {"date": "2026-11-10", "time": "18:45", "text": "bank, jana"}
+    # cut off before the closing tags (max new tokens): the parameters that are there still count
+    assert extract_call("<tool_call>\n<function=send_money>\n<parameter=amount>\n875000\n")["arguments"] == {"amount": 875000}
+    assert extract_call("Aapne date nahi batayi hai.<|im_end|>") is None

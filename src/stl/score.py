@@ -74,9 +74,31 @@ def gemma_native_call(text: str):
     return {"name": m.group(1), "arguments": args}
 
 
+_XML_FN = re.compile(r"<function=([^>\s]+)>(.*?)(?:</function>|$)", re.S)
+_XML_PARAM = re.compile(r"<parameter=([^>\s]+)>\s*(.*?)\s*(?:</parameter>|(?=<parameter=)|$)", re.S)
+
+
+def xml_native_call(text: str):
+    """Qwen3.5's native tool call (the Qwen3-Coder XML format):
+    '<tool_call>\\n<function=send_money>\\n<parameter=amount>\\n1000\\n</parameter>\\n</function>\\n</tool_call>'.
+    Values are read like the official parser for an integer/string schema: JSON scalars (1000, 2.5, true) become numbers or
+    booleans, anything else stays a string. None if there is no such call."""
+    m = _XML_FN.search(text or "")
+    if not m:
+        return None
+    args = {}
+    for k, v in _XML_PARAM.findall(m.group(2)):
+        try:
+            val = json.loads(v)
+            args[k] = val if isinstance(val, (int, float, bool)) or val is None else v
+        except json.JSONDecodeError:
+            args[k] = v
+    return {"name": m.group(1), "arguments": args}
+
+
 def extract_call(text: str):
     t = _THINK.sub("", text or "")
-    g = gemma_native_call(t)
+    g = gemma_native_call(t) or xml_native_call(t)
     if g:
         return g
     t = t.replace("```json", "```").strip()

@@ -1,0 +1,8 @@
+{"id": "D1-0049-hi#tools", "model": "Qwen/Qwen3-1.7B", "dtype": "fp16", "out": "{\"name\": \"add_calendar_entry\", \"arguments\": {\"date\": \"2026-11-08\", \"title\": \"Banking\"}}", "fmt": "sample:1"}
+{"id": "A1-0050-ur#tools", "model": "Qwen/Qwen3-1.7B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"بلال\", \"amount\": 100000}}", "fmt": "sample:1"}
+{"id": "A1-0050-rom#tools", "model": "Qwen/Qwen3-1.7B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Bilal\", \"amount\": 1000}}", "fmt": "sample:1"}
+{"id": "A1-0050-hi#tools", "model": "Qwen/Qwen3-1.7B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 10000}}", "fmt": "sample:1"}
+{"id": "A1-0000-ur#tools", "model": "Qwen/Qwen3-1.7B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"حمزہ\", \"amount\": 13000}}", "fmt": "sample:1"}
+{"id": "A1-0000-hi#tools", "model": "Qwen/Qwen3-1.7B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 13000}}", "fmt": "sample:1"}
+{"id": "A4-0000-ur#tools", "model": "Qwen/Qwen3-1.7B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ریحان\", \"amount\": 100000}}", "fmt": "sample:1"}
+{"id": "A1-0000-rom#tools", "model": "Qwen/Qwen3-1.7B", "dtype": "fp16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Hamza\", \"amount\": 1000}}", "fmt": "sample:1"}
