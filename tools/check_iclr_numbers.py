@@ -384,6 +384,14 @@ check("all three vs same size, Urdu (+8.5)", 8.5, round(_d("Qwen3-8B adapter: al
 check("all three vs same size, Devanagari (+7.8)", 7.8, round(_d("Qwen3-8B adapter: all three vs same size, Devanagari")["diff"], 1))
 check("both intervals exclude zero (1)", 1, int(min(_d(f"Qwen3-8B adapter: all three vs same size, {x}")["lo"] for x in ("Urdu", "Devanagari")) > 0), 0.5)
 _t8 = _d("Qwen3-8B: thinking on vs off (T2)")
+# round 4 (2 Dec)
+check("abstract: adapter where the number phrase is new (88)", 88, round(_oc["all"]["unseen"]["acc"]), 0.5)
+_fx = {k: v for k, v in DF.items() if "+table vs plain (A4)" in k}
+check("table: fraction x scale with the table, min over 3 models (13)", 13, round(min(v["b"] for v in _fx.values())), 0.5)
+check("... max (40)", 40, round(max(v["b"] for v in _fx.values())), 0.5)
+check("Roman T1, mean over open models (48.8)", 48.8, round(sum(C[m]["cells"]["T1_plain_clock|rom"] for m in C) / len(C), 1))
+check("Qwen3-8B fixes plain (25.5) vs full benchmark (25.6): plain", 25.5, round(DF["Qwen3-8B: +table vs plain (4 core)"]["a"], 1))
+check("Gemma 4 E2B fixes plain (30.2)", 30.2, round(DF["Gemma 4 E2B: +table vs plain (4 core)"]["a"], 1))
 check("thinking at 8B, T2 off (39.0)", 39.0, round(_t8["a"], 1)); check("... on (36.7)", 36.7, round(_t8["b"], 1))
 _QJ = json.load(open("results/v1/qlora.json", encoding="utf-8"))
 _qa = [k for k in _QJ if k.startswith("+ adapter")]
