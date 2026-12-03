@@ -407,4 +407,18 @@ check("Urdu models Devanagari min (19.0)", 19.0, round(min(C[m]["by_script"]["hi
 check("Urdu models Urdu script min (10.7)", 10.7, round(min(C[m]["by_script"]["ur"] for m in (_ql, _al)), 1)); check("... max (13.5)", 13.5, round(max(C[m]["by_script"]["ur"] for m in (_ql, _al)), 1))
 check("Words without D1, mean (17.4)", 17.4, round(X["words3_mean"], 1)); check("Words mean (21.2) for that sentence", 21.2, round(X["all_word_mean"]["words4"], 1))
 check("full-call accuracy costs at most (3.7)", 3.7, round(X["call_gap"], 1))
+# round 3 GPU (3 Dec): the short reference table (stl-r3-rows; tools/analyze_diffs.py, kaggle/saturday/items/stats.json)
+_s = lambda m, c: DF[f"{m}: +short table vs +table ({c})"]
+check("short table: numerals listed per request (1.2)", 1.2, round(json.load(open("kaggle/saturday/items/stats.json", encoding="utf-8"))["rows"]["numerals_listed_mean"], 1))
+check("Qwen3-8B irregular numerals, full table (24.0)", 24.0, round(_s("Qwen3-8B", "A1")["a"], 1)); check("... short table (94.7)", 94.7, round(_s("Qwen3-8B", "A1")["b"], 1))
+check("Qwen3-8B four categories, full table (48.2)", 48.2, round(_s("Qwen3-8B", "4 core")["a"], 1)); check("... short table (67.8)", 67.8, round(_s("Qwen3-8B", "4 core")["b"], 1))
+check("Qalb full table (18.2)", 18.2, round(_s("Qalb-1.0 8B", "4 core")["a"], 1)); check("... short table (35.2)", 35.2, round(_s("Qalb-1.0 8B", "4 core")["b"], 1))
+check("Gemma 4 E2B full table (53.4)", 53.4, round(_s("Gemma 4 E2B", "4 core")["a"], 1)); check("... short table (52.7)", 52.7, round(_s("Gemma 4 E2B", "4 core")["b"], 1))
+check("... interval lo (-2.8)", -2.8, round(_s("Gemma 4 E2B", "4 core")["lo"], 1)); check("... interval hi (+1.3)", 1.3, round(_s("Gemma 4 E2B", "4 core")["hi"], 1))
+check("Gemma 4 E2B irregular numerals, short table (28.3)", 28.3, round(_s("Gemma 4 E2B", "A1")["b"], 1)); check("... full table (28.3)", 28.3, round(_s("Gemma 4 E2B", "A1")["a"], 1))
+_a4 = [v for k, v in DF.items() if k.endswith("+short table vs +table (A4)")]
+check("fraction x scale with either table, min (13)", 13, round(min(min(v["a"], v["b"]) for v in _a4)), 0.5); check("... max (45)", 45, round(max(max(v["a"], v["b"]) for v in _a4)), 0.5)
+_f = DF["d1_flips"]["Qwen3-8B"]
+check("Qwen3-8B D1 broken by full table (56)", 56, _f["table"][1], 0.5); check("... by short table (56)", 56, _f["short"][1], 0.5)
+check("Qwen3-8B D1 fixed by full table (111)", 111, _f["table"][0], 0.5); check("... by short table (120)", 120, _f["short"][0], 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

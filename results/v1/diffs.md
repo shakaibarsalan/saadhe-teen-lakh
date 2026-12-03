@@ -8,18 +8,36 @@
 | Gemma 4 E2B: +table vs plain (T2) | 45.0 | 78.0 | +33.0 | [+28.3, +38.0] | 300 |
 | Gemma 4 E2B: +table vs plain (D1) | 41.0 | 75.7 | +34.7 | [+27.0, +42.0] | 300 |
 | Gemma 4 E2B: normaliser vs plain (A1, A4, T2) | 26.7 | 99.8 | +73.1 | [+69.8, +76.6] | 900 |
+| Gemma 4 E2B: +short table vs plain (4 core) | 30.2 | 52.7 | +22.4 | [+19.7, +25.3] | 1200 |
+| Gemma 4 E2B: +short table vs +table (4 core) | 53.4 | 52.7 | -0.8 | [-2.8, +1.3] | 1200 |
+| Gemma 4 E2B: +short table vs +table (A1) | 28.3 | 28.3 | +0.0 | [-6.3, +6.7] | 300 |
+| Gemma 4 E2B: +short table vs +table (A4) | 31.7 | 32.0 | +0.3 | [-3.0, +4.0] | 300 |
+| Gemma 4 E2B: +short table vs +table (T2) | 78.0 | 77.7 | -0.3 | [-3.7, +3.3] | 300 |
+| Gemma 4 E2B: +short table vs +table (D1) | 75.7 | 72.7 | -3.0 | [-5.3, -1.0] | 300 |
 | Qwen3-8B: +table vs plain (4 core) | 25.5 | 48.2 | +22.8 | [+18.7, +26.6] | 1200 |
 | Qwen3-8B: +table vs plain (A1) | 4.3 | 24.0 | +19.7 | [+14.3, +25.3] | 300 |
 | Qwen3-8B: +table vs plain (A4) | 22.7 | 39.7 | +17.0 | [+11.7, +22.3] | 300 |
 | Qwen3-8B: +table vs plain (T2) | 39.0 | 75.0 | +36.0 | [+30.3, +41.7] | 300 |
 | Qwen3-8B: +table vs plain (D1) | 36.0 | 54.3 | +18.3 | [+6.3, +30.7] | 300 |
 | Qwen3-8B: normaliser vs plain (A1, A4, T2) | 22.0 | 94.0 | +72.0 | [+68.0, +76.2] | 900 |
+| Qwen3-8B: +short table vs plain (4 core) | 25.5 | 67.8 | +42.2 | [+37.6, +47.1] | 1200 |
+| Qwen3-8B: +short table vs +table (4 core) | 48.2 | 67.8 | +19.5 | [+15.6, +23.3] | 1200 |
+| Qwen3-8B: +short table vs +table (A1) | 24.0 | 94.7 | +70.7 | [+64.3, +77.0] | 300 |
+| Qwen3-8B: +short table vs +table (A4) | 39.7 | 45.0 | +5.3 | [+1.3, +9.7] | 300 |
+| Qwen3-8B: +short table vs +table (T2) | 75.0 | 74.0 | -1.0 | [-4.3, +2.3] | 300 |
+| Qwen3-8B: +short table vs +table (D1) | 54.3 | 57.3 | +3.0 | [-1.3, +7.7] | 300 |
 | Qalb-1.0 8B: +table vs plain (4 core) | 12.1 | 18.2 | +6.1 | [+3.8, +8.4] | 1200 |
 | Qalb-1.0 8B: +table vs plain (A1) | 11.7 | 18.7 | +7.0 | [+3.3, +11.0] | 300 |
 | Qalb-1.0 8B: +table vs plain (A4) | 15.3 | 13.0 | -2.3 | [-6.3, +2.0] | 300 |
 | Qalb-1.0 8B: +table vs plain (T2) | 2.0 | 8.3 | +6.3 | [+3.0, +9.7] | 300 |
 | Qalb-1.0 8B: +table vs plain (D1) | 19.3 | 32.7 | +13.3 | [+7.3, +20.0] | 300 |
 | Qalb-1.0 8B: normaliser vs plain (A1, A4, T2) | 9.7 | 94.6 | +84.9 | [+82.2, +87.3] | 900 |
+| Qalb-1.0 8B: +short table vs plain (4 core) | 12.1 | 35.2 | +23.1 | [+19.9, +26.3] | 1200 |
+| Qalb-1.0 8B: +short table vs +table (4 core) | 18.2 | 35.2 | +17.0 | [+14.1, +19.8] | 1200 |
+| Qalb-1.0 8B: +short table vs +table (A1) | 18.7 | 57.0 | +38.3 | [+32.7, +44.0] | 300 |
+| Qalb-1.0 8B: +short table vs +table (A4) | 13.0 | 15.0 | +2.0 | [-1.7, +5.7] | 300 |
+| Qalb-1.0 8B: +short table vs +table (T2) | 8.3 | 22.7 | +14.3 | [+9.7, +19.0] | 300 |
+| Qalb-1.0 8B: +short table vs +table (D1) | 32.7 | 46.0 | +13.3 | [+7.7, +19.0] | 300 |
 | Qwen3-4B: thinking on vs off (4 core) | 10.5 | 18.3 | +7.8 | [+5.8, +9.9] | 1200 |
 | Qwen3-4B: thinking on vs off (T2) | 6.0 | 20.0 | +14.0 | [+9.3, +19.0] | 300 |
 | Qwen3-4B: thinking on vs off (D1) | 26.0 | 40.7 | +14.7 | [+10.0, +19.7] | 300 |

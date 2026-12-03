@@ -17,7 +17,11 @@ ITEMS = {}
 for line in open("data/v1/fixes/items_fixes.jsonl", encoding="utf-8"):
     it = json.loads(line)
     ITEMS[it["id"]] = it
-CONDS = ("plain", "table", "itn")
+# Round 3 (stl-r3-rows): the same 1,200 core items with the table's Numbers line cut to the request's own numerals (#rows).
+for line in open("kaggle/saturday/items/rows.jsonl", encoding="utf-8"):
+    it = json.loads(line)
+    ITEMS[it["id"]] = it
+CONDS = ("plain", "table", "itn", "rows")
 
 
 def load(path):
@@ -46,7 +50,8 @@ def main():
     report.append("Items: frontier-subset word items (A1, A4, T2, D1; 300 each). `itn` covers A1, A4, T2 only. "
                   "Value accuracy (%) with 95% Wilson interval.")
     by_model = defaultdict(dict)   # one model may be split across runs (e.g. a remainder kernel); merge, no duplicates
-    for path in sorted(glob.glob("results/raw/fixes/out_*.jsonl") + glob.glob("results/raw/fixes/*/out_*.jsonl")):
+    for path in sorted(glob.glob("results/raw/fixes/out_*.jsonl") + glob.glob("results/raw/fixes/*/out_*.jsonl")
+                       + glob.glob("results/raw/r3/stl-r3-rows*/out_*.jsonl")):
         model = next(iter(json.loads(l)["model"] for l in open(path, encoding="utf-8")), path)
         part = load(path)
         dup = set(part) & set(by_model[model])
@@ -71,7 +76,7 @@ def main():
         js[model] = {f"{k[0]}|{k[1]}": {"k": v[0], "n": v[1], "acc": 100 * v[0] / v[1]} for k, v in acc.items()}
         js[model]["plain_vs_full_agreement"] = 100 * sum(agree) / len(agree) if agree else None
         report += ["", f"## {model}", "",
-                   "| slice | plain | table | itn |", "|---|---|---|---|"]
+                   "| slice | plain | table | itn | short table (rows) |", "|---|---|---|---|---|"]
         for sl in ("all", "A1A4T2", "A1", "A4", "T2", "D1", "ur", "rom", "hi"):
             row = [sl]
             for c in CONDS:
@@ -92,11 +97,11 @@ def main():
     for m in sorted(js, key=lambda m: ORDER.index(m) if m in ORDER else 99):
         g = lambda k: js[m].get(k, {}).get("acc")
         f = lambda v: "--" if v is None else f"{v:.1f}"
-        rows.append(f"{NAMES.get(m, m)} & {f(g('all|plain'))} & {f(g('all|table'))} & {f(g('A1A4T2|plain'))} & {f(g('A1A4T2|itn'))} & "
-                    f"{f(g('rom|plain'))} & {f(g('rom|table'))} \\\\")
-    tex = ["\\begin{tabular}{@{}lrrrrrr@{}}", "\\toprule",
-           " & \\multicolumn{2}{c}{A1, A4, T2, D1} & \\multicolumn{2}{c}{A1, A4, T2} & \\multicolumn{2}{c}{Roman, all four} \\\\",
-           "Model & plain & +table & plain & normaliser & plain & +table \\\\", "\\midrule", *rows, "\\bottomrule", "\\end{tabular}"]
+        rows.append(f"{NAMES.get(m, m)} & {f(g('all|plain'))} & {f(g('all|table'))} & {f(g('all|rows'))} & {f(g('A1A4T2|plain'))} & "
+                    f"{f(g('A1A4T2|itn'))} & {f(g('rom|plain'))} & {f(g('rom|table'))} & {f(g('rom|rows'))} \\\\")
+    tex = ["\\begin{tabular}{@{}lrrrrrrrr@{}}", "\\toprule",
+           " & \\multicolumn{3}{c}{A1, A4, T2, D1} & \\multicolumn{2}{c}{A1, A4, T2} & \\multicolumn{3}{c}{Roman, all four} \\\\",
+           "Model & plain & +table & +short & plain & norm. & plain & +table & +short \\\\", "\\midrule", *rows, "\\bottomrule", "\\end{tabular}"]
     open("paper-iclr/tables/fixes.tex", "w", encoding="utf-8").write("\n".join(tex) + "\n")
     open("results/v1/fixes.md", "w", encoding="utf-8").write("\n".join(report) + "\n")
     json.dump(js, open("results/v1/fixes.json", "w", encoding="utf-8"), indent=1)

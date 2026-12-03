@@ -26,6 +26,7 @@ SUB = set(open("data/v1/frontier_subset_ids.txt", encoding="utf-8").read().split
 CORE = sorted(i for i in SUB if i[:2] in ("A1", "A4", "T2", "D1"))
 HELD_TPL = {"send4", "tix2", "rem2", "cal2"}
 B, RNG = 2000, random.Random(0)
+RNG_SHORT = random.Random(1)
 
 
 def jl(paths, key="out"):
@@ -49,7 +50,7 @@ def ok(item, text):
     return bool(text is not None and score_one(item, text)["value_ok"])
 
 
-def paired(a, b, ids, items=ITEMS, pair=lambda i: ITEMS[i]["pair_id"]):
+def paired(a, b, ids, items=ITEMS, pair=lambda i: ITEMS[i]["pair_id"], rng=None):
     """a, b: dicts id -> correct (bool). Returns acc_a, acc_b, diff (b - a) and its 95% interval, n."""
     ids = [i for i in ids if i in a and i in b]
     groups = defaultdict(list)
@@ -62,7 +63,7 @@ def paired(a, b, ids, items=ITEMS, pair=lambda i: ITEMS[i]["pair_id"]):
     draws = []
     for _ in range(B):
         sa = sb = m = 0
-        for k in (keys[RNG.randrange(len(keys))] for _ in keys):
+        for k in (keys[(rng or RNG).randrange(len(keys))] for _ in keys):
             for x, y in groups[k]:
                 sa += x
                 sb += y
@@ -90,7 +91,12 @@ for p in sorted(glob.glob("results/raw/fixes/out_*.jsonl") + glob.glob("results/
         fx[d["model"]][i] = d.get("out", "")
 NAMES = {"Qwen/Qwen3-8B": "Qwen3-8B", "google/gemma-4-E2B-it": "Gemma 4 E2B", "enstazao/Qalb-1.0-8B-Instruct": "Qalb-1.0 8B"}
 fpair = lambda i: FIX_ITEMS[i]["pair_id"]
-cats = {}
+RW_ITEMS = {json.loads(l)["id"]: json.loads(l) for l in open("kaggle/saturday/items/rows.jsonl", encoding="utf-8")}
+rw = defaultdict(dict)
+for p in sorted(glob.glob("results/raw/r3/stl-r3-rows*/out_*.jsonl")):
+    for i, d in jl([p], key=None).items():
+        rw[d["model"]][i] = d.get("out", "")
+cats, cats_short = {}, {}
 for m in ("google/gemma-4-E2B-it", "Qwen/Qwen3-8B", "enstazao/Qalb-1.0-8B-Instruct"):
     o = fx[m]
     sc = {c: {i.split("#")[0]: ok(FIX_ITEMS[i], o[i]) for i in o if i.endswith("#" + c) and i in FIX_ITEMS} for c in ("plain", "table", "itn")}
@@ -100,6 +106,18 @@ for m in ("google/gemma-4-E2B-it", "Qwen/Qwen3-8B", "enstazao/Qalb-1.0-8B-Instru
         r = add(f"{NAMES[m]}: +table vs plain ({c})", sc["plain"], sc["table"], [i for i in base if i[:2] == c], pair=lambda i: ITEMS[i]["pair_id"])
         cats[(m, c)] = r
     add(f"{NAMES[m]}: normaliser vs plain (A1, A4, T2)", sc["plain"], sc["itn"], [i for i in base if i[:2] != "D1"], pair=lambda i: ITEMS[i]["pair_id"])
+    # Round 3 (stl-r3-rows): the table with its Numbers line cut to the request's own numerals, same 1,200 base items.
+    # Own random stream (RNG_SHORT), so adding these rows leaves every earlier interval unchanged.
+    short = {i.split("#")[0]: ok(RW_ITEMS[i], o) for i, o in rw[m].items() if i.endswith("#rows") and i in RW_ITEMS}
+    add(f"{NAMES[m]}: +short table vs plain (4 core)", sc["plain"], short, base, pair=lambda i: ITEMS[i]["pair_id"], rng=RNG_SHORT)
+    add(f"{NAMES[m]}: +short table vs +table (4 core)", sc["table"], short, base, pair=lambda i: ITEMS[i]["pair_id"], rng=RNG_SHORT)
+    for c in ("A1", "A4", "T2", "D1"):
+        cats_short[(m, c)] = add(f"{NAMES[m]}: +short table vs +table ({c})", sc["table"], short, [i for i in base if i[:2] == c],
+                                 pair=lambda i: ITEMS[i]["pair_id"], rng=RNG_SHORT)
+    # D1 items fixed / broken relative to no table, by each table (quoted in the text: "breaks 56, fixes 111 / 120")
+    d1 = [i for i in base if i[:2] == "D1" and i in sc["table"] and i in short]
+    flips = lambda new: [sum(1 for i in d1 if not sc["plain"][i] and new[i]), sum(1 for i in d1 if sc["plain"][i] and not new[i])]
+    res.setdefault("d1_flips", {})[NAMES[m]] = {"table": flips(sc["table"]), "short": flips(short)}
 
 # 2. Thinking: Qwen3 4B / 8B, off (full run, greedy) vs on (sampled)
 th = defaultdict(dict)
@@ -180,20 +198,24 @@ for c in ("A1", "A4", "T2", "D1", "all"):
         cell = lambda k: f"{d[k]['acc']:.1f} (n={d[k]['n']})" if d[k]["n"] else "-"
         md.append(f"| {c} | {cell('seen')} | {cell('unseen')} |")
 num = lambda x: ("$-$" if x < 0 else "$+$") + f"{abs(x):.1f}"
-SKIP = ("+table vs plain (A1)", "+table vs plain (A4)", "+table vs plain (T2)", "+table vs plain (D1)")
+SKIP = ("+table vs plain (A1)", "+table vs plain (A4)", "+table vs plain (T2)", "+table vs plain (D1)",
+        "+short table vs +table (A4)", "+short table vs +table (T2)", "+short table vs +table (D1)")
 tex = ["\\begin{tabular}{@{}lrrrrr@{}}", "\\toprule", "Comparison: A $\\rightarrow$ B & A & B & B$-$A & 95\\% interval & $n$\\\\", "\\midrule"]
 for l, r in rows:
     if any(l.endswith(k) for k in SKIP):
         continue
     m = re.match(r"^(?P<pre>[^:]*: )?(?P<b>.+?) vs (?P<a>.+?)(?P<post> \([^)]*\)|, [A-Za-z]+)?$", l)
     lab = (m["pre"] or "") + m["a"] + " $\\rightarrow$ " + m["b"] + (m["post"] or "") if m else l
+    lab = lab.replace("+short table", "+short")
     tex.append(f"{lab} & {r['a']:.1f} & {r['b']:.1f} & {num(r['diff'])} & [{num(r['lo'])}, {num(r['hi'])}] & {r['n']}\\\\")
 tex += ["\\bottomrule", "\\end{tabular}"]
 Path("paper-iclr/tables/diffs.tex").write_text("\n".join(tex) + "\n", encoding="utf-8")
-ct = ["\\begin{tabular}{@{}lrrrrrrrr@{}}", "\\toprule", " & \\multicolumn{2}{c}{A1} & \\multicolumn{2}{c}{A4} & \\multicolumn{2}{c}{T2} & \\multicolumn{2}{c}{D1}\\\\",
-      "Model & plain & +table & plain & +table & plain & +table & plain & +table\\\\", "\\midrule"]
+ct = ["\\begin{tabular}{@{}llrrrr@{}}", "\\toprule", "Model & condition & A1 & A4 & T2 & D1\\\\"]
 for m in ("google/gemma-4-E2B-it", "Qwen/Qwen3-8B", "enstazao/Qalb-1.0-8B-Instruct"):
-    ct.append(NAMES[m] + " & " + " & ".join(f"{cats[(m, c)]['a']:.1f} & {cats[(m, c)]['b']:.1f}" for c in ("A1", "A4", "T2", "D1")) + "\\\\")
+    ct.append("\\midrule")
+    ct.append(NAMES[m] + " & plain & " + " & ".join(f"{cats[(m, c)]['a']:.1f}" for c in ("A1", "A4", "T2", "D1")) + "\\\\")
+    ct.append(" & +table & " + " & ".join(f"{cats[(m, c)]['b']:.1f}" for c in ("A1", "A4", "T2", "D1")) + "\\\\")
+    ct.append(" & +short & " + " & ".join(f"{cats_short[(m, c)]['b']:.1f}" for c in ("A1", "A4", "T2", "D1")) + "\\\\")
 ct += ["\\bottomrule", "\\end{tabular}"]
 Path("paper-iclr/tables/fixes_cats.tex").write_text("\n".join(ct) + "\n", encoding="utf-8")
 Path("results/v1/diffs.md").write_text("\n".join(md) + "\n", encoding="utf-8")
