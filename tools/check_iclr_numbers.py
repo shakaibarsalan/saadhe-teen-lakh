@@ -8,6 +8,7 @@ A DIFF means the text must be updated (e.g. after a new model run was added).
 import importlib.util
 import io
 import contextlib
+import glob
 import json
 import re
 
@@ -459,4 +460,28 @@ for _m, _sd, _g, _on in (("Qwen/Qwen3-4B", (10.0, 10.5, 10.6), 10.5, 18.3), ("Qw
     check(f"... all seeds within a point of greedy (1)", 1, int(max(abs(x - _sm[_m]["all"]["greedy"]) for x in _sm[_m]["all"]["seeds"]) <= 1.0), 0.5)
 _dev = max(abs(x - _sm[m][c]["greedy"]) for m in _sm for c in ("A1", "A4", "T2", "D1") for x in _sm[m][c]["seeds"])
 check("sampled off: largest category move from greedy (1.0)", 1.0, round(_dev, 1))
+# round 3 GPU (3 Dec): one prompt format (stl-r3-oneformat; results/v1/r3.json + raw outputs for the call rate)
+_of = {m.split("|")[0]: v for m, v in R3["oneformat"].items()}
+_A, _LL = "large-traversaal/Alif-1.0-8B-Instruct", "unsloth/Llama-3.1-8B-Instruct"
+check("one format: items (3,900)", 3900, _of[_A]["all"]["n"], 0.5)
+check("Alif Alpaca (37.2)", 37.2, round(_of[_A]["all"]["base"], 1)); check("... plain Llama 3 (27.4)", 27.4, round(_of[_A]["all"]["new"], 1))
+check("... lost (450)", 450, _of[_A]["all"]["broken"], 0.5); check("... gained (67)", 67, _of[_A]["all"]["fixed"], 0.5)
+for _c, _b, _n in (("A0", 69.0, 56.3), ("T0", 95.0, 66.3)):
+    check(f"Alif {_c} Alpaca ({_b})", _b, round(_of[_A][_c]["base"], 1)); check(f"... Llama 3 ({_n})", _n, round(_of[_A][_c]["new"], 1))
+check("Llama-3.1 plain (41.6)", 41.6, round(_of[_LL]["all"]["base"], 1)); check("... own template (42.2)", 42.2, round(_of[_LL]["all"]["new"], 1))
+check("... gained (88)", 88, _of[_LL]["all"]["fixed"], 0.5); check("... lost (66)", 66, _of[_LL]["all"]["broken"], 0.5); check("... McNemar p (0.09)", 0.09, round(_of[_LL]["all"]["p"], 2), 0.006)
+def _callrate(paths, ids=None):
+    n = k = 0
+    for p in paths:
+        for l in open(p, encoding="utf-8"):
+            if l.strip():
+                d = json.loads(l)
+                if ids is None or d["id"] in ids:
+                    n += 1
+                    k += _ec(d["out"]) is not None
+    return 100.0 * k / n
+_new = "results/raw/r3/stl-r3-oneformat/out_large-traversaal__Alif-1.0-8B-Instruct.jsonl"
+_ids = {json.loads(l)["id"] for l in open(_new, encoding="utf-8") if l.strip()}
+check("Alif plain Llama 3: replies with a tool call (79.7)", 79.7, round(_callrate([_new]), 1))
+check("... Alpaca, same items (100)", 100, round(_callrate([p for p in glob.glob("results/raw/v1full/*/out_large-traversaal__Alif-1.0-8B-Instruct.jsonl") if "__recheck" not in p], _ids), 1), 0.05)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
