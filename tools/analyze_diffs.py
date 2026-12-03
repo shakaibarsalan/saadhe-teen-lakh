@@ -203,6 +203,21 @@ for m in ("google/gemma-4-E2B-it", "Qwen/Qwen3-8B", "enstazao/Qalb-1.0-8B-Instru
     old = {i: ok(ITEMS[i], fv[i]) for i in new if i in fv}
     add(f"{NAMES[m]}: NeMo ITN input vs words (Devanagari, 9 number categories)", old, new, sorted(new), rng=RNG_NEMO)
 
+# 6. Round 3, sampled thinking off (stl-r3-sample): thinking off with the thinking runs' sampling, 3 seeds, vs greedy thinking off
+# (full v1) on the 1,200 core items. Per item the sampled score is the mean over the seeds. Own random stream (RNG_SAMPLE).
+RNG_SAMPLE = random.Random(3)
+smp = defaultdict(lambda: defaultdict(dict))
+for p in sorted(glob.glob("results/raw/r3/stl-r3-sample*/out_*__sample*.jsonl")):
+    for i, d in jl([p], key=None).items():
+        smp[d["model"]][d["fmt"]][i] = d.get("out", "")
+for m, lab in (("Qwen/Qwen3-4B", "Qwen3-4B"), ("Qwen/Qwen3-8B", "Qwen3-8B")):
+    off = full(m)
+    seeds = sorted(smp[m])
+    assert len(seeds) == 3, (m, seeds)
+    g = {i: ok(ITEMS[i], off[i]) for i in CORE if i in off}
+    sm = {i: sum(ok(ITEMS[i], smp[m][f][i]) for f in seeds) / 3 for i in CORE if all(i in smp[m][f] for f in seeds)}
+    add(f"{lab}: sampled 3-seed mean vs greedy (4 core)", g, sm, CORE, rng=RNG_SAMPLE)
+
 md = ["# Paired differences (bootstrap over specifications, 2,000 draws)", "", "| comparison | A | B | B - A | 95% CI | n |", "|---|---|---|---|---|---|"]
 md += [f"| {l} | {r['a']:.1f} | {r['b']:.1f} | {r['diff']:+.1f} | [{r['lo']:+.1f}, {r['hi']:+.1f}] | {r['n']} |" for l, r in rows]
 md += ["", "## Three-script adapter, 1,200 core items: number phrase seen in training or not", "", "| category | seen | unseen |", "|---|---|---|"]

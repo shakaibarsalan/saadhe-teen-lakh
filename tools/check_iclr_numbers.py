@@ -450,4 +450,13 @@ def _pow10(path):
     return k
 check("NeMo A6: Qwen3-8B sends a bare power of ten (86 of 100)", 86, _pow10("results/raw/r3/stl-r3-nemo/out_Qwen__Qwen3-8B.jsonl"), 0.5)
 check("... Gemma 4 E2B (64 of 100)", 64, _pow10("results/raw/r3/stl-r3-nemo/out_google__gemma-4-E2B-it.jsonl"), 0.5)
+# round 3 GPU (3 Dec): thinking off, sampled like the thinking runs (stl-r3-sample; results/v1/r3.json)
+_sm = R3["sample"]
+for _m, _sd, _g, _on in (("Qwen/Qwen3-4B", (10.0, 10.5, 10.6), 10.5, 18.3), ("Qwen/Qwen3-8B", (25.3, 25.5, 25.6), 25.5, 29.5)):
+    for _x, _y in zip(_sd, sorted(_sm[_m]["all"]["seeds"])):
+        check(f"sampled off {_m} seed ({_x})", _x, round(_y, 1))
+    check(f"... greedy ({_g})", _g, round(_sm[_m]["all"]["greedy"], 1)); check(f"... thinking on ({_on})", _on, round(_sm[_m]["all"]["on"], 1))
+    check(f"... all seeds within a point of greedy (1)", 1, int(max(abs(x - _sm[_m]["all"]["greedy"]) for x in _sm[_m]["all"]["seeds"]) <= 1.0), 0.5)
+_dev = max(abs(x - _sm[m][c]["greedy"]) for m in _sm for c in ("A1", "A4", "T2", "D1") for x in _sm[m][c]["seeds"])
+check("sampled off: largest category move from greedy (1.0)", 1.0, round(_dev, 1))
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
