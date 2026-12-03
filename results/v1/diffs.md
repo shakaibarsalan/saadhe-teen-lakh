@@ -56,6 +56,9 @@
 | Full benchmark all ten: Qwen3.5-9B vs Qwen3-8B | 30.5 | 33.7 | +3.2 | [+2.1, +4.2] | 7500 |
 | Full benchmark Words: Gemma 4 E2B vs Qwen3-8B | 25.6 | 30.1 | +4.5 | [+3.1, +6.1] | 3000 |
 | Full benchmark all ten: Gemma 4 E2B vs Qwen3-8B | 30.5 | 33.1 | +2.7 | [+1.6, +3.8] | 7500 |
+| Gemma 4 E2B: NeMo ITN input vs words (Devanagari, 9 number categories) | 49.4 | 75.3 | +25.9 | [+22.1, +29.6] | 900 |
+| Qwen3-8B: NeMo ITN input vs words (Devanagari, 9 number categories) | 45.0 | 79.7 | +34.7 | [+30.7, +38.9] | 900 |
+| Qalb-1.0 8B: NeMo ITN input vs words (Devanagari, 9 number categories) | 27.2 | 67.3 | +40.1 | [+36.2, +43.9] | 900 |
 
 ## Three-script adapter, 1,200 core items: number phrase seen in training or not
 

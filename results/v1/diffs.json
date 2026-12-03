@@ -524,5 +524,29 @@
     "acc": 100.0
    }
   }
+ },
+ "Gemma 4 E2B: NeMo ITN input vs words (Devanagari, 9 number categories)": {
+  "a": 49.44444444444444,
+  "b": 75.33333333333333,
+  "diff": 25.88888888888889,
+  "lo": 22.11111111111111,
+  "hi": 29.555555555555557,
+  "n": 900
+ },
+ "Qwen3-8B: NeMo ITN input vs words (Devanagari, 9 number categories)": {
+  "a": 45.0,
+  "b": 79.66666666666667,
+  "diff": 34.666666666666664,
+  "lo": 30.666666666666668,
+  "hi": 38.888888888888886,
+  "n": 900
+ },
+ "Qalb-1.0 8B: NeMo ITN input vs words (Devanagari, 9 number categories)": {
+  "a": 27.22222222222222,
+  "b": 67.33333333333333,
+  "diff": 40.111111111111114,
+  "lo": 36.22222222222222,
+  "hi": 43.888888888888886,
+  "n": 900
  }
 }

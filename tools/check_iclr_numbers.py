@@ -421,4 +421,33 @@ check("fraction x scale with either table, min (13)", 13, round(min(min(v["a"], 
 _f = DF["d1_flips"]["Qwen3-8B"]
 check("Qwen3-8B D1 broken by full table (56)", 56, _f["table"][1], 0.5); check("... by short table (56)", 56, _f["short"][1], 0.5)
 check("Qwen3-8B D1 fixed by full table (111)", 111, _f["table"][0], 0.5); check("... by short table (120)", 120, _f["short"][0], 0.5)
+# round 3 GPU (3 Dec): NeMo ITN output as the model input (stl-r3-nemo; tools/analyze_r3.py -> results/v1/r3.json)
+R3 = json.load(open("results/v1/r3.json", encoding="utf-8"))
+_nm = {m.split("|")[0]: v for m, v in R3["nemo"].items()}
+_Q, _G, _L = "Qwen/Qwen3-8B", "google/gemma-4-E2B-it", "enstazao/Qalb-1.0-8B-Instruct"
+check("NeMo input: gain min (26)", 26, round(min(v["all"]["gap"] for v in _nm.values())), 0.5); check("... max (40)", 40, round(max(v["all"]["gap"] for v in _nm.values())), 0.5)
+check("NeMo input: A6 min (0)", 0, round(min(v["A6"]["new"] for v in _nm.values())), 0.5); check("... max (6)", 6, round(max(v["A6"]["new"] for v in _nm.values())), 0.5)
+check("NeMo input: items (900)", 900, _nm[_Q]["all"]["n"], 0.5)
+for _m, _b, _n in ((_Q, 45.0, 79.7), (_L, 27.2, 67.3), (_G, 49.4, 75.3)):
+    check(f"NeMo input {_m}: words ({_b})", _b, round(_nm[_m]["all"]["base"], 1)); check(f"... NeMo ({_n})", _n, round(_nm[_m]["all"]["new"], 1))
+for _m, _b, _n in ((_Q, 83.0, 0.0), (_L, 26.0, 6.0), (_G, 34.0, 1.0)):
+    check(f"NeMo A6 {_m}: words ({_b})", _b, round(_nm[_m]["A6"]["base"], 1)); check(f"... NeMo ({_n})", _n, round(_nm[_m]["A6"]["new"], 1))
+for _m, _b, _n in ((_Q, 48.0, 52.0), (_G, 50.0, 50.0)):
+    check(f"NeMo T3 {_m}: words ({_b})", _b, round(_nm[_m]["T3"]["base"], 1)); check(f"... NeMo ({_n})", _n, round(_nm[_m]["T3"]["new"], 1))
+import sys as _sys
+_sys.path.insert(0, "src")
+from stl.score import extract_call as _ec, _args as _ea
+def _pow10(path):
+    k = 0
+    for l in open(path, encoding="utf-8"):
+        d = json.loads(l)
+        if d["id"].startswith("A6"):
+            v = _ea(_ec(d["out"])).get("amount")
+            try:
+                k += float(v) in (1e3, 1e4, 1e5, 1e6, 1e7)
+            except (TypeError, ValueError):
+                pass
+    return k
+check("NeMo A6: Qwen3-8B sends a bare power of ten (86 of 100)", 86, _pow10("results/raw/r3/stl-r3-nemo/out_Qwen__Qwen3-8B.jsonl"), 0.5)
+check("... Gemma 4 E2B (64 of 100)", 64, _pow10("results/raw/r3/stl-r3-nemo/out_google__gemma-4-E2B-it.jsonl"), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

@@ -189,6 +189,20 @@ res["overlap_core"] = {c: {k: {"k": v[0], "n": v[1], "acc": 100.0 * v[0] / v[1] 
 
 # outputs
 fmt = lambda r: f"{r['a']:.1f} & {r['b']:.1f} & {r['diff']:+.1f} & [{r['lo']:+.1f}, {r['hi']:+.1f}] & {r['n']}"
+# 5. Round 3, NeMo end to end (stl-r3-nemo): NeMo's Hindi ITN output as the model input, vs the raw Devanagari words (full v1
+# answers), on the 900 frontier-subset Devanagari items of the nine number categories. Own random stream (RNG_NEMO).
+RNG_NEMO = random.Random(2)
+NEMO_ITEMS = {json.loads(l)["id"]: json.loads(l) for l in open("kaggle/saturday/items/nemo.jsonl", encoding="utf-8")}
+nm = defaultdict(dict)
+for p in sorted(glob.glob("results/raw/r3/stl-r3-nemo*/out_*.jsonl")):
+    for i, d in jl([p], key=None).items():
+        nm[d["model"]][i] = d.get("out", "")
+for m in ("google/gemma-4-E2B-it", "Qwen/Qwen3-8B", "enstazao/Qalb-1.0-8B-Instruct"):
+    fv = full(m)
+    new = {i.split("#")[0]: ok(NEMO_ITEMS[i], o) for i, o in nm[m].items() if i in NEMO_ITEMS}
+    old = {i: ok(ITEMS[i], fv[i]) for i in new if i in fv}
+    add(f"{NAMES[m]}: NeMo ITN input vs words (Devanagari, 9 number categories)", old, new, sorted(new), rng=RNG_NEMO)
+
 md = ["# Paired differences (bootstrap over specifications, 2,000 draws)", "", "| comparison | A | B | B - A | 95% CI | n |", "|---|---|---|---|---|---|"]
 md += [f"| {l} | {r['a']:.1f} | {r['b']:.1f} | {r['diff']:+.1f} | [{r['lo']:+.1f}, {r['hi']:+.1f}] | {r['n']} |" for l, r in rows]
 md += ["", "## Three-script adapter, 1,200 core items: number phrase seen in training or not", "", "| category | seen | unseen |", "|---|---|---|"]
