@@ -576,4 +576,12 @@ check("+short job run twice: replies (3,600)", 3600, _tot, 0.5); check("... iden
 # abstract qualifier (user OK 3 Dec): "lifts Qwen3-8B's irregular numerals from 24 to 95% (not Gemma 4 E2B's)"
 check("abstract: Qwen3-8B A1 full table (24)", 24, round(_s("Qwen3-8B", "A1")["a"]), 0.5); check("... short table (95)", 95, round(_s("Qwen3-8B", "A1")["b"]), 0.5)
 check("abstract: Gemma 4 E2B A1 not lifted, short - full <= 0 (1)", 1, int(_s("Gemma 4 E2B", "A1")["b"] - _s("Gemma 4 E2B", "A1")["a"] <= 0), 0.5)
+# AbjadNLP abstract (200 words, tools/make_abjad.py): exactly the same numbers as the ICLR abstract, and at most 200 words
+_spec = importlib.util.spec_from_file_location("_mab", "tools/make_abjad.py")
+_mab = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_mab)
+_nums = lambda s: sorted(re.findall(r"\d+(?:\{,\}\d+|\.\d+|:\d+)?", s))
+_iclr_abs = open("paper-iclr/main.tex", encoding="utf-8").read().split("\\begin{abstract}")[1].split("\\end{abstract}")[0]
+check("ACL abstract: same numbers as the ICLR abstract (1)", 1, int(_nums(_mab.ACL_ABSTRACT) == _nums(_iclr_abs)), 0.5)
+check("ACL abstract: at most 200 words (1)", 1, int(len(_mab.ACL_ABSTRACT.split()) <= 200), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

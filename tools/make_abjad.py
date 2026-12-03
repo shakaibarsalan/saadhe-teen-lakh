@@ -60,6 +60,27 @@ def widen_tables(tex):
     return re.sub(r"\\begin\{table\}.*?\\end\{table\}", one, tex, flags=re.S)
 
 
+# AbjadNLP abstract, at most 200 words counted as round 3 did (whitespace-separated tokens of the LaTeX source; user OK
+# 3 Dec, "B 200 haan"). Same claims and numbers as the ICLR/arXiv abstract, which stays longer. If that abstract changes,
+# ICLR_ABSTRACT no longer matches and the build stops: update ACL_ABSTRACT to match first.
+ICLR_ABSTRACT = r"""Agents in Pakistan and India must turn number words into tool arguments: \rom{paune do lakh} is 175{,}000, \rom{dopahar saadhe teen baje} is 15:30, and \rom{kal} is yesterday or tomorrow by tense.
+Tool-calling benchmarks give such values mostly as digits or as text to copy.
+We present \textsc{Saadhe Teen Lakh}, a grammar-generated benchmark of 9{,}750 tool-call requests in Urdu, Roman Urdu and Hindi (Devanagari) covering irregular numerals, fractional multipliers, lakh/crore scales, clock times and tense-dependent day words, with exact, parser-checked golds.
+Thirteen open 1.7--12B models get 79--98\% of digit controls right but only 3--62\% of values in words, and Roman Urdu is the weakest script for eleven of them.
+On a subset, the open-weight Gemma~4 31B reaches 91.5\%, Gemini 3.6 Flash 98.8\% without thinking, gpt-oss-120b 55.5\%.
+Typical errors are misread numerals, dropped or misapplied fractions, and \rom{kal} resolved as today.
+For small models a reference table or thinking helps with clock times and day words far more than with amounts, although a table that lists only the request's numerals lifts Qwen3-8B's irregular numerals from 24 to 95\% (not Gemma~4 E2B's); an in-vocabulary normaliser, an upper bound, reaches 94--100\%.
+A LoRA adapter trained on a few thousand generated items lifts Qwen3-8B from 25.5 to 94.3\% on same-grammar items (88\% where the number phrase is new), while held-out numerals reach only 23--56\%."""
+ACL_ABSTRACT = r"""Agents in Pakistan and India must turn number words into tool arguments: \rom{paune do lakh} is 175{,}000, \rom{dopahar saadhe teen baje} is 15:30, and \rom{kal} is yesterday or tomorrow by tense.
+Tool-calling benchmarks mostly give such values as digits or copyable text.
+\textsc{Saadhe Teen Lakh} is a grammar-generated benchmark of 9{,}750 tool-call requests in Urdu, Roman Urdu and Hindi (Devanagari) covering irregular numerals, fractions, lakh/crore scales, clock times and tense-dependent day words, with exact, parser-checked golds.
+Thirteen open 1.7--12B models get 79--98\% of digit controls but only 3--62\% of word values right; Roman Urdu is weakest for eleven.
+On a subset, open-weight Gemma~4 31B reaches 91.5\%, Gemini 3.6 Flash 98.8\% without thinking, gpt-oss-120b 55.5\%.
+Typical errors: misread numerals, dropped or misapplied fractions, \rom{kal} read as today.
+A reference table or thinking helps small models far more on clock times and day words than on amounts, although a table that lists only the request's numerals lifts Qwen3-8B's irregular numerals from 24 to 95\% (not Gemma~4 E2B's); an in-vocabulary normaliser, an upper bound, reaches 94--100\%.
+LoRA training on a few thousand generated items lifts Qwen3-8B from 25.5 to 94.3\% on same-grammar items (88\% on new number phrases); held-out numerals reach only 23--56\%."""
+
+
 def make_abjad(tex):
     tex = rep(tex, "\\documentclass{article}\n\\usepackage{iclr2027_conference}\n",
               "\\documentclass[11pt]{article}\n\\usepackage[review]{acl}\n")
@@ -72,6 +93,12 @@ def make_abjad(tex):
     tex = rep(tex, "\\author{Anonymous authors\\\\Paper under double-blind review}", "\\author{Anonymous submission}")
     tex = rep(tex, "\\title{Saadhe Teen Lakh: Do LLM Agents Turn Hindustani\\\\Numbers, Money and Clock Times into\\\\Correct Tool Arguments?}",
               "\\title{Saadhe Teen Lakh: Do LLM Agents Turn Hindustani Numbers,\\\\Money and Clock Times into Correct Tool Arguments?}")
+    # 200-word abstract (see ACL_ABSTRACT)
+    i0 = tex.index("\\begin{abstract}\n") + len("\\begin{abstract}\n")
+    i1 = tex.index("\\end{abstract}")
+    assert tex[i0:i1].strip() == ICLR_ABSTRACT, "ICLR abstract changed: update ACL_ABSTRACT in tools/make_abjad.py"
+    assert len(ACL_ABSTRACT.split()) <= 200, len(ACL_ABSTRACT.split())
+    tex = tex[:i0] + ACL_ABSTRACT + "\n" + tex[i1:]
     # framing for an Arabic-script workshop
     tex = rep(tex, "none of these benchmarks is built around number words that the agent must convert into a value.\n",
               "none of these benchmarks is built around number words that the agent must convert into a value. Urdu is our focus: the same items in Devanagari Hindi "
