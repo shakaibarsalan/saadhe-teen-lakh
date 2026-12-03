@@ -61,6 +61,9 @@
 | Qalb-1.0 8B: NeMo ITN input vs words (Devanagari, 9 number categories) | 27.2 | 67.3 | +40.1 | [+36.2, +43.9] | 900 |
 | Qwen3-4B: sampled 3-seed mean vs greedy (4 core) | 10.5 | 10.4 | -0.1 | [-0.5, +0.2] | 1200 |
 | Qwen3-8B: sampled 3-seed mean vs greedy (4 core) | 25.5 | 25.5 | -0.0 | [-0.3, +0.2] | 1200 |
+| Gemma 4 E2B: digit twin vs words (9 number categories) | 32.5 | 99.7 | +67.1 | [+64.9, +69.5] | 2700 |
+| Gemma 4 E4B: digit twin vs words (9 number categories) | 52.0 | 100.0 | +48.0 | [+45.4, +50.7] | 2700 |
+| Gemma 4 12B: digit twin vs words (9 number categories) | 62.3 | 100.0 | +37.7 | [+35.4, +40.1] | 2700 |
 
 ## Three-script adapter, 1,200 core items: number phrase seen in training or not
 

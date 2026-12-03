@@ -501,4 +501,35 @@ for _k, _a, _b in (("words (original)", 0.0, 2.5), ("decimal + scale", 94.0, 36.
     check(f"code-mixed {_k}: Qwen3-8B ({_a})", _a, round(_cq[_k], 1)); check(f"... Gemma 4 E2B ({_b})", _b, round(_cg[_k], 1))
 check("code-mixed items (200)", 200, _cq["words (original) n"], 0.5); check("decimal form items (150)", 150, _cq["decimal + scale n"], 0.5)
 check("code-mixed: 100 A3 + 100 A4 (100)", 100, sum(1 for l in open("data/v1/codemix/items_codemix.jsonl", encoding="utf-8") if json.loads(l)["id"].startswith("A3") and json.loads(l)["id"].endswith("#cm-dig")), 0.5)
+# round 3 GPU (3 Dec): digit twins and the English control, Gemma 4 E2B/E4B/12B (stl-r3-twins-b; results/v1/r3.json)
+_GM = ("google/gemma-4-E2B-it", "google/gemma-4-E4B-it", "google/gemma-4-12B-it")
+_tw = R3["twins"]
+check("twins: items (2,700)", 2700, _tw[_GM[0]]["all"]["n"], 0.5)
+for _m, _w, _d, _f, _b in zip(_GM, (32.5, 52.0, 62.3), (99.7, 100.0, 100.0), (1815, 1296, 1019), (2, 0, 0)):
+    check(f"twins {_m}: words ({_w})", _w, round(_tw[_m]["all"]["base"], 1)); check(f"... twins ({_d})", _d, round(_tw[_m]["all"]["new"], 1))
+    check(f"... fixed ({_f})", _f, _tw[_m]["all"]["fixed"], 0.5); check(f"... broken ({_b})", _b, _tw[_m]["all"]["broken"], 0.5)
+_en = R3["english"]
+_pc = lambda m, c, s: 100.0 * _en[m][c][s]["k"] / _en[m][c][s]["n"]
+check("English: specifications per category (100)", 100, _en[_GM[0]]["A1"]["en"]["n"], 0.5)
+check("English A1, all three (100)", 100, round(min(_pc(m, "A1", "en") for m in _GM), 1), 0.05)
+for _m, _u in zip(_GM, (1.0, 15.0, 35.0)):
+    check(f"A1 Urdu script {_m} ({_u})", _u, round(_pc(_m, "A1", "ur"), 1))
+check("English T2 min (89)", 89, round(min(_pc(m, "T2", "en") for m in _GM)), 0.5); check("... max (99)", 99, round(max(_pc(m, "T2", "en") for m in _GM)), 0.5)
+check("English D1 min (99)", 99, round(min(_pc(m, "D1", "en") for m in _GM)), 0.5); check("... max (100)", 100, round(max(_pc(m, "D1", "en") for m in _GM)), 0.5)
+for _m, _v in zip(_GM, (50.0, 82.0, 87.0)):
+    check(f"English A4 {_m} ({_v})", _v, round(_pc(_m, "A4", "en"), 1))
+_EN = {json.loads(l)["id"]: json.loads(l) for l in open("kaggle/saturday/items/english.jsonl", encoding="utf-8")}
+from stl.score import score_one as _so
+_dir = {}
+for _p in sorted(glob.glob("results/raw/r3/stl-r3-twins-b*/out_*.jsonl")):
+    for _l in open(_p, encoding="utf-8"):
+        _d = json.loads(_l)
+        _it = _EN.get(_d["id"])
+        if _it and _d["id"].startswith("D1"):
+            _k = (_d["model"], _it["gold"]["arguments"]["date"] < _it["ref_date"])
+            _dir.setdefault(_k, []).append(_so(_it, _d["out"])["value_ok"])
+_da = {k: 100.0 * sum(v) / len(v) for k, v in _dir.items()}
+check("English D1 past items, min over models (98)", 98, round(min(v for (m, past), v in _da.items() if past)), 0.5)
+check("English D1 both directions, min (98)", 98, round(min(_da.values())), 0.5); check("... max (100)", 100, round(max(_da.values())), 0.5)
+check("English D1 past items per model (50)", 50, min(len(v) for (m, past), v in _dir.items() if past), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

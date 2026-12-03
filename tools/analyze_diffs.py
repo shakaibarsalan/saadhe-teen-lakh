@@ -218,6 +218,21 @@ for m, lab in (("Qwen/Qwen3-4B", "Qwen3-4B"), ("Qwen/Qwen3-8B", "Qwen3-8B")):
     sm = {i: sum(ok(ITEMS[i], smp[m][f][i]) for f in seeds) / 3 for i in CORE if all(i in smp[m][f] for f in seeds)}
     add(f"{lab}: sampled 3-seed mean vs greedy (4 core)", g, sm, CORE, rng=RNG_SAMPLE)
 
+# 7. Round 3, digit twins (stl-r3-twins-b): each frontier-subset item of the nine number categories with its quantity in plain digits,
+# vs the same request in words (full v1 answers); Gemma 4 E2B, E4B, 12B. Own random stream (RNG_TWIN).
+RNG_TWIN = random.Random(5)
+TWIN_ITEMS = {json.loads(l)["id"]: json.loads(l) for l in open("kaggle/saturday/items/twins.jsonl", encoding="utf-8")}
+tw = defaultdict(dict)
+for p in sorted(glob.glob("results/raw/r3/stl-r3-twins-b*/out_*.jsonl")):
+    for i, d in jl([p], key=None).items():
+        if i in TWIN_ITEMS:
+            tw[d["model"]][i] = d.get("out", "")
+for m, lab in (("google/gemma-4-E2B-it", "Gemma 4 E2B"), ("google/gemma-4-E4B-it", "Gemma 4 E4B"), ("google/gemma-4-12B-it", "Gemma 4 12B")):
+    fv = full(m)
+    new = {i.split("#")[0]: ok(TWIN_ITEMS[i], o) for i, o in tw[m].items()}
+    old = {i: ok(ITEMS[i], fv[i]) for i in new if i in fv}
+    add(f"{lab}: digit twin vs words (9 number categories)", old, new, sorted(new), rng=RNG_TWIN)
+
 md = ["# Paired differences (bootstrap over specifications, 2,000 draws)", "", "| comparison | A | B | B - A | 95% CI | n |", "|---|---|---|---|---|---|"]
 md += [f"| {l} | {r['a']:.1f} | {r['b']:.1f} | {r['diff']:+.1f} | [{r['lo']:+.1f}, {r['hi']:+.1f}] | {r['n']} |" for l, r in rows]
 md += ["", "## Three-script adapter, 1,200 core items: number phrase seen in training or not", "", "| category | seen | unseen |", "|---|---|---|"]
