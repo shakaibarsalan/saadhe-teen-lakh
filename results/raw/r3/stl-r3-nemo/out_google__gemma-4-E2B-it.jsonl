@@ -1,0 +1,900 @@
+{"id": "A5-0048-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 2300}}"}
+{"id": "A5-0064-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 2100}}"}
+{"id": "A1-0002-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 44000}}"}
+{"id": "A5-0003-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 3100}}"}
+{"id": "A2-0006-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 181}}"}
+{"id": "A1-0012-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 81000}}"}
+{"id": "A2-0020-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 718}}"}
+{"id": "A5-0020-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 4600}}"}
+{"id": "A2-0031-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 35752}}"}
+{"id": "A5-0031-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 1400}}"}
+{"id": "A2-0034-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 61987}}"}
+{"id": "A5-0034-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 1600}}"}
+{"id": "A4-0044-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 7500}}"}
+{"id": "A5-0066-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 2100}}"}
+{"id": "A4-0074-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 475}}"}
+{"id": "A5-0074-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 2800}}"}
+{"id": "A5-0077-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 3400}}"}
+{"id": "A4-0097-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 275}}"}
+{"id": "A5-0098-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 2400}}"}
+{"id": "A5-0017-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 3900}}"}
+{"id": "A1-0020-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 94000}}"}
+{"id": "A5-0026-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 1700}}"}
+{"id": "A2-0030-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 92700}}"}
+{"id": "A5-0036-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 4900}}"}
+{"id": "A1-0054-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 71000}}"}
+{"id": "A4-0058-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 3750}}"}
+{"id": "A5-0070-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 2300}}"}
+{"id": "A2-0077-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 705}}"}
+{"id": "A2-0092-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 7300}}"}
+{"id": "A5-0000-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 3400}}"}
+{"id": "A2-0007-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 212}}"}
+{"id": "A5-0014-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 4900}}"}
+{"id": "A1-0018-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 36000}}"}
+{"id": "A4-0036-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 950}}"}
+{"id": "A2-0043-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 47055}}"}
+{"id": "A1-0044-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 75000}}"}
+{"id": "A4-0078-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 8500}}"}
+{"id": "A1-0088-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 48000}}"}
+{"id": "A4-0007-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 3500}}"}
+{"id": "A1-0016-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 74000}}"}
+{"id": "A4-0021-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 2500}}"}
+{"id": "A5-0025-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 1900}}"}
+{"id": "A2-0029-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 48500}}"}
+{"id": "A1-0032-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 58000}}"}
+{"id": "A3-0038-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 2500000}}"}
+{"id": "A2-0052-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 688}}"}
+{"id": "A4-0059-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 6750000}}"}
+{"id": "A3-0087-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 6717000}}"}
+{"id": "A5-0094-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 2500}}"}
+{"id": "A3-0004-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 4300000}}"}
+{"id": "A3-0009-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 9107000}}"}
+{"id": "A5-0010-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 2100}}"}
+{"id": "A2-0013-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 78305}}"}
+{"id": "A3-0020-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 6900000}}"}
+{"id": "A4-0034-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 5500}}"}
+{"id": "A4-0043-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 250}}"}
+{"id": "A3-0046-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 6300000}}"}
+{"id": "A5-0058-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 4300}}"}
+{"id": "A3-0060-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 15010000}}"}
+{"id": "A4-0066-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 5750000}}"}
+{"id": "A2-0068-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 33300}}"}
+{"id": "A4-0083-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 2500}}"}
+{"id": "A3-0094-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 3600000}}"}
+{"id": "A3-0006-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1034000}}"}
+{"id": "A3-0014-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 8800000}}"}
+{"id": "A3-0019-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 7500000}}"}
+{"id": "A3-0053-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 1054000}}"}
+{"id": "A3-0058-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 5700000}}"}
+{"id": "A3-0071-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 12380000}}"}
+{"id": "A2-0083-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 94103}}"}
+{"id": "A3-0084-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 20940000}}"}
+{"id": "A3-0086-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 3700000}}"}
+{"id": "A3-0090-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 8700000}}"}
+{"id": "A5-0091-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 1700}}"}
+{"id": "A4-0094-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 1450000}}"}
+{"id": "A3-0008-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 320000}}"}
+{"id": "A2-0011-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 10300}}"}
+{"id": "A4-0015-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 15000000}}"}
+{"id": "A3-0035-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 19650000}}"}
+{"id": "A4-0048-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 150000}}"}
+{"id": "A3-0049-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 15830000}}"}
+{"id": "A5-0052-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 1500}}"}
+{"id": "A3-0072-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 17480000}}"}
+{"id": "A1-0021-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"शो\", \"count\": 78}}"}
+{"id": "A3-0022-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 1744000000}}"}
+{"id": "A6-0029-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 100000}}"}
+{"id": "A4-0041-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 4500000}}"}
+{"id": "A4-0049-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 25000000}}"}
+{"id": "A3-0062-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 15540000}}"}
+{"id": "A3-0067-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 9170000}}"}
+{"id": "A4-0005-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1000}}"}
+{"id": "A6-0032-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 10000000}}"}
+{"id": "A1-0047-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"शो\", \"count\": 82}}"}
+{"id": "A3-0051-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 14960000}}"}
+{"id": "A6-0055-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 50000}}"}
+{"id": "A6-0070-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 50000}}"}
+{"id": "A6-0080-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 10000000}}"}
+{"id": "A6-0086-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 100000}}"}
+{"id": "A6-0096-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 100000}}"}
+{"id": "A6-0015-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 250000}}"}
+{"id": "A1-0017-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"शो\", \"count\": 32}}"}
+{"id": "A6-0019-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 100000}}"}
+{"id": "A1-0027-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"शो\", \"count\": 59}}"}
+{"id": "A3-0043-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 19520000}}"}
+{"id": "A6-0051-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 100000}}"}
+{"id": "A6-0060-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 100000}}"}
+{"id": "A6-0061-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 10000000}}"}
+{"id": "A6-0089-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 250}}"}
+{"id": "A5-0038-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 3700}}"}
+{"id": "A2-0045-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 472}}"}
+{"id": "A6-0064-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 10000000}}"}
+{"id": "A2-0073-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 810}}"}
+{"id": "A6-0073-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 10000000}}"}
+{"id": "A4-0088-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 150}}"}
+{"id": "A6-0095-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 250}}"}
+{"id": "A2-0008-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 7100}}"}
+{"id": "A1-0009-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 64}}"}
+{"id": "A4-0010-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 6500}}"}
+{"id": "A2-0012-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 715}}"}
+{"id": "A5-0018-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 1100}}"}
+{"id": "A2-0019-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 47788}}"}
+{"id": "A1-0031-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 35}}"}
+{"id": "A4-0052-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 7500}}"}
+{"id": "A4-0057-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 450}}"}
+{"id": "A2-0062-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 428}}"}
+{"id": "A6-0068-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 100000}}"}
+{"id": "A6-0077-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 10000000}}"}
+{"id": "A4-0080-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 575}}"}
+{"id": "A1-0082-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 41000}}"}
+{"id": "A5-0087-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 2200}}"}
+{"id": "A4-0009-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 8750}}"}
+{"id": "A5-0012-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 1600}}"}
+{"id": "A2-0023-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 568}}"}
+{"id": "A2-0024-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 31200}}"}
+{"id": "A1-0026-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 93000}}"}
+{"id": "A4-0027-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 875}}"}
+{"id": "A4-0029-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 150}}"}
+{"id": "A5-0039-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 2500}}"}
+{"id": "A2-0047-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 85949}}"}
+{"id": "A2-0049-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 11400}}"}
+{"id": "A2-0054-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 949}}"}
+{"id": "A2-0056-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 479}}"}
+{"id": "A5-0057-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 4900}}"}
+{"id": "A4-0061-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 9500}}"}
+{"id": "A2-0067-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 317}}"}
+{"id": "A6-0067-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 250000}}"}
+{"id": "A1-0075-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 48}}"}
+{"id": "A5-0076-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 3300}}"}
+{"id": "A1-0078-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 41000}}"}
+{"id": "A4-0086-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 325}}"}
+{"id": "A5-0009-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 2200}}"}
+{"id": "A2-0035-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 35379}}"}
+{"id": "A5-0035-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 2300}}"}
+{"id": "A1-0050-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 98000}}"}
+{"id": "A5-0060-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 1500}}"}
+{"id": "A5-0062-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 4500}}"}
+{"id": "A5-0069-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 3500}}"}
+{"id": "A4-0076-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 775}}"}
+{"id": "A5-0083-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 4900}}"}
+{"id": "A5-0085-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 1100}}"}
+{"id": "A2-0091-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 44970}}"}
+{"id": "A1-0097-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 93}}"}
+{"id": "A4-0098-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 425}}"}
+{"id": "A2-0002-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 60290}}"}
+{"id": "A1-0003-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 55}}"}
+{"id": "A1-0005-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 47}}"}
+{"id": "A1-0014-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 79000}}"}
+{"id": "A2-0017-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 81200}}"}
+{"id": "A3-0024-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 520000}}"}
+{"id": "A1-0025-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"show\", \"count\": 79}}"}
+{"id": "A3-0026-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 4400000}}"}
+{"id": "A5-0040-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1900}}"}
+{"id": "A1-0041-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"show\", \"count\": 81}}"}
+{"id": "A1-0043-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"show\", \"count\": 33}}"}
+{"id": "A1-0051-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 44}}"}
+{"id": "A1-0052-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 31000}}"}
+{"id": "A5-0054-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 4700}}"}
+{"id": "A1-0056-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 99000}}"}
+{"id": "A5-0075-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 1300}}"}
+{"id": "A1-0084-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 33000}}"}
+{"id": "A2-0088-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 64800}}"}
+{"id": "A1-0090-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 63000}}"}
+{"id": "A5-0090-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1800}}"}
+{"id": "A1-0095-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 76}}"}
+{"id": "A2-0098-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 91225}}"}
+{"id": "A5-0099-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 2700}}"}
+{"id": "A5-0004-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 4500}}"}
+{"id": "A3-0005-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 7500000}}"}
+{"id": "A2-0018-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 14393}}"}
+{"id": "A5-0019-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 3600}}"}
+{"id": "A6-0021-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 100000}}"}
+{"id": "A4-0031-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 37500000}}"}
+{"id": "A3-0034-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 4700000}}"}
+{"id": "A1-0048-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 76000}}"}
+{"id": "A2-0048-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 39906}}"}
+{"id": "A3-0052-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 3300000}}"}
+{"id": "A1-0060-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 92000}}"}
+{"id": "A1-0062-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 97000}}"}
+{"id": "A2-0074-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 32640}}"}
+{"id": "A6-0081-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 10000072}}"}
+{"id": "A3-0083-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 9400000}}"}
+{"id": "A3-0089-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 3300000}}"}
+{"id": "A3-0092-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 7758000}}"}
+{"id": "A2-0097-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 80600}}"}
+{"id": "A3-0000-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 800000}}"}
+{"id": "A1-0001-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 97}}"}
+{"id": "A3-0001-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 8921000}}"}
+{"id": "T2-0002-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-16\", \"time\": \"05:15\", \"text\": \"क्लास\"}}"}
+{"id": "T2-0005-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-19\", \"time\": \"19:45\", \"text\": \"मीटिंग\"}}"}
+{"id": "A1-0007-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 41}}"}
+{"id": "A4-0008-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 725}}"}
+{"id": "A1-0011-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"show\", \"count\": 79}}"}
+{"id": "A3-0016-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 8290000}}"}
+{"id": "A1-0028-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 38000}}"}
+{"id": "A6-0036-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 230000}}"}
+{"id": "A3-0040-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 3600000}}"}
+{"id": "T1-0041-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-10\", \"time\": \"17:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "A3-0044-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 3160000}}"}
+{"id": "A1-0045-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"क्रिकेट मैच\", \"count\": 84}}"}
+{"id": "A4-0050-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 5750000}}"}
+{"id": "A4-0054-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 6500000}}"}
+{"id": "T2-0057-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-02\", \"time\": \"22:15\", \"text\": \"क्लास\"}}"}
+{"id": "A1-0061-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 85}}"}
+{"id": "A1-0071-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"show\", \"count\": 39}}"}
+{"id": "T1-0076-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-05\", \"time\": \"20:00\", \"text\": \"क्लास\"}}"}
+{"id": "T2-0077-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-13\", \"time\": \"22:15\", \"text\": \"क्लास\"}}"}
+{"id": "A3-0082-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 7270000}}"}
+{"id": "T2-0082-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-14\", \"time\": \"08:15\", \"text\": \"क्लास\"}}"}
+{"id": "A4-0001-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 105000}}"}
+{"id": "T2-0012-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-11\", \"time\": \"06:15\", \"text\": \"मीटिंग\"}}"}
+{"id": "T1-0015-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-09\", \"time\": \"11:00\", \"text\": \"क्लास\"}}"}
+{"id": "T1-0030-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-27\", \"time\": \"16:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "T1-0031-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-11\", \"time\": \"16:00\", \"text\": \"क्लास\"}}"}
+{"id": "T2-0031-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-16\", \"time\": \"19:30\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "T2-0034-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-09\", \"time\": \"14:30\", \"text\": \"क्लास\"}}"}
+{"id": "T2-0035-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-23\", \"time\": \"17:45\", \"text\": \"क्लास\"}}"}
+{"id": "T2-0036-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-11\", \"time\": \"15:30\", \"text\": \"क्लास\"}}"}
+{"id": "T1-0040-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-29\", \"time\": \"08:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "T2-0043-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-24\", \"time\": \"13:30\", \"text\": \"क्लास\"}}"}
+{"id": "A3-0057-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 18050000}}"}
+{"id": "A4-0060-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 145000}}"}
+{"id": "T1-0060-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-19\", \"time\": \"13:00\", \"text\": \"क्लास\"}}"}
+{"id": "A3-0061-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 13580000}}"}
+{"id": "T1-0062-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-09\", \"time\": \"19:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "T2-0065-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-17\", \"time\": \"21:45\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A4-0068-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 115000}}"}
+{"id": "T2-0072-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-11\", \"time\": \"05:15\", \"text\": \"मीटिंग\"}}"}
+{"id": "A3-0077-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 3600000}}"}
+{"id": "A3-0078-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 33600000}}"}
+{"id": "A6-0084-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 64000053}}"}
+{"id": "T2-0084-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-17\", \"time\": \"14:30\", \"text\": \"क्लास\"}}"}
+{"id": "A2-0086-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 29800}}"}
+{"id": "A2-0093-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 75100}}"}
+{"id": "T2-0097-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-18\", \"time\": \"11:15\", \"text\": \"क्लास\"}}"}
+{"id": "T2-0099-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-29\", \"time\": \"14:30\", \"text\": \"क्लास\"}}"}
+{"id": "A2-0014-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 987}}"}
+{"id": "T2-0030-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-03\", \"time\": \"22:45\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "T1-0037-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-25\", \"time\": \"11:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "T1-0039-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-15\", \"time\": \"10:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "A2-0042-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 2700}}"}
+{"id": "A3-0042-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 15910000}}"}
+{"id": "A4-0045-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 225}}"}
+{"id": "A3-0047-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 5631000}}"}
+{"id": "T3-0062-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-01\", \"time\": \"18:35\", \"text\": \"क्लास\"}}"}
+{"id": "A2-0064-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 766}}"}
+{"id": "A3-0065-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 19840000}}"}
+{"id": "A4-0065-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 275}}"}
+{"id": "A1-0069-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 87}}"}
+{"id": "A6-0074-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 100000}}"}
+{"id": "A1-0077-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 75}}"}
+{"id": "T1-0079-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-20\", \"time\": \"16:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "A5-0084-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 2200}}"}
+{"id": "A1-0085-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 55}}"}
+{"id": "A1-0087-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"show\", \"count\": 73}}"}
+{"id": "A1-0089-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"show\", \"count\": 54}}"}
+{"id": "A5-0092-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 2600}}"}
+{"id": "A4-0096-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 8750}}"}
+{"id": "T1-0098-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-04\", \"time\": \"06:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "A6-0000-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 100000}}"}
+{"id": "A5-0001-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 4300}}"}
+{"id": "A4-0003-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 550}}"}
+{"id": "T2-0007-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-20\", \"time\": \"14:15\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A5-0008-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 1800}}"}
+{"id": "A5-0011-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 4200}}"}
+{"id": "T2-0013-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-18\", \"time\": \"13:30\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A1-0015-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"show\", \"count\": 67}}"}
+{"id": "T1-0027-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-04\", \"time\": \"09:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A6-0031-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 100000}}"}
+{"id": "A1-0037-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"film\", \"count\": 91}}"}
+{"id": "T3-0042-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-09\", \"time\": \"06:55\", \"text\": \"क्लास\"}}"}
+{"id": "A5-0045-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 4800}}"}
+{"id": "A5-0046-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 1900}}"}
+{"id": "A6-0053-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 100000}}"}
+{"id": "A1-0057-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 89}}"}
+{"id": "T2-0058-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-14\", \"time\": \"13:30\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A4-0070-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 225}}"}
+{"id": "A1-0073-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"क्रिकेट मैच\", \"count\": 64}}"}
+{"id": "A2-0076-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 808}}"}
+{"id": "T1-0081-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-09\", \"time\": \"21:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "T3-0082-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-08\", \"time\": \"16:05\", \"text\": \"मीटिंग\"}}"}
+{"id": "T2-0088-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-20\", \"time\": \"13:30\", \"text\": \"मीटिंग\"}}"}
+{"id": "A4-0090-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 350}}"}
+{"id": "T1-0095-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-12\", \"time\": \"10:00\", \"text\": \"क्लास\"}}"}
+{"id": "T2-0096-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-21\", \"time\": \"16:30\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A2-0099-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 512}}"}
+{"id": "A2-0003-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 173}}"}
+{"id": "T1-0007-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-25\", \"time\": \"23:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "T3-0008-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-29\", \"time\": \"16:55\", \"text\": \"क्लास\"}}"}
+{"id": "A5-0015-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 4600}}"}
+{"id": "A2-0016-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 134}}"}
+{"id": "A4-0016-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 5250}}"}
+{"id": "T2-0019-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-07\", \"time\": \"14:30\", \"text\": \"मीटिंग\"}}"}
+{"id": "A4-0020-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 150000}}"}
+{"id": "A6-0028-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 10000000}}"}
+{"id": "T2-0032-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-02\", \"time\": \"19:15\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A1-0039-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 48}}"}
+{"id": "A2-0041-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 16900}}"}
+{"id": "T2-0047-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-02\", \"time\": \"19:15\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A5-0050-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 3300}}"}
+{"id": "T2-0053-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-14\", \"time\": \"13:30\", \"text\": \"क्लास\"}}"}
+{"id": "T1-0054-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-01\", \"time\": \"20:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A5-0056-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 3200}}"}
+{"id": "T3-0056-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-12-01\", \"time\": \"17:50\", \"text\": \"मीटिंग\"}}"}
+{"id": "A2-0058-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 659}}"}
+{"id": "A1-0059-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 94}}"}
+{"id": "T2-0060-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-11\", \"time\": \"15:45\", \"text\": \"मीटिंग\"}}"}
+{"id": "T1-0065-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-27\", \"time\": \"12:00\", \"text\": \"क्लास\"}}"}
+{"id": "A4-0069-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 550}}"}
+{"id": "A1-0072-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 61000}}"}
+{"id": "A5-0072-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 2800}}"}
+{"id": "T2-0076-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-14\", \"time\": \"20:30\", \"text\": \"क्लास\"}}"}
+{"id": "A5-0078-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 1200}}"}
+{"id": "T3-0080-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-09\", \"time\": \"21:40\", \"text\": \"क्लास\"}}"}
+{"id": "A6-0087-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 10000000}}"}
+{"id": "T1-0090-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-01\", \"time\": \"15:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "A4-0091-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 650}}"}
+{"id": "A6-0091-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 100000}}"}
+{"id": "A5-0093-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 2800}}"}
+{"id": "A4-0095-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 175}}"}
+{"id": "A6-0097-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 50000}}"}
+{"id": "A1-0000-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 33000}}"}
+{"id": "A2-0001-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 359}}"}
+{"id": "T1-0003-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-29\", \"time\": \"20:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "A1-0008-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 74000}}"}
+{"id": "A2-0010-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 67300}}"}
+{"id": "T3-0012-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-03\", \"time\": \"16:40\", \"text\": \"मीटिंग\"}}"}
+{"id": "T1-0016-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-23\", \"time\": \"20:00\", \"text\": \"क्लास है\"}}"}
+{"id": "A5-0021-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 4500}}"}
+{"id": "T1-0023-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-06\", \"time\": \"06:00\", \"text\": \"क्लास\"}}"}
+{"id": "T1-0024-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-07\", \"time\": \"21:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "A3-0025-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 200000}}"}
+{"id": "T2-0026-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-17\", \"time\": \"19:30\", \"text\": \"मीटिंग\"}}"}
+{"id": "T2-0027-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-09\", \"time\": \"15:15\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A5-0029-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 3500}}"}
+{"id": "T1-0029-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-18\", \"time\": \"14:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A5-0030-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 4300}}"}
+{"id": "A2-0032-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 939}}"}
+{"id": "A4-0033-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 650}}"}
+{"id": "T3-0034-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-23\", \"time\": \"11:15\", \"text\": \"क्लास\"}}"}
+{"id": "A2-0040-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 13700}}"}
+{"id": "A5-0043-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 4700}}"}
+{"id": "T2-0045-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-18\", \"time\": \"16:45\", \"text\": \"क्लास है\"}}"}
+{"id": "A5-0051-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 4500}}"}
+{"id": "A5-0055-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 2600}}"}
+{"id": "T2-0056-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-31\", \"time\": \"05:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A1-0058-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 93000}}"}
+{"id": "T2-0059-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-13\", \"time\": \"14:30\", \"text\": \"मीटिंग\"}}"}
+{"id": "A5-0061-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 1500}}"}
+{"id": "A2-0065-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 21428}}"}
+{"id": "A2-0069-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 10708}}"}
+{"id": "A2-0070-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 79457}}"}
+{"id": "A6-0071-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 10000000}}"}
+{"id": "A2-0072-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 14600}}"}
+{"id": "A4-0077-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 950}}"}
+{"id": "T3-0078-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-11\", \"time\": \"21:42\", \"text\": \"मीटिंग\"}}"}
+{"id": "T2-0079-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-29\", \"time\": \"14:30\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A5-0082-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 2300}}"}
+{"id": "T2-0083-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-09\", \"time\": \"13:30\", \"text\": \"मीटिंग\"}}"}
+{"id": "A2-0085-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 536}}"}
+{"id": "T2-0085-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-11\", \"time\": \"21:45\", \"text\": \"मीटिंग\"}}"}
+{"id": "T1-0086-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-23\", \"time\": \"09:00\", \"text\": \"क्लास\"}}"}
+{"id": "T1-0088-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-26\", \"time\": \"07:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A5-0097-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 1500}}"}
+{"id": "T1-0097-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-21\", \"time\": \"20:00\", \"text\": \"क्लास है\"}}"}
+{"id": "A1-0099-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 74}}"}
+{"id": "T1-0001-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-25\", \"time\": \"23:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "A5-0002-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 4300}}"}
+{"id": "T3-0002-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-14\", \"time\": \"14:25\", \"text\": \"क्लास\"}}"}
+{"id": "A6-0003-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 100000}}"}
+{"id": "T2-0003-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-07\", \"time\": \"13:30\", \"text\": \"क्लास\"}}"}
+{"id": "A2-0004-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 47400}}"}
+{"id": "T1-0005-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-07\", \"time\": \"10:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A4-0011-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 2500}}"}
+{"id": "T1-0011-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-15\", \"time\": \"23:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "T2-0011-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-23\", \"time\": \"17:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T1-0014-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-29\", \"time\": \"14:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A3-0015-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 5399000}}"}
+{"id": "T2-0015-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-15\", \"time\": \"17:45\", \"text\": \"मीटिंग है\"}}"}
+{"id": "T2-0017-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-20\", \"time\": \"09:15\", \"text\": \"क्लास\"}}"}
+{"id": "A2-0022-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 36700}}"}
+{"id": "A1-0023-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 77}}"}
+{"id": "T1-0025-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-13\", \"time\": \"07:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "A6-0026-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 10000000}}"}
+{"id": "T3-0026-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-27\", \"time\": \"14:15\", \"text\": \"क्लास\"}}"}
+{"id": "T2-0029-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-11\", \"time\": \"14:30\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A5-0032-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 1500}}"}
+{"id": "A2-0033-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 2548}}"}
+{"id": "A1-0034-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 46000}}"}
+{"id": "T1-0035-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-10\", \"time\": \"22:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "A1-0036-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 42000}}"}
+{"id": "T2-0037-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-22\", \"time\": \"18:15\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A4-0039-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 7500}}"}
+{"id": "T3-0040-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-21\", \"time\": \"23:20\", \"text\": \"क्लास है\"}}"}
+{"id": "A5-0041-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 1900}}"}
+{"id": "A4-0046-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 450}}"}
+{"id": "A5-0047-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1600}}"}
+{"id": "A6-0048-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 100000}}"}
+{"id": "T1-0048-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-19\", \"time\": \"06:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "A2-0051-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 46400}}"}
+{"id": "A2-0061-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 313}}"}
+{"id": "T2-0061-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-12\", \"time\": \"10:30\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A4-0063-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 775}}"}
+{"id": "A5-0063-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 3500}}"}
+{"id": "T3-0064-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-04\", \"time\": \"18:05\", \"text\": \"मीटिंग है\"}}"}
+{"id": "T2-0066-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-11\", \"time\": \"06:30\", \"text\": \"मीटिंग\"}}"}
+{"id": "T2-0068-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-13\", \"time\": \"13:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T1-0069-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-12\", \"time\": \"10:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "T2-0073-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-11\", \"time\": \"13:30\", \"text\": \"क्लास\"}}"}
+{"id": "A2-0075-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 99200}}"}
+{"id": "T1-0077-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-14\", \"time\": \"08:00\", \"text\": \"क्लास है\"}}"}
+{"id": "A2-0078-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 13453}}"}
+{"id": "A2-0080-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 3787}}"}
+{"id": "T1-0083-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-09\", \"time\": \"17:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A2-0084-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 83100}}"}
+{"id": "T3-0086-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-11\", \"time\": \"05:55\", \"text\": \"मीटिंग\"}}"}
+{"id": "T1-0089-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-20\", \"time\": \"23:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "T2-0090-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-20\", \"time\": \"14:45\", \"text\": \"क्लास\"}}"}
+{"id": "T3-0090-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-11\", \"time\": \"10:55\", \"text\": \"क्लास\"}}"}
+{"id": "T2-0091-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-05\", \"time\": \"19:30\", \"text\": \"क्लास\"}}"}
+{"id": "T2-0092-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-09\", \"time\": \"16:15\", \"text\": \"मीटिंग है\"}}"}
+{"id": "T1-0093-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-14\", \"time\": \"18:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "T3-0096-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-09\", \"time\": \"15:55\", \"text\": \"क्लास\"}}"}
+{"id": "A6-0001-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 10000000}}"}
+{"id": "T1-0004-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-31\", \"time\": \"19:00\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A2-0005-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 12142}}"}
+{"id": "T2-0006-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-03\", \"time\": \"16:30\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "T3-0006-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-23\", \"time\": \"23:15\", \"text\": \"क्लास है\"}}"}
+{"id": "T2-0008-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-31\", \"time\": \"13:30\", \"text\": \"क्लास है\"}}"}
+{"id": "T1-0009-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-08\", \"time\": \"23:00\", \"text\": \"क्लास है\"}}"}
+{"id": "T2-0010-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-06\", \"time\": \"18:45\", \"text\": \"मीटिंग\"}}"}
+{"id": "A6-0011-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 100000}}"}
+{"id": "A4-0012-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 5750}}"}
+{"id": "A1-0013-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 34}}"}
+{"id": "A5-0013-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 3200}}"}
+{"id": "T1-0013-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-10\", \"time\": \"07:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T2-0016-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-03\", \"time\": \"23:30\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A4-0018-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 4500}}"}
+{"id": "A4-0019-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 5750}}"}
+{"id": "A1-0022-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 59000}}"}
+{"id": "A5-0022-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 1600}}"}
+{"id": "A3-0023-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 2776000}}"}
+{"id": "A5-0024-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1300}}"}
+{"id": "T2-0024-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-06\", \"time\": \"14:30\", \"text\": \"क्लास है\"}}"}
+{"id": "A2-0025-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 6700}}"}
+{"id": "T2-0025-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-29\", \"time\": \"18:45\", \"text\": \"क्लास है\"}}"}
+{"id": "A5-0028-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 2100}}"}
+{"id": "A1-0033-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"क्रिकेट मैच\", \"count\": 83}}"}
+{"id": "T1-0033-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-25\", \"time\": \"12:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "T1-0036-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-10\", \"time\": \"07:00\", \"text\": \"क्लास है\"}}"}
+{"id": "A2-0037-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 98321}}"}
+{"id": "A2-0039-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 48100}}"}
+{"id": "A1-0040-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 61000}}"}
+{"id": "A3-0041-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 9150000}}"}
+{"id": "A2-0044-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 17700}}"}
+{"id": "A1-0046-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 44000}}"}
+{"id": "T1-0046-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-31\", \"time\": \"22:00\", \"text\": \"मीटिंग है\"}}"}
+{"id": "A5-0049-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 1500}}"}
+{"id": "T1-0049-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-14\", \"time\": \"07:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "T1-0052-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-25\", \"time\": \"20:00\", \"text\": \"मीटिंग है\"}}"}
+{"id": "T3-0052-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-18\", \"time\": \"20:45\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A1-0053-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"क्रिकेट मैच\", \"count\": 68}}"}
+{"id": "A5-0053-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 2600}}"}
+{"id": "A1-0055-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 65}}"}
+{"id": "T2-0055-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-31\", \"time\": \"07:45\", \"text\": \"क्लास\"}}"}
+{"id": "A2-0059-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 66900}}"}
+{"id": "A3-0063-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 160200}}"}
+{"id": "A1-0064-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 59000}}"}
+{"id": "T1-0064-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-11\", \"time\": \"18:00\", \"text\": \"मीटिंग है\"}}"}
+{"id": "A1-0066-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 76000}}"}
+{"id": "T3-0066-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-23\", \"time\": \"16:23\", \"text\": \"मीटिंग है\"}}"}
+{"id": "T2-0071-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-16\", \"time\": \"12:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A4-0072-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 7750}}"}
+{"id": "T3-0072-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-11\", \"time\": \"18:05\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A5-0073-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 2600}}"}
+{"id": "T2-0074-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-19\", \"time\": \"14:30\", \"text\": \"क्लास है\"}}"}
+{"id": "T3-0074-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-28\", \"time\": \"16:40\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0075-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"Ali\", \"amount\": 100000}}"}
+{"id": "A1-0076-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 75000}}"}
+{"id": "T3-0076-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-31\", \"time\": \"11:15\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "T2-0078-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-26\", \"time\": \"13:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A1-0079-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"क्रिकेट मैच\", \"count\": 95}}"}
+{"id": "A2-0079-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 552}}"}
+{"id": "A3-0080-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 7734000}}"}
+{"id": "A2-0081-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 510}}"}
+{"id": "A4-0082-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 8500000}}"}
+{"id": "A5-0086-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 2300}}"}
+{"id": "A2-0087-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 17025}}"}
+{"id": "A6-0088-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 10000000}}"}
+{"id": "A2-0090-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 95269}}"}
+{"id": "T1-0091-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-29\", \"time\": \"14:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A2-0095-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 52655}}"}
+{"id": "A5-0096-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 4400}}"}
+{"id": "A1-0098-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 35000}}"}
+{"id": "A3-0098-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 6100000}}"}
+{"id": "A6-0098-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 10000000}}"}
+{"id": "A2-0000-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 76643}}"}
+{"id": "A4-0006-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 950}}"}
+{"id": "T1-0006-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-15\", \"time\": \"14:00\", \"text\": \"क्लास है\"}}"}
+{"id": "T1-0008-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-28\", \"time\": \"05:00\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A1-0010-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 86000}}"}
+{"id": "T2-0014-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-08\", \"time\": \"14:30\", \"text\": \"मीटिंग है\"}}"}
+{"id": "A5-0016-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 1200}}"}
+{"id": "T3-0016-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-10\", \"time\": \"11:55\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "T1-0017-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-21\", \"time\": \"23:00\", \"text\": \"क्लास\"}}"}
+{"id": "A3-0018-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 13070000}}"}
+{"id": "T1-0020-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-10\", \"time\": \"14:00\", \"text\": \"क्लास\"}}"}
+{"id": "A2-0021-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 95600}}"}
+{"id": "T1-0021-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-11\", \"time\": \"19:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "T2-0022-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-19\", \"time\": \"11:15\", \"text\": \"क्लास है\"}}"}
+{"id": "A4-0024-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 4750}}"}
+{"id": "A2-0026-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 96200}}"}
+{"id": "A5-0027-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 3900}}"}
+{"id": "A2-0028-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 851}}"}
+{"id": "T2-0028-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-19\", \"time\": \"13:30\", \"text\": \"मीटिंग\"}}"}
+{"id": "A3-0029-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 6100000}}"}
+{"id": "A1-0030-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 71000}}"}
+{"id": "A4-0032-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 150}}"}
+{"id": "T1-0032-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-24\", \"time\": \"13:00\", \"text\": \"क्लास\"}}"}
+{"id": "A3-0033-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 1224000}}"}
+{"id": "T2-0033-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-20\", \"time\": \"13:30\", \"text\": \"मीटिंग है\"}}"}
+{"id": "T1-0034-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-05\", \"time\": \"11:00\", \"text\": \"क्लास है\"}}"}
+{"id": "A2-0036-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 50900}}"}
+{"id": "A4-0037-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 650000}}"}
+{"id": "A5-0037-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 1900}}"}
+{"id": "T1-0042-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-26\", \"time\": \"23:00\", \"text\": \"क्लास है\"}}"}
+{"id": "T1-0045-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-28\", \"time\": \"14:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A3-0048-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 19560000}}"}
+{"id": "A6-0049-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 100000}}"}
+{"id": "A2-0050-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 49500}}"}
+{"id": "T1-0050-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-27\", \"time\": \"06:00\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "T2-0051-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-04\", \"time\": \"05:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A4-0055-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 775}}"}
+{"id": "T1-0058-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-02\", \"time\": \"08:00\", \"text\": \"क्लास है\"}}"}
+{"id": "T3-0058-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-20\", \"time\": \"08:45\", \"text\": \"क्लास है\"}}"}
+{"id": "A2-0060-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 71900}}"}
+{"id": "A4-0062-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 1750}}"}
+{"id": "A1-0063-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 37}}"}
+{"id": "A2-0063-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 26592}}"}
+{"id": "A3-0064-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 3800000}}"}
+{"id": "A5-0065-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 2200}}"}
+{"id": "A2-0066-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 293}}"}
+{"id": "A3-0066-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 6300000}}"}
+{"id": "A5-0067-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 3100}}"}
+{"id": "T1-0067-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-04\", \"time\": \"21:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A1-0068-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 31000}}"}
+{"id": "A1-0070-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 61000}}"}
+{"id": "A3-0070-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 100000}}"}
+{"id": "A2-0071-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 23800}}"}
+{"id": "A4-0071-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 1175000}}"}
+{"id": "T1-0073-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-11\", \"time\": \"09:00\", \"text\": \"क्लास है\"}}"}
+{"id": "A3-0076-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 8290000}}"}
+{"id": "A3-0079-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 1853000}}"}
+{"id": "A5-0079-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1200}}"}
+{"id": "A5-0080-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 1100}}"}
+{"id": "A5-0081-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 4900}}"}
+{"id": "A2-0082-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 86576}}"}
+{"id": "A4-0084-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 3750000}}"}
+{"id": "T3-0084-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-18\", \"time\": \"17:45\", \"text\": \"क्लास\"}}"}
+{"id": "A1-0086-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 76000}}"}
+{"id": "A5-0088-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 1600}}"}
+{"id": "A4-0089-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 6750}}"}
+{"id": "A5-0089-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 4700}}"}
+{"id": "A1-0091-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 77}}"}
+{"id": "A4-0092-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 8250}}"}
+{"id": "T1-0092-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-05\", \"time\": \"16:00\", \"text\": \"मीटिंग है\"}}"}
+{"id": "T3-0092-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-19\", \"time\": \"11:55\", \"text\": \"मीटिंग है\"}}"}
+{"id": "A3-0093-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 316000}}"}
+{"id": "A2-0094-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 82224}}"}
+{"id": "T3-0094-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-13\", \"time\": \"08:25\", \"text\": \"क्लास\"}}"}
+{"id": "A2-0096-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 37700}}"}
+{"id": "T1-0096-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-14\", \"time\": \"09:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "A3-0099-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 2600000}}"}
+{"id": "A3-0003-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 100000}}"}
+{"id": "A1-0004-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 35000}}"}
+{"id": "A5-0006-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 3600}}"}
+{"id": "A2-0009-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 41600}}"}
+{"id": "T1-0010-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-16\", \"time\": \"16:00\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A3-0011-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 2800000}}"}
+{"id": "A2-0015-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 29300}}"}
+{"id": "A4-0017-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 250000}}"}
+{"id": "T1-0018-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-03\", \"time\": \"23:00\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A5-0023-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 3300}}"}
+{"id": "A1-0024-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 42000}}"}
+{"id": "A4-0025-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 25000000}}"}
+{"id": "T1-0026-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-24\", \"time\": \"08:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A2-0027-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 20600}}"}
+{"id": "A3-0027-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 14940000}}"}
+{"id": "A3-0032-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 9500000}}"}
+{"id": "A5-0033-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 2400}}"}
+{"id": "A6-0033-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 100000}}"}
+{"id": "T3-0036-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-21\", \"time\": \"22:40\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A1-0038-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 54000}}"}
+{"id": "A2-0038-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 54800}}"}
+{"id": "T3-0038-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-16\", \"time\": \"21:25\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A6-0039-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 230000}}"}
+{"id": "A4-0040-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 9500000}}"}
+{"id": "T2-0041-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-31\", \"time\": \"18:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T2-0042-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-27\", \"time\": \"08:15\", \"text\": \"मीटिंग है\"}}"}
+{"id": "T2-0044-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-29\", \"time\": \"14:30\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "T3-0044-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-09\", \"time\": \"21:50\", \"text\": \"मीटिंग\"}}"}
+{"id": "A2-0046-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 68751}}"}
+{"id": "A4-0047-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 4250000}}"}
+{"id": "T1-0047-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-26\", \"time\": \"16:00\", \"text\": \"मीटिंग है\"}}"}
+{"id": "T3-0048-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-07\", \"time\": \"10:55\", \"text\": \"क्लास है\"}}"}
+{"id": "A2-0053-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 83800}}"}
+{"id": "A2-0055-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 34500}}"}
+{"id": "A3-0055-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 9800000}}"}
+{"id": "A2-0057-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 69552}}"}
+{"id": "T1-0061-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-26\", \"time\": \"15:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "T2-0062-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-19\", \"time\": \"07:15\", \"text\": \"मीटिंग\"}}"}
+{"id": "A4-0064-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1500}}"}
+{"id": "A5-0068-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 3100}}"}
+{"id": "T1-0070-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-01\", \"time\": \"20:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T2-0070-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-09\", \"time\": \"08:45\", \"text\": \"मीटिंग\"}}"}
+{"id": "A5-0071-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 4400}}"}
+{"id": "A3-0073-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 651200}}"}
+{"id": "A3-0074-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 3300000}}"}
+{"id": "A4-0079-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 750}}"}
+{"id": "T2-0080-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-19\", \"time\": \"16:45\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T2-0081-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-24\", \"time\": \"15:30\", \"text\": \"क्लास है\"}}"}
+{"id": "A1-0083-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"फ़िल्म\", \"count\": 56}}"}
+{"id": "T1-0085-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-06\", \"time\": \"22:00\", \"text\": \"मीटिंग है\"}}"}
+{"id": "T2-0086-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-03\", \"time\": \"22:30\", \"text\": \"मीटिंग है\"}}"}
+{"id": "A1-0092-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 35000}}"}
+{"id": "T1-0094-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-11\", \"time\": \"06:00\", \"text\": \"क्लास है\"}}"}
+{"id": "A5-0095-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 3600}}"}
+{"id": "A3-0097-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 6600000}}"}
+{"id": "T1-0000-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-03\", \"time\": \"23:00\", \"text\": \"मीटिंग है\"}}"}
+{"id": "A5-0005-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 2900}}"}
+{"id": "A1-0006-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 31000}}"}
+{"id": "A3-0010-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 2700000}}"}
+{"id": "T1-0012-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-18\", \"time\": \"18:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0017-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 100000}}"}
+{"id": "T3-0018-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-16\", \"time\": \"07:10\", \"text\": \"क्लास\"}}"}
+{"id": "T3-0020-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-23\", \"time\": \"23:35\", \"text\": \"क्लास\"}}"}
+{"id": "A3-0021-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 15880000}}"}
+{"id": "T2-0023-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-08\", \"time\": \"13:30\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A4-0026-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 750000}}"}
+{"id": "A3-0028-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 1800000}}"}
+{"id": "A4-0028-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 9500000}}"}
+{"id": "T1-0028-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-02\", \"time\": \"22:00\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A1-0029-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 49}}"}
+{"id": "A4-0030-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 250000}}"}
+{"id": "A6-0034-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 480000}}"}
+{"id": "A1-0035-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"क्रिकेट मैच\", \"count\": 49}}"}
+{"id": "A4-0035-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 550000}}"}
+{"id": "T3-0035-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-06\", \"time\": \"21:00\", \"text\": \"20 m class\"}}"}
+{"id": "A3-0036-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 6470000}}"}
+{"id": "A4-0038-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 1000}}"}
+{"id": "A3-0039-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 7900000}}"}
+{"id": "A1-0042-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 54000}}"}
+{"id": "A5-0042-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 1200}}"}
+{"id": "T1-0044-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-15\", \"time\": \"23:00\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A1-0049-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"कॉन्सर्ट\", \"count\": 78}}"}
+{"id": "A3-0050-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 12130000}}"}
+{"id": "T2-0052-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-18\", \"time\": \"08:15\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A3-0054-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 10330000}}"}
+{"id": "A3-0056-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 800000}}"}
+{"id": "A3-0059-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 3700000}}"}
+{"id": "A5-0059-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 4900}}"}
+{"id": "T3-0060-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-10\", \"time\": \"22:25\", \"text\": \"मीटिंग\"}}"}
+{"id": "T1-0063-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-04\", \"time\": \"22:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T2-0063-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-02\", \"time\": \"13:30\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A6-0066-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 100000}}"}
+{"id": "A6-0069-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 100000}}"}
+{"id": "T1-0072-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-27\", \"time\": \"19:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A1-0074-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 37000}}"}
+{"id": "T1-0075-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-10\", \"time\": \"10:00\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A1-0080-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 86000}}"}
+{"id": "A4-0081-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 250000}}"}
+{"id": "A3-0085-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 5000000}}"}
+{"id": "A2-0089-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 30300}}"}
+{"id": "A1-0093-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"क्रिकेट मैच\", \"count\": 97}}"}
+{"id": "A4-0093-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 8250000}}"}
+{"id": "A1-0094-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 35000}}"}
+{"id": "T1-0099-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-19\", \"time\": \"05:00\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A4-0000-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 875000}}"}
+{"id": "T3-0000-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-06\", \"time\": \"13:55\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A4-0002-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 1500}}"}
+{"id": "A4-0004-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 3250000}}"}
+{"id": "T3-0004-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-02\", \"time\": \"17:55\", \"text\": \"मीटिंग\"}}"}
+{"id": "A5-0007-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 3100}}"}
+{"id": "A3-0013-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 6290000}}"}
+{"id": "A4-0013-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 8750}}"}
+{"id": "T2-0020-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-15\", \"time\": \"05:45\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A4-0022-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 27500000}}"}
+{"id": "T1-0022-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-20\", \"time\": \"20:00\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A3-0037-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 531200}}"}
+{"id": "T1-0038-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-26\", \"time\": \"09:00\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "T2-0040-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-30\", \"time\": \"18:45\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T1-0043-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-18\", \"time\": \"10:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A5-0044-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 2200}}"}
+{"id": "A3-0045-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 14810000}}"}
+{"id": "T1-0051-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-13\", \"time\": \"19:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0054-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-29\", \"time\": \"10:05\", \"text\": \"मीटिंग\"}}"}
+{"id": "A4-0056-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 7500000}}"}
+{"id": "T1-0059-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-09\", \"time\": \"17:00\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A1-0065-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 56}}"}
+{"id": "T3-0065-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-07\", \"time\": \"22:00\", \"text\": \"M class याद दिलाना\"}}"}
+{"id": "A4-0067-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 25000000}}"}
+{"id": "T1-0068-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-21\", \"time\": \"10:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A3-0069-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 11610000}}"}
+{"id": "T2-0069-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-12\", \"time\": \"14:30\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "T3-0070-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-08\", \"time\": \"08:15\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "T1-0071-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-04\", \"time\": \"22:00\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A4-0075-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1000}}"}
+{"id": "T2-0075-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-10\", \"time\": \"19:45\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T1-0082-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-07\", \"time\": \"12:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A3-0095-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 6300000}}"}
+{"id": "A1-0096-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 45000}}"}
+{"id": "A4-0099-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 4250000}}"}
+{"id": "T2-0000-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-21\", \"time\": \"20:45\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "T1-0002-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-24\", \"time\": \"19:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A3-0007-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 9280000}}"}
+{"id": "A6-0009-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 1000000}}"}
+{"id": "T2-0009-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-09\", \"time\": \"14:30\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "T3-0010-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-14\", \"time\": \"10:20\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A3-0012-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 14620000}}"}
+{"id": "T3-0013-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-05\", \"time\": \"15:00\", \"text\": \"20 m class\"}}"}
+{"id": "A4-0014-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 475000000}}"}
+{"id": "T2-0018-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-09\", \"time\": \"13:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0024-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-10-18\", \"time\": \"21:45\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0030-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-21\", \"time\": \"23:45\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A3-0031-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 1108000000}}"}
+{"id": "T2-0039-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-11\", \"time\": \"14:30\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "T2-0046-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-29\", \"time\": \"09:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T2-0048-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-22\", \"time\": \"13:30\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "T2-0049-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-04\", \"time\": \"14:30\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A4-0051-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 17500000}}"}
+{"id": "A6-0056-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 100000}}"}
+{"id": "T1-0057-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-29\", \"time\": \"11:00\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A6-0058-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 100000}}"}
+{"id": "T2-0064-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-08\", \"time\": \"14:30\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A1-0067-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 35}}"}
+{"id": "A3-0068-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 14200000}}"}
+{"id": "A6-0072-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 100000}}"}
+{"id": "T1-0074-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-20\", \"time\": \"17:00\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A3-0075-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1747000000}}"}
+{"id": "T1-0080-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-25\", \"time\": \"17:00\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A3-0081-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 3800000}}"}
+{"id": "A4-0085-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 1375000}}"}
+{"id": "T1-0087-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-01\", \"time\": \"12:00\", \"text\": \"फ़्लाइट\"}}"}
+{"id": "A3-0088-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 6010000}}"}
+{"id": "T3-0088-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-02\", \"time\": \"08:15\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A6-0090-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 1000}}"}
+{"id": "A3-0091-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 8860000}}"}
+{"id": "T2-0093-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-28\", \"time\": \"13:30\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A6-0094-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 100000}}"}
+{"id": "T2-0094-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-09\", \"time\": \"14:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A3-0096-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 6100000}}"}
+{"id": "T3-0098-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-29\", \"time\": \"23:15\", \"text\": \"मीटिंग\"}}"}
+{"id": "T2-0001-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-24\", \"time\": \"23:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0004-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 100000}}"}
+{"id": "T2-0004-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-26\", \"time\": \"14:30\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A6-0006-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 100000}}"}
+{"id": "A3-0017-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 600000}}"}
+{"id": "T2-0021-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-28\", \"time\": \"07:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0035-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 500}}"}
+{"id": "A6-0037-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 250}}"}
+{"id": "T2-0038-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-11\", \"time\": \"13:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A4-0042-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 7500000}}"}
+{"id": "T2-0050-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-03\", \"time\": \"10:45\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0050-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-24\", \"time\": \"20:40\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "T3-0051-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-03\", \"time\": \"14:00\", \"text\": \"5 m class\"}}"}
+{"id": "T3-0053-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-19\", \"time\": \"08:00\", \"text\": \"20 m flight\"}}"}
+{"id": "A6-0054-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 100000}}"}
+{"id": "T3-0055-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-12\", \"time\": \"14:00\", \"text\": \"5 m flight\"}}"}
+{"id": "T1-0056-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-03\", \"time\": \"05:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0065-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 110000}}"}
+{"id": "T2-0067-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-23\", \"time\": \"22:15\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A4-0073-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 8500000}}"}
+{"id": "A6-0076-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 10000000}}"}
+{"id": "T3-0077-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-12\", \"time\": \"20:00\", \"text\": \"5 m meeting\"}}"}
+{"id": "A1-0081-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 34}}"}
+{"id": "A6-0082-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 10000000}}"}
+{"id": "T2-0095-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-02\", \"time\": \"05:45\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0095-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-31\", \"time\": \"17:00\", \"text\": \"20 m flight\"}}"}
+{"id": "T2-0098-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-15\", \"time\": \"13:30\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0007-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 50000}}"}
+{"id": "T3-0014-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-29\", \"time\": \"17:10\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0016-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 250}}"}
+{"id": "T3-0017-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-06\", \"time\": \"14:00\", \"text\": \"10 m meeting\"}}"}
+{"id": "A1-0019-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"book_tickets\", \"arguments\": {\"event\": \"cricket match\", \"count\": 83}}"}
+{"id": "T1-0019-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-07\", \"time\": \"13:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0043-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-11\", \"time\": \"15:00\", \"text\": \"20 m class\"}}"}
+{"id": "A6-0050-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 250000}}"}
+{"id": "T1-0053-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-13\", \"time\": \"14:00\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "T2-0054-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-15\", \"time\": \"14:30\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A6-0062-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 100000}}"}
+{"id": "A6-0063-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 100000}}"}
+{"id": "T1-0066-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-08-14\", \"time\": \"15:00\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "T3-0068-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-05\", \"time\": \"10:20\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "T1-0078-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-14\", \"time\": \"14:00\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A6-0083-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 1000000}}"}
+{"id": "T1-0084-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-01-15\", \"time\": \"15:00\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A4-0087-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"कबीर\", \"amount\": 1000}}"}
+{"id": "T3-0087-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-04\", \"time\": \"16:00\", \"text\": \"10 m class\"}}"}
+{"id": "T2-0089-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-25\", \"time\": \"14:30\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "A3-0002-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 14100000}}"}
+{"id": "A6-0002-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 10000000}}"}
+{"id": "A6-0010-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 100000}}"}
+{"id": "A6-0013-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 12500000}}"}
+{"id": "A6-0023-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 10000000}}"}
+{"id": "T3-0028-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-18\", \"time\": \"17:40\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0030-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 1000000}}"}
+{"id": "T3-0032-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-24\", \"time\": \"09:35\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0039-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-10\", \"time\": \"20:00\", \"text\": \"20 m appointment\"}}"}
+{"id": "A6-0042-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 50000}}"}
+{"id": "A6-0044-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 10000000}}"}
+{"id": "T3-0046-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-09\", \"time\": \"17:20\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A4-0053-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 1000}}"}
+{"id": "T1-0055-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-05\", \"time\": \"10:00\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "T3-0075-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-10\", \"time\": \"13:00\", \"text\": \"10 m flight\"}}"}
+{"id": "T2-0087-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-30\", \"time\": \"12:15\", \"text\": \"अपॉइंटमेंट है\"}}"}
+{"id": "T3-0007-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-31\", \"time\": \"19:50\", \"text\": \"मीटिंग\"}}"}
+{"id": "T3-0019-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-08\", \"time\": \"21:10\", \"text\": \"क्लास है\"}}"}
+{"id": "T3-0021-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-08\", \"time\": \"21:50\", \"text\": \"मीटिंग\"}}"}
+{"id": "A6-0022-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 50000}}"}
+{"id": "A6-0027-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 1000}}"}
+{"id": "A3-0030-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 1433000000}}"}
+{"id": "T3-0041-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-13\", \"time\": \"19:00\", \"text\": \"20 m appointment\"}}"}
+{"id": "A6-0057-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 1000}}"}
+{"id": "T3-0059-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-13\", \"time\": \"20:00\", \"text\": \"मीटिंग\"}}"}
+{"id": "T3-0061-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-05\", \"time\": \"17:00\", \"text\": \"फ़्लाइट में ५ मिनट है\"}}"}
+{"id": "T3-0093-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-11\", \"time\": \"23:05\", \"text\": \"क्लास 5 मिनट में शुरू होगी\"}}"}
+{"id": "T3-0001-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-22\", \"time\": \"16:00\", \"text\": \"क्लास है\"}}"}
+{"id": "A6-0005-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 1000000}}"}
+{"id": "T3-0005-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-11-13\", \"time\": \"11:00\", \"text\": \"20 m अपॉइंटमेंट\"}}"}
+{"id": "T3-0009-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-14\", \"time\": \"11:00\", \"text\": \"क्लास है\"}}"}
+{"id": "A6-0014-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 1000}}"}
+{"id": "A4-0023-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 2500000}}"}
+{"id": "A6-0025-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 1000000}}"}
+{"id": "T3-0031-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-06-30\", \"time\": \"10:00\", \"text\": \"20 m appointment\"}}"}
+{"id": "T3-0047-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-19\", \"time\": \"20:00\", \"text\": \"फ़्लाइट में 10 मिनट में है\"}}"}
+{"id": "A6-0078-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"रेहान\", \"amount\": 100000}}"}
+{"id": "T3-0097-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-01-23\", \"time\": \"07:00\", \"text\": \"क्लास है\"}}"}
+{"id": "T3-0022-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-04-15\", \"time\": \"12:45\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0046-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 63000023}}"}
+{"id": "A6-0047-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"सारा\", \"amount\": 300000}}"}
+{"id": "T3-0071-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-31\", \"time\": \"22:50\", \"text\": \"क्लास 10 मिनट में शुरू होगी\"}}"}
+{"id": "A6-0092-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 1000}}"}
+{"id": "T3-0015-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-21\", \"time\": \"11:00\", \"text\": \"फ़्लाइट 20 मिनट में है\"}}"}
+{"id": "A6-0018-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 10000000}}"}
+{"id": "A6-0020-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 1200003}}"}
+{"id": "A6-0024-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 1000008000}}"}
+{"id": "T3-0033-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-05-26\", \"time\": \"20:10\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A6-0038-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"समीर\", \"amount\": 100000}}"}
+{"id": "A6-0052-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 100000}}"}
+{"id": "T3-0073-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-02-03\", \"time\": \"09:10\", \"text\": \"फ़्लाइट है\"}}"}
+{"id": "A6-0079-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"नेहा\", \"amount\": 1000008}}"}
+{"id": "T3-0079-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-01\", \"time\": \"22:10\", \"text\": \"क्लास है\"}}"}
+{"id": "T3-0089-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-02-07\", \"time\": \"09:00\", \"text\": \"2 flights\"}}"}
+{"id": "T3-0003-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-22\", \"time\": \"10:00\", \"text\": \"क्लास है\"}}"}
+{"id": "T3-0029-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-03-25\", \"time\": \"20:10\", \"text\": \"फ़्लाइट 10 मिनट में है\"}}"}
+{"id": "T3-0037-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-04-03\", \"time\": \"21:50\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0041-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"अली\", \"amount\": 61000012}}"}
+{"id": "T3-0057-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-07-22\", \"time\": \"09:00\", \"text\": \"क्लास है\"}}"}
+{"id": "A6-0059-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 75000032}}"}
+{"id": "T3-0083-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-07-03\", \"time\": \"14:50\", \"text\": \"मीटिंग\"}}"}
+{"id": "A6-0085-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 24000077}}"}
+{"id": "A6-0099-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"बिलाल\", \"amount\": 69000017}}"}
+{"id": "A6-0008-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"आयशा\", \"amount\": 79000071}}"}
+{"id": "T3-0023-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-10-14\", \"time\": \"15:00\", \"text\": \"क्लास है\"}}"}
+{"id": "T3-0025-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-11-30\", \"time\": \"18:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0049-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-08-11\", \"time\": \"12:00\", \"text\": \"क्लास है\"}}"}
+{"id": "T3-0069-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-30\", \"time\": \"18:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0091-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-20\", \"time\": \"20:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0027-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-05-31\", \"time\": \"12:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0040-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 83000021}}"}
+{"id": "A6-0043-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"ज़ैनब\", \"amount\": 57000067}}"}
+{"id": "T3-0045-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-11\", \"time\": \"10:00\", \"text\": \"2 flights\"}}"}
+{"id": "T3-0067-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-09-28\", \"time\": \"00:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0085-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-06-22\", \"time\": \"21:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0093-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"इमरान\", \"amount\": 11000059}}"}
+{"id": "T3-0011-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-03-08\", \"time\": \"11:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "A6-0012-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"हमज़ा\", \"amount\": 70000000}}"}
+{"id": "A6-0045-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"send_money\", \"arguments\": {\"recipient\": \"फ़ातिमा\", \"amount\": 89000034}}"}
+{"id": "T3-0063-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2027-12-01\", \"time\": \"06:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0081-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-12-18\", \"time\": \"08:00\", \"text\": \"अपॉइंटमेंट\"}}"}
+{"id": "T3-0099-hi#nemo", "model": "google/gemma-4-E2B-it", "dtype": "bf16", "out": "{\"name\": \"set_reminder\", \"arguments\": {\"date\": \"2026-09-20\", \"time\": \"07:00\", \"text\": \"अपॉइंटमेंट\"}}"}
