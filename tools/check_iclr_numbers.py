@@ -484,4 +484,21 @@ _new = "results/raw/r3/stl-r3-oneformat/out_large-traversaal__Alif-1.0-8B-Instru
 _ids = {json.loads(l)["id"] for l in open(_new, encoding="utf-8") if l.strip()}
 check("Alif plain Llama 3: replies with a tool call (79.7)", 79.7, round(_callrate([_new]), 1))
 check("... Alpaca, same items (100)", 100, round(_callrate([p for p in glob.glob("results/raw/v1full/*/out_large-traversaal__Alif-1.0-8B-Instruct.jsonl") if "__recheck" not in p], _ids), 1), 0.05)
+# round 3 GPU (3 Dec): probe set, prompt paraphrases and code-mixed Roman amounts (tools/analyze_probe.py -> results/v1/probe.json)
+with contextlib.redirect_stdout(io.StringIO()):
+    _rp.run_path("tools/analyze_probe.py")
+PB = json.load(open("results/v1/probe.json", encoding="utf-8"))
+_pq, _pg = PB["paraphrase"]["Qwen3-8B"], PB["paraphrase"]["google/gemma-4-E2B-it"]
+_rw = lambda r: [r[k] for k in ("p1", "p2", "p3")]
+check("paraphrase Qwen3-8B min (22.9)", 22.9, round(min(_rw(_pq) + [_pq["p0"]]), 1)); check("... max (26.1)", 26.1, round(max(_rw(_pq) + [_pq["p0"]]), 1))
+check("... original (25.5)", 25.5, round(_pq["p0"], 1)); check("... worst wording costs (2.6)", 2.6, round(_pq["p0"] - min(_rw(_pq)), 1))
+check("paraphrase Gemma 4 E2B min (29.9)", 29.9, round(min(_rw(_pg) + [_pg["p0"]]), 1)); check("... max (30.5)", 30.5, round(max(_rw(_pg) + [_pg["p0"]]), 1))
+check("... original (30.3)", 30.3, round(_pg["p0"], 1))
+check("Gemma ahead under all four wordings (1)", 1, int(all(_pg[k] > _pq[k] for k in ("p0", "p1", "p2", "p3"))), 0.5)
+check("paraphrase items (1,200)", 1200, _pq["n"], 0.5)
+_cq, _cg = PB["codemix"]["Qwen3-8B"], PB["codemix"]["google/gemma-4-E2B-it"]
+for _k, _a, _b in (("words (original)", 0.0, 2.5), ("decimal + scale", 94.0, 36.0), ("digits + scale words", 86.0, 53.5), ("English words", 82.5, 65.5)):
+    check(f"code-mixed {_k}: Qwen3-8B ({_a})", _a, round(_cq[_k], 1)); check(f"... Gemma 4 E2B ({_b})", _b, round(_cg[_k], 1))
+check("code-mixed items (200)", 200, _cq["words (original) n"], 0.5); check("decimal form items (150)", 150, _cq["decimal + scale n"], 0.5)
+check("code-mixed: 100 A3 + 100 A4 (100)", 100, sum(1 for l in open("data/v1/codemix/items_codemix.jsonl", encoding="utf-8") if json.loads(l)["id"].startswith("A3") and json.loads(l)["id"].endswith("#cm-dig")), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
