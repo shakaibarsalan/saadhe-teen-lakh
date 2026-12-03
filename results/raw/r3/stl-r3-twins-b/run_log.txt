@@ -1,0 +1,3 @@
+google/gemma-4-E2B-it	bf16	2338s
+google/gemma-4-E4B-it	bf16	6745s
+google/gemma-4-12B-it	bf16	22510s
