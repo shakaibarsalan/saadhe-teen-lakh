@@ -1,4 +1,42 @@
 {
- "paraphrase": {},
- "codemix": {}
+ "paraphrase": {
+  "Qwen3-8B": {
+   "p0": 25.5,
+   "p1": 26.083333333333332,
+   "p2": 25.666666666666668,
+   "p3": 22.916666666666668,
+   "range": 3.1666666666666643,
+   "n": 1200
+  },
+  "google/gemma-4-E2B-it": {
+   "p0": 30.333333333333332,
+   "p1": 29.916666666666668,
+   "p2": 30.5,
+   "p3": 29.916666666666668,
+   "range": 0.5833333333333321,
+   "n": 1200
+  }
+ },
+ "codemix": {
+  "Qwen3-8B": {
+   "words (original)": 0.0,
+   "words (original) n": 200,
+   "decimal + scale": 94.0,
+   "decimal + scale n": 150,
+   "digits + scale words": 86.0,
+   "digits + scale words n": 200,
+   "English words": 82.5,
+   "English words n": 200
+  },
+  "google/gemma-4-E2B-it": {
+   "words (original)": 2.5,
+   "words (original) n": 200,
+   "decimal + scale": 36.0,
+   "decimal + scale n": 150,
+   "digits + scale words": 53.5,
+   "digits + scale words n": 200,
+   "English words": 65.5,
+   "English words n": 200
+  }
+ }
 }

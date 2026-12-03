@@ -1,0 +1,2 @@
+Qwen/Qwen3-8B	fp16	2982s
+google/gemma-4-E2B-it	bf16	2912s
