@@ -532,4 +532,37 @@ _da = {k: 100.0 * sum(v) / len(v) for k, v in _dir.items()}
 check("English D1 past items, min over models (98)", 98, round(min(v for (m, past), v in _da.items() if past)), 0.5)
 check("English D1 both directions, min (98)", 98, round(min(_da.values())), 0.5); check("... max (100)", 100, round(max(_da.values())), 0.5)
 check("English D1 past items per model (50)", 50, min(len(v) for (m, past), v in _dir.items() if past), 0.5)
+# round 3 GPU (3 Dec): native tool calling (stl-r3-native; results/v1/r3.json + raw outputs for the question share)
+_nt = R3["native"]
+_NM = {"Qwen/Qwen3-8B": (24.2, 25.5), "Qwen/Qwen3.5-9B": (23.1, 23.3), "google/gemma-4-E4B-it": (36.6, 42.2),
+       "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct": (21.7, 23.6), "unsloth/Llama-3.1-8B-Instruct": (19.8, 22.1)}
+check("native: models (5)", 5, len(_nt), 0.5); check("native: items (1,200)", 1200, _nt["Qwen/Qwen3-8B"]["all"]["n"], 0.5)
+for _m, (_n, _b) in _NM.items():
+    check(f"native {_m} ({_n})", _n, round(_nt[_m]["all"]["new"], 1)); check(f"... prompt ({_b})", _b, round(_nt[_m]["all"]["base"], 1))
+check("native: none gains overall (1)", 1, int(all(v["all"]["gap"] < 0 for v in _nt.values())), 0.5)
+check("native: smallest loss (0.2)", 0.2, round(min(-v["all"]["gap"] for v in _nt.values()), 1)); check("... largest (5.6)", 5.6, round(max(-v["all"]["gap"] for v in _nt.values()), 1))
+check("Gemma 4 E4B native call rate (79.4)", 79.4, round(_nt["google/gemma-4-E4B-it"]["all"]["call_rate"], 1)); check("... D1 (45.3)", 45.3, round(_nt["google/gemma-4-E4B-it"]["D1"]["call_rate"], 1))
+check("Nemotron call rate (88.7)", 88.7, round(_nt["nvidia/Nemotron-4-Mini-Hindi-4B-Instruct"]["all"]["call_rate"], 1)); check("Qwen3.5-9B call rate (94.5)", 94.5, round(_nt["Qwen/Qwen3.5-9B"]["all"]["call_rate"], 1))
+_cg = sorted(((v[c]["gap"], m, c) for m, v in _nt.items() for c in ("A1", "A4", "T2", "D1")))
+check("largest native gains are T2 for Llama-3.1 and Qwen3.5-9B (1)", 1, int({(m, c) for _, m, c in _cg[-2:]} == {("unsloth/Llama-3.1-8B-Instruct", "T2"), ("Qwen/Qwen3.5-9B", "T2")}), 0.5)
+check("largest native losses are D1 for Llama-3.1 and Gemma 4 E4B (1)", 1, int({(m, c) for _, m, c in _cg[:2]} == {("unsloth/Llama-3.1-8B-Instruct", "D1"), ("google/gemma-4-E4B-it", "D1")}), 0.5)
+for _m, _c, _b, _n in (("unsloth/Llama-3.1-8B-Instruct", "T2", 17.3, 29.3), ("Qwen/Qwen3.5-9B", "T2", 21.0, 26.3), ("unsloth/Llama-3.1-8B-Instruct", "D1", 46.7, 26.0), ("google/gemma-4-E4B-it", "D1", 46.0, 26.3)):
+    check(f"native {_m} {_c}: prompt ({_b})", _b, round(_nt[_m][_c]["base"], 1)); check(f"... native ({_n})", _n, round(_nt[_m][_c]["new"], 1))
+_NI = {json.loads(l)["id"] for l in open("kaggle/saturday/items/native.jsonl", encoding="utf-8")}
+_qs = []
+for _m in ("Qwen__Qwen3.5-9B", "google__gemma-4-E4B-it", "nvidia__Nemotron-4-Mini-Hindi-4B-Instruct"):
+    _n = _q = 0
+    for _l in open(f"results/raw/r3/stl-r3-native/out_{_m}__tools.jsonl", encoding="utf-8"):
+        _d = json.loads(_l)
+        if _d["id"] in _NI and _ec(_d["out"]) is None:
+            _n += 1
+            _q += any(ch in _d["out"] for ch in "?\u061f")
+    _qs.append(100.0 * _q / _n)
+_d1s = []
+for _m in ("Qwen__Qwen3.5-9B", "google__gemma-4-E4B-it", "nvidia__Nemotron-4-Mini-Hindi-4B-Instruct"):
+    _ids = [json.loads(l)["id"] for l in open(f"results/raw/r3/stl-r3-native/out_{_m}__tools.jsonl", encoding="utf-8")
+            if json.loads(l)["id"] in _NI and _ec(json.loads(l)["out"]) is None]
+    _d1s.append(sum(i.startswith("D1") for i in _ids) / len(_ids))
+check("native non-calls mostly on calendar items, min D1 share > 0.5 (1)", 1, int(min(_d1s) > 0.5), 0.5)
+check("native non-calls that are questions, min (62)", 62, round(min(_qs)), 0.5); check("... max (79)", 79, round(max(_qs)), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")

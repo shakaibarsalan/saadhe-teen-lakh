@@ -233,6 +233,22 @@ for m, lab in (("google/gemma-4-E2B-it", "Gemma 4 E2B"), ("google/gemma-4-E4B-it
     old = {i: ok(ITEMS[i], fv[i]) for i in new if i in fv}
     add(f"{lab}: digit twin vs words (9 number categories)", old, new, sorted(new), rng=RNG_TWIN)
 
+# 8. Round 3, native tool calling (stl-r3-native): the model's own chat template with the tools as schemas, vs our inline JSON
+# prompt (full v1 answers), on the 1,200 core items; a reply without a parsable call counts as wrong. Own random stream (RNG_NATIVE).
+RNG_NATIVE = random.Random(6)
+NAT_ITEMS = {json.loads(l)["id"]: json.loads(l) for l in open("kaggle/saturday/items/native.jsonl", encoding="utf-8")}
+nt = defaultdict(dict)
+for p in sorted(glob.glob("results/raw/r3/stl-r3-native*/out_*.jsonl")):
+    for i, d in jl([p], key=None).items():
+        if i in NAT_ITEMS:
+            nt[d["model"]][i] = d.get("out", "")
+for m, lab in (("Qwen/Qwen3-8B", "Qwen3-8B"), ("Qwen/Qwen3.5-9B", "Qwen3.5-9B"), ("google/gemma-4-E4B-it", "Gemma 4 E4B"),
+               ("nvidia/Nemotron-4-Mini-Hindi-4B-Instruct", "Nemotron-Mini-Hindi 4B"), ("unsloth/Llama-3.1-8B-Instruct", "Llama-3.1-8B")):
+    fv = full(m)
+    new = {i.split("#")[0]: ok(NAT_ITEMS[i], o) for i, o in nt[m].items()}
+    old = {i: ok(ITEMS[i], fv[i]) for i in new if i in fv}
+    add(f"{lab}: native tools vs JSON prompt (4 core)", old, new, CORE, rng=RNG_NATIVE)
+
 md = ["# Paired differences (bootstrap over specifications, 2,000 draws)", "", "| comparison | A | B | B - A | 95% CI | n |", "|---|---|---|---|---|---|"]
 md += [f"| {l} | {r['a']:.1f} | {r['b']:.1f} | {r['diff']:+.1f} | [{r['lo']:+.1f}, {r['hi']:+.1f}] | {r['n']} |" for l, r in rows]
 md += ["", "## Three-script adapter, 1,200 core items: number phrase seen in training or not", "", "| category | seen | unseen |", "|---|---|---|"]

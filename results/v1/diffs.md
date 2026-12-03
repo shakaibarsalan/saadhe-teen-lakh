@@ -64,6 +64,11 @@
 | Gemma 4 E2B: digit twin vs words (9 number categories) | 32.5 | 99.7 | +67.1 | [+64.9, +69.5] | 2700 |
 | Gemma 4 E4B: digit twin vs words (9 number categories) | 52.0 | 100.0 | +48.0 | [+45.4, +50.7] | 2700 |
 | Gemma 4 12B: digit twin vs words (9 number categories) | 62.3 | 100.0 | +37.7 | [+35.4, +40.1] | 2700 |
+| Qwen3-8B: native tools vs JSON prompt (4 core) | 25.5 | 24.2 | -1.3 | [-2.2, -0.6] | 1200 |
+| Qwen3.5-9B: native tools vs JSON prompt (4 core) | 23.3 | 23.1 | -0.2 | [-2.0, +1.5] | 1200 |
+| Gemma 4 E4B: native tools vs JSON prompt (4 core) | 42.2 | 36.6 | -5.6 | [-7.3, -3.8] | 1200 |
+| Nemotron-Mini-Hindi 4B: native tools vs JSON prompt (4 core) | 23.6 | 21.7 | -1.9 | [-3.7, -0.2] | 1200 |
+| Llama-3.1-8B: native tools vs JSON prompt (4 core) | 22.1 | 19.8 | -2.3 | [-4.2, -0.3] | 1200 |
 
 ## Three-script adapter, 1,200 core items: number phrase seen in training or not
 
