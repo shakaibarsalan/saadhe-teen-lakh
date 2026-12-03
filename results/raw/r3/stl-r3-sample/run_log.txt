@@ -1,0 +1,6 @@
+Qwen/Qwen3-4B	fp16	555s
+Qwen/Qwen3-4B	fp16	510s
+Qwen/Qwen3-4B	fp16	515s
+Qwen/Qwen3-8B	fp16	952s
+Qwen/Qwen3-8B	fp16	850s
+Qwen/Qwen3-8B	fp16	841s
