@@ -1,0 +1,2 @@
+large-traversaal/Alif-1.0-8B-Instruct	fp16	3752s
+unsloth/Llama-3.1-8B-Instruct	fp16	3295s
