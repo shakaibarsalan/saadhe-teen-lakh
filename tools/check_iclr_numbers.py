@@ -565,4 +565,12 @@ for _m in ("Qwen__Qwen3.5-9B", "google__gemma-4-E4B-it", "nvidia__Nemotron-4-Min
     _d1s.append(sum(i.startswith("D1") for i in _ids) / len(_ids))
 check("native non-calls mostly on calendar items, min D1 share > 0.5 (1)", 1, int(min(_d1s) > 0.5), 0.5)
 check("native non-calls that are questions, min (62)", 62, round(min(_qs)), 0.5); check("... max (79)", 79, round(max(_qs)), 0.5)
+# the +short job run twice (T4s of two Kaggle accounts): identical replies
+_same = _tot = 0
+for _f in ("Qwen__Qwen3-8B", "google__gemma-4-E2B-it", "enstazao__Qalb-1.0-8B-Instruct"):
+    _a = {json.loads(l)["id"]: json.loads(l)["out"] for l in open(f"results/raw/r3/stl-r3-rows/out_{_f}.jsonl", encoding="utf-8")}
+    _b = {json.loads(l)["id"]: json.loads(l)["out"] for l in open(f"results/raw/r3-replica/stl-r3-rows/out_{_f}.jsonl", encoding="utf-8")}
+    _tot += len(_a)
+    _same += sum(1 for i in _a if _b.get(i) == _a[i])
+check("+short job run twice: replies (3,600)", 3600, _tot, 0.5); check("... identical text (3,600)", 3600, _same, 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
