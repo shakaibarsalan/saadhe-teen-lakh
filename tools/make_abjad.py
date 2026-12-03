@@ -75,7 +75,7 @@ def make_abjad(tex):
     # framing for an Arabic-script workshop
     tex = rep(tex, "none of these benchmarks is built around number words that the agent must convert into a value.\n",
               "none of these benchmarks is built around number words that the agent must convert into a value. Urdu is our focus: the same items in Devanagari Hindi "
-              "give a parallel version in a better-resourced script and variety, and Roman Urdu, like Arabizi for Arabic, is a common way to type Urdu.\n")
+              "give a parallel version in a better-resourced script and variety, and Roman Urdu is to Urdu what Arabizi is to Arabic.\n")
     # anonymous review: no links, future tense
     tex, n = re.subn(r"\n\\todo\{release links\.\}\n", "\n", tex)
     assert n == 1

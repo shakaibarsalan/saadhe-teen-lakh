@@ -573,4 +573,7 @@ for _f in ("Qwen__Qwen3-8B", "google__gemma-4-E2B-it", "enstazao__Qalb-1.0-8B-In
     _tot += len(_a)
     _same += sum(1 for i in _a if _b.get(i) == _a[i])
 check("+short job run twice: replies (3,600)", 3600, _tot, 0.5); check("... identical text (3,600)", 3600, _same, 0.5)
+# abstract qualifier (user OK 3 Dec): "lifts Qwen3-8B's irregular numerals from 24 to 95% (not Gemma 4 E2B's)"
+check("abstract: Qwen3-8B A1 full table (24)", 24, round(_s("Qwen3-8B", "A1")["a"]), 0.5); check("... short table (95)", 95, round(_s("Qwen3-8B", "A1")["b"]), 0.5)
+check("abstract: Gemma 4 E2B A1 not lifted, short - full <= 0 (1)", 1, int(_s("Gemma 4 E2B", "A1")["b"] - _s("Gemma 4 E2B", "A1")["a"] <= 0), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
