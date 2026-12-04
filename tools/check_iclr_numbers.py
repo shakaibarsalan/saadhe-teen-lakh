@@ -581,7 +581,9 @@ _spec = importlib.util.spec_from_file_location("_mab", "tools/make_abjad.py")
 _mab = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_mab)
 _nums = lambda s: sorted(re.findall(r"\d+(?:\{,\}\d+|\.\d+|:\d+)?", s))
-_iclr_abs = open("paper-iclr/main.tex", encoding="utf-8").read().split("\\begin{abstract}")[1].split("\\end{abstract}")[0]
+# make_abjad.py keeps a copy of the ICLR abstract and its build stops if paper-iclr/main.tex differs, so the copy is used
+# here (the released tree has no paper source)
+_iclr_abs = _mab.ICLR_ABSTRACT
 check("ACL abstract: same numbers as the ICLR abstract (1)", 1, int(_nums(_mab.ACL_ABSTRACT) == _nums(_iclr_abs)), 0.5)
 check("ACL abstract: at most 200 words (1)", 1, int(len(_mab.ACL_ABSTRACT.split()) <= 200), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
