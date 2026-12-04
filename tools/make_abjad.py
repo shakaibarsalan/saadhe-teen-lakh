@@ -91,8 +91,8 @@ def make_abjad(tex):
     assert n == 1
     tex = rep(tex, "\\usepackage{hyperref}\n", "")            # acl.sty loads hyperref itself
     tex = rep(tex, "\\author{Anonymous authors\\\\Paper under double-blind review}", "\\author{Anonymous submission}")
-    tex = rep(tex, "\\title{Saadhe Teen Lakh: Do LLM Agents Turn Hindustani\\\\Numbers, Money and Clock Times into\\\\Correct Tool Arguments?}",
-              "\\title{Saadhe Teen Lakh: Do LLM Agents Turn Hindustani Numbers,\\\\Money and Clock Times into Correct Tool Arguments?}")
+    tex = rep(tex, "\\title{Saadhe Teen Lakh: Do LLM Agents Turn\\\\Urdu and Hindi Numbers, Money and Clock Times\\\\into Correct Tool Arguments?}",
+              "\\title{Saadhe Teen Lakh: Do LLM Agents Turn Urdu and Hindi Numbers,\\\\Money and Clock Times into Correct Tool Arguments?}")
     # 200-word abstract (see ACL_ABSTRACT)
     i0 = tex.index("\\begin{abstract}\n") + len("\\begin{abstract}\n")
     i1 = tex.index("\\end{abstract}")
