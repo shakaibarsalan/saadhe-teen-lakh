@@ -71,7 +71,7 @@ o = res["all three"]
 rows = []
 for c in ("A1", "A2", "A3", "A4", "A5", "A6", "T1", "T2", "T3", "D1"):
     d = o[c]
-    cell = lambda k: (f"{d[k]['acc']:.1f} ({d[k]['n']})" if k in d and d[k]["n"] else "--")
+    cell = lambda k: (f"{d[k]['acc']:.1f} ({d[k]['n']})" if k in d and d[k]["n"] else "n/a")
     rows.append(f"{c} & {cell('seen')} & {cell('unseen')}\\\\")
 rows += ["\\midrule", f"all & {o['all']['seen']['acc']:.1f} ({o['all']['seen']['n']}) & {o['all']['unseen']['acc']:.1f} ({o['all']['unseen']['n']})\\\\"]
 Path("paper-iclr/tables/overlap.tex").write_text("\\begin{tabular}{@{}lrr@{}}\n\\toprule\nCategory & phrase seen & phrase unseen\\\\\n\\midrule\n"

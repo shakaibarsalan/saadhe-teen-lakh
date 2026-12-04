@@ -99,7 +99,7 @@ def main():
         report.append(f"\nWrong without thinking but right with it: {flips[0]}; the reverse: {flips[1]}. "
                       f"Median thinking length: {js[model]['median_think_chars']} characters.\n")
         g = lambda k, c: js[model].get(k, {}).get(c)
-        f = lambda v: "--" if v is None else f"{v:.1f}"
+        f = lambda v: "n/a" if v is None else f"{v:.1f}"
         rows.append(f"{NAMES.get(model, model)} & {f(g('all', 'off'))} & {f(g('all', 'on'))} & {f(g('rom', 'off'))} & {f(g('rom', 'on'))} & "
                     + " & ".join(f"{f(g(c, 'off'))}/{f(g(c, 'on'))}" for c in ("A1", "A4", "T2", "D1")) + f" & {acc['all'][3]} \\\\")
     open("results/v1/thinking.md", "w", encoding="utf-8").write("\n".join(report) + "\n")

@@ -101,7 +101,7 @@ def main():
         report.append(f"| {k} | " + " | ".join(cells) + " |")
     open("results/v1/qlora.md", "w", encoding="utf-8").write("\n".join(report) + "\n")
     json.dump(js, open("results/v1/qlora.json", "w", encoding="utf-8"), indent=1)
-    f = lambda name, k: "--" if k not in js[name] else f"{js[name][k]['acc']:.1f}"   # noqa: E731
+    f = lambda name, k: "n/a" if k not in js[name] else f"{js[name][k]['acc']:.1f}"   # noqa: E731
     cols = ["words ur", "words hi", "words rom", "digits", "A1 seen", "A1 held"]
     # Table 9 keeps the main adapters, the size-matched control and the other model family; the seed and
     # held-out-template controls are reported in the text (results/v1/qlora.md has every row)

@@ -96,7 +96,7 @@ def main():
     rows = []
     for m in sorted(js, key=lambda m: ORDER.index(m) if m in ORDER else 99):
         g = lambda k: js[m].get(k, {}).get("acc")
-        f = lambda v: "--" if v is None else f"{v:.1f}"
+        f = lambda v: "n/a" if v is None else f"{v:.1f}"
         rows.append(f"{NAMES.get(m, m)} & {f(g('all|plain'))} & {f(g('all|table'))} & {f(g('all|rows'))} & {f(g('A1A4T2|plain'))} & "
                     f"{f(g('A1A4T2|itn'))} & {f(g('rom|plain'))} & {f(g('rom|table'))} & {f(g('rom|rows'))} \\\\")
     tex = ["\\begin{tabular}{@{}lrrrrrrrr@{}}", "\\toprule",
