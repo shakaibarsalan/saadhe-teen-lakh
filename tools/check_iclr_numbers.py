@@ -586,4 +586,8 @@ _nums = lambda s: sorted(re.findall(r"\d+(?:\{,\}\d+|\.\d+|:\d+)?", s))
 _iclr_abs = _mab.ICLR_ABSTRACT
 check("ACL abstract: same numbers as the ICLR abstract (1)", 1, int(_nums(_mab.ACL_ABSTRACT) == _nums(_iclr_abs)), 0.5)
 check("ACL abstract: at most 200 words (1)", 1, int(len(_mab.ACL_ABSTRACT.split()) <= 200), 0.5)
+# humanize pass (4 Dec): "only the short table does [bring irregular numerals above 30%], for Qwen3-8B and Qalb but not Gemma 4 E2B"
+check("short table: A1 above 30% for Qwen3-8B and Qalb, not Gemma 4 E2B (1)", 1,
+      int(_s("Qwen3-8B", "A1")["b"] > 30 and _s("Qalb-1.0 8B", "A1")["b"] > 30 and _s("Gemma 4 E2B", "A1")["b"] < 30), 0.5)
+check("full table: A1 below 30% for all three (1)", 1, int(all(_s(m, "A1")["a"] < 30 for m in ("Qwen3-8B", "Qalb-1.0 8B", "Gemma 4 E2B"))), 0.5)
 print(f"\nSUMMARY: {n_ok} OK, {n_diff} DIFF")
