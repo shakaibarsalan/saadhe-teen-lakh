@@ -501,37 +501,58 @@ for _k, _a, _b in (("words (original)", 0.0, 2.5), ("decimal + scale", 94.0, 36.
     check(f"code-mixed {_k}: Qwen3-8B ({_a})", _a, round(_cq[_k], 1)); check(f"... Gemma 4 E2B ({_b})", _b, round(_cg[_k], 1))
 check("code-mixed items (200)", 200, _cq["words (original) n"], 0.5); check("decimal form items (150)", 150, _cq["decimal + scale n"], 0.5)
 check("code-mixed: 100 A3 + 100 A4 (100)", 100, sum(1 for l in open("data/v1/codemix/items_codemix.jsonl", encoding="utf-8") if json.loads(l)["id"].startswith("A3") and json.loads(l)["id"].endswith("#cm-dig")), 0.5)
-# round 3 GPU (3 Dec): digit twins and the English control, Gemma 4 E2B/E4B/12B (stl-r3-twins-b; results/v1/r3.json)
-_GM = ("google/gemma-4-E2B-it", "google/gemma-4-E4B-it", "google/gemma-4-12B-it")
-_tw = R3["twins"]
-check("twins: items (2,700)", 2700, _tw[_GM[0]]["all"]["n"], 0.5)
-for _m, _w, _d, _f, _b in zip(_GM, (32.5, 52.0, 62.3), (99.7, 100.0, 100.0), (1815, 1296, 1019), (2, 0, 0)):
-    check(f"twins {_m}: words ({_w})", _w, round(_tw[_m]["all"]["base"], 1)); check(f"... twins ({_d})", _d, round(_tw[_m]["all"]["new"], 1))
-    check(f"... fixed ({_f})", _f, _tw[_m]["all"]["fixed"], 0.5); check(f"... broken ({_b})", _b, _tw[_m]["all"]["broken"], 0.5)
-_en = R3["english"]
+# round 3 GPU (3-4 Dec): digit twins and the English control for every open model that ran (stl-r3-twins-b: Gemma 4 E2B/E4B/12B;
+# stl-r3-twins-a*: the other ten; results/v1/r3.json + raw outputs for the D1 directions). TW_N = models with twins in the text.
+TW_N = 13
+_tw, _en = R3["twins"], R3["english"]
+_TM = sorted(_tw)
+_rg = lambda xs: (round(min(xs), 1), round(max(xs), 1))
+check(f"twins: models ({TW_N})", TW_N, len(_TM), 0.5); check(f"English control: models ({TW_N})", TW_N, len(_en), 0.5)
+check("twins: Qalb and Alif included (1)", 1, int(any("Qalb" in m for m in _TM) and any("Alif" in m for m in _TM)), 0.5)
+check("twins: items per model, min (2,700)", 2700, min(_tw[m]["all"]["n"] for m in _TM), 0.5); check("... max (2,700)", 2700, max(_tw[m]["all"]["n"] for m in _TM), 0.5)
+_w, _d = _rg([_tw[m]["all"]["base"] for m in _TM]), _rg([_tw[m]["all"]["new"] for m in _TM])
+check("twins: words min (9.3)", 9.3, _w[0]); check("... words max (62.3)", 62.3, _w[1]); check("... twins min (92.9)", 92.9, _d[0]); check("... twins max (100)", 100, _d[1])
+_a = _rg([_tw[m]["amounts"]["new"] for m in _TM])
+check("twins: amounts min (97.6)", 97.6, _a[0]); check("... amounts max (100)", 100, _a[1])
+check("twins: fixed min (1,019)", 1019, min(_tw[m]["all"]["fixed"] for m in _TM), 0.5); check("... fixed max (2,316)", 2316, max(_tw[m]["all"]["fixed"] for m in _TM), 0.5)
+_bk = max(_TM, key=lambda m: _tw[m]["all"]["broken"])
+check("twins: broken max (21)", 21, _tw[_bk]["all"]["broken"], 0.5); check("... is Nemotron (1)", 1, int("Nemotron" in _bk), 0.5)
+_tt = sorted(_TM, key=lambda m: _tw[m]["times"]["new"])
+check("twins times: Nemotron (79.6)", 79.6, round(_tw["nvidia/Nemotron-4-Mini-Hindi-4B-Instruct"]["times"]["new"], 1))
+check("... Qwen3-1.7B (80.6)", 80.6, round(_tw["Qwen/Qwen3-1.7B"]["times"]["new"], 1))
+check("... these two are the lowest (1)", 1, int(set(_tt[:2]) == {"nvidia/Nemotron-4-Mini-Hindi-4B-Instruct", "Qwen/Qwen3-1.7B"}), 0.5)
 _pc = lambda m, c, s: 100.0 * _en[m][c][s]["k"] / _en[m][c][s]["n"]
-check("English: specifications per category (100)", 100, _en[_GM[0]]["A1"]["en"]["n"], 0.5)
-check("English A1, all three (100)", 100, round(min(_pc(m, "A1", "en") for m in _GM), 1), 0.05)
-for _m, _u in zip(_GM, (1.0, 15.0, 35.0)):
-    check(f"A1 Urdu script {_m} ({_u})", _u, round(_pc(_m, "A1", "ur"), 1))
-check("English T2 min (89)", 89, round(min(_pc(m, "T2", "en") for m in _GM)), 0.5); check("... max (99)", 99, round(max(_pc(m, "T2", "en") for m in _GM)), 0.5)
-check("English D1 min (99)", 99, round(min(_pc(m, "D1", "en") for m in _GM)), 0.5); check("... max (100)", 100, round(max(_pc(m, "D1", "en") for m in _GM)), 0.5)
-for _m, _v in zip(_GM, (50.0, 82.0, 87.0)):
-    check(f"English A4 {_m} ({_v})", _v, round(_pc(_m, "A4", "en"), 1))
+check("English: specifications per category, min (100)", 100, min(_en[m][c]["en"]["n"] for m in _en for c in ("A1", "A4", "T2", "D1")), 0.5)
+check("... max (100)", 100, max(_en[m][c]["en"]["n"] for m in _en for c in ("A1", "A4", "T2", "D1")), 0.5)
+_e = _rg([_pc(m, "A1", "en") for m in _en]); _u = _rg([_pc(m, "A1", "ur") for m in _en])
+check("English A1 min (98)", 98, _e[0]); check("... max (100)", 100, _e[1]); check("A1 Urdu script min (0)", 0, _u[0]); check("... max (35)", 35, _u[1])
+_e = _rg([_pc(m, "A4", "en") for m in _en])
+check("English A4 min (50)", 50, _e[0]); check("... max (90)", 90, _e[1])
+_t2 = sorted(_en, key=lambda m: _pc(m, "T2", "en"))
+check("English T2 Nemotron (22)", 22, round(_pc("nvidia/Nemotron-4-Mini-Hindi-4B-Instruct", "T2", "en"))); check("... Qwen3-1.7B (28)", 28, round(_pc("Qwen/Qwen3-1.7B", "T2", "en")))
+check("... these two are the lowest (1)", 1, int(set(_t2[:2]) == {"nvidia/Nemotron-4-Mini-Hindi-4B-Instruct", "Qwen/Qwen3-1.7B"}), 0.5)
 _EN = {json.loads(l)["id"]: json.loads(l) for l in open("kaggle/saturday/items/english.jsonl", encoding="utf-8")}
 from stl.score import score_one as _so
 _dir = {}
-for _p in sorted(glob.glob("results/raw/r3/stl-r3-twins-b*/out_*.jsonl")):
+for _p in sorted(glob.glob("results/raw/r3/stl-r3-twins-*/out_*.jsonl")):
     for _l in open(_p, encoding="utf-8"):
         _d = json.loads(_l)
         _it = _EN.get(_d["id"])
         if _it and _d["id"].startswith("D1"):
             _k = (_d["model"], _it["gold"]["arguments"]["date"] < _it["ref_date"])
             _dir.setdefault(_k, []).append(_so(_it, _d["out"])["value_ok"])
+check("English D1 items per model and direction, min (50)", 50, min(len(v) for v in _dir.values()), 0.5)
 _da = {k: 100.0 * sum(v) / len(v) for k, v in _dir.items()}
-check("English D1 past items, min over models (98)", 98, round(min(v for (m, past), v in _da.items() if past)), 0.5)
-check("English D1 both directions, min (98)", 98, round(min(_da.values())), 0.5); check("... max (100)", 100, round(max(_da.values())), 0.5)
-check("English D1 past items per model (50)", 50, min(len(v) for (m, past), v in _dir.items() if past), 0.5)
+_both = [m for m in _en if min(_da[(m, True)], _da[(m, False)]) >= 98]
+check(f"English D1 right >= 98% both directions: models (9 of {TW_N})", 9, len(_both), 0.5)
+check("... their min (98)", 98, round(min(_da[(m, x)] for m in _both for x in (True, False))), 0.5)
+check("... their max (100)", 100, round(max(_da[(m, x)] for m in _both for x in (True, False))), 0.5)
+_rest = sorted(set(_en) - set(_both))
+check("... the others are Qwen3-1.7B, Qwen3.5-2B, Qalb, Nemotron (1)", 1, int(_rest == ["Qwen/Qwen3-1.7B", "Qwen/Qwen3.5-2B", "enstazao/Qalb-1.0-8B-Instruct", "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct"]), 0.5)
+check("... Qwen3-1.7B and Nemotron near 50% both ways, all within 45-60 (1)", 1,
+      int(all(45 <= _da[(m, x)] <= 60 for m in ("Qwen/Qwen3-1.7B", "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct") for x in (True, False))), 0.5)
+check("... Qwen3.5-2B past (92)", 92, round(_da[("Qwen/Qwen3.5-2B", True)]), 0.5); check("... future (70)", 70, round(_da[("Qwen/Qwen3.5-2B", False)]), 0.5)
+check("... Qalb past (70)", 70, round(_da[("enstazao/Qalb-1.0-8B-Instruct", True)]), 0.5); check("... future (96)", 96, round(_da[("enstazao/Qalb-1.0-8B-Instruct", False)]), 0.5)
 # round 3 GPU (3 Dec): native tool calling (stl-r3-native; results/v1/r3.json + raw outputs for the question share)
 _nt = R3["native"]
 _NM = {"Qwen/Qwen3-8B": (24.2, 25.5), "Qwen/Qwen3.5-9B": (23.1, 23.3), "google/gemma-4-E4B-it": (36.6, 42.2),

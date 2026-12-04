@@ -233,6 +233,25 @@ for m, lab in (("google/gemma-4-E2B-it", "Gemma 4 E2B"), ("google/gemma-4-E4B-it
     old = {i: ok(ITEMS[i], fv[i]) for i in new if i in fv}
     add(f"{lab}: digit twin vs words (9 number categories)", old, new, sorted(new), rng=RNG_TWIN)
 
+# 7b. Round 3, digit twins for the other ten open models (stl-r3-twins-a, same items). Own random stream (RNG_TWIN_A), so the
+# Gemma rows above keep their intervals; skipped while the kernel has no output.
+RNG_TWIN_A = random.Random(7)
+tw_a = defaultdict(dict)
+for p in sorted(glob.glob("results/raw/r3/stl-r3-twins-a*/out_*.jsonl")):
+    for i, d in jl([p], key=None).items():
+        if i in TWIN_ITEMS:
+            tw_a[d["model"]][i] = d.get("out", "")
+for m, lab in (("Qwen/Qwen3-1.7B", "Qwen3-1.7B"), ("Qwen/Qwen3-4B", "Qwen3-4B"), ("Qwen/Qwen3-8B", "Qwen3-8B"),
+               ("Qwen/Qwen3.5-2B", "Qwen3.5-2B"), ("Qwen/Qwen3.5-4B", "Qwen3.5-4B"), ("Qwen/Qwen3.5-9B", "Qwen3.5-9B"),
+               ("unsloth/Llama-3.1-8B-Instruct", "Llama-3.1-8B"), ("enstazao/Qalb-1.0-8B-Instruct", "Qalb-1.0 8B"),
+               ("large-traversaal/Alif-1.0-8B-Instruct", "Alif-1.0 8B"), ("nvidia/Nemotron-4-Mini-Hindi-4B-Instruct", "Nemotron-Mini-Hindi 4B")):
+    if not tw_a.get(m):
+        continue
+    fv = full(m)
+    new = {i.split("#")[0]: ok(TWIN_ITEMS[i], o) for i, o in tw_a[m].items()}
+    old = {i: ok(ITEMS[i], fv[i]) for i in new if i in fv}
+    add(f"{lab}: digit twin vs words (9 number categories)", old, new, sorted(new), rng=RNG_TWIN_A)
+
 # 8. Round 3, native tool calling (stl-r3-native): the model's own chat template with the tools as schemas, vs our inline JSON
 # prompt (full v1 answers), on the 1,200 core items; a reply without a parsable call counts as wrong. Own random stream (RNG_NATIVE).
 RNG_NATIVE = random.Random(6)

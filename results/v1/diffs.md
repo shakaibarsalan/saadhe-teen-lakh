@@ -64,6 +64,16 @@
 | Gemma 4 E2B: digit twin vs words (9 number categories) | 32.5 | 99.7 | +67.1 | [+64.9, +69.5] | 2700 |
 | Gemma 4 E4B: digit twin vs words (9 number categories) | 52.0 | 100.0 | +48.0 | [+45.4, +50.7] | 2700 |
 | Gemma 4 12B: digit twin vs words (9 number categories) | 62.3 | 100.0 | +37.7 | [+35.4, +40.1] | 2700 |
+| Qwen3-1.7B: digit twin vs words (9 number categories) | 9.3 | 93.3 | +84.0 | [+82.1, +85.8] | 2700 |
+| Qwen3-4B: digit twin vs words (9 number categories) | 17.9 | 95.8 | +77.9 | [+75.9, +80.0] | 2700 |
+| Qwen3-8B: digit twin vs words (9 number categories) | 30.7 | 96.8 | +66.1 | [+63.5, +68.5] | 2700 |
+| Qwen3.5-2B: digit twin vs words (9 number categories) | 11.0 | 96.7 | +85.7 | [+84.0, +87.4] | 2700 |
+| Qwen3.5-4B: digit twin vs words (9 number categories) | 20.0 | 99.1 | +79.1 | [+77.0, +81.2] | 2700 |
+| Qwen3.5-9B: digit twin vs words (9 number categories) | 33.2 | 99.8 | +66.6 | [+64.1, +69.0] | 2700 |
+| Llama-3.1-8B: digit twin vs words (9 number categories) | 25.6 | 98.4 | +72.8 | [+70.5, +75.1] | 2700 |
+| Qalb-1.0 8B: digit twin vs words (9 number categories) | 18.3 | 95.5 | +77.2 | [+75.1, +79.4] | 2700 |
+| Alif-1.0 8B: digit twin vs words (9 number categories) | 21.6 | 98.3 | +76.7 | [+74.6, +79.1] | 2700 |
+| Nemotron-Mini-Hindi 4B: digit twin vs words (9 number categories) | 33.2 | 92.9 | +59.6 | [+57.4, +62.0] | 2700 |
 | Qwen3-8B: native tools vs JSON prompt (4 core) | 25.5 | 24.2 | -1.3 | [-2.2, -0.6] | 1200 |
 | Qwen3.5-9B: native tools vs JSON prompt (4 core) | 23.3 | 23.1 | -0.2 | [-2.0, +1.5] | 1200 |
 | Gemma 4 E4B: native tools vs JSON prompt (4 core) | 42.2 | 36.6 | -5.6 | [-7.3, -3.8] | 1200 |

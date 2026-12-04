@@ -1,0 +1,2 @@
+enstazao/Qalb-1.0-8B-Instruct	fp16	2169s
+large-traversaal/Alif-1.0-8B-Instruct	fp16	2326s
