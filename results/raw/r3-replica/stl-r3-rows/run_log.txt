@@ -1,0 +1,3 @@
+Qwen/Qwen3-8B	fp16	1813s
+google/gemma-4-E2B-it	bf16	1488s
+enstazao/Qalb-1.0-8B-Instruct	fp16	1750s

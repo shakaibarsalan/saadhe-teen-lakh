@@ -1,0 +1,5 @@
+Qwen/Qwen3-8B	fp16	1103s
+Qwen/Qwen3.5-9B	fp16	2041s
+unsloth/Llama-3.1-8B-Instruct	fp16	1495s
+nvidia/Nemotron-4-Mini-Hindi-4B-Instruct	fp16	559s
+google/gemma-4-E4B-it	bf16	3108s
