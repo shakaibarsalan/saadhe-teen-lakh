@@ -6,8 +6,8 @@ Scripts:
   hi  = Hindi in Devanagari
 
 Every list puts the canonical form first; the rest are attested-looking
-variants. STATUS: drafted by Claude on 17 Nov 2026, NOT YET VALIDATED by the
-native speaker. validation/lexicon_sheet.xlsx is the checklist.
+variants. The forms were checked
+against CLDR and Wikipedia and by two model judges (VALIDATION.md); there was no native-speaker review.
 """
 from __future__ import annotations
 

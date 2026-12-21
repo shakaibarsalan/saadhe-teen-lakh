@@ -1,4 +1,4 @@
-"""Build the item files for the GPU queue of Sat 5 Dec 2026 (round-3 reviewers; queue and estimates in ../COMPUTE.md).
+"""Build the item files for the GPU queue of Sat 5 Dec 2026 (the later runs listed in the README).
 Every file is built from the frontier subset (data/v1/frontier_subset_ids.txt) so results pair item by item with
 the runs already in the paper. Gold and target field never change; the id gets a suffix per condition.
 

@@ -1,8 +1,8 @@
-# How the benchmark was validated (write the paper's section from this, exactly)
+# How the benchmark was validated
 
-Decision (18 Nov 2026, the user via the coordinator): no full human validation. Instead:
-reference check + two independent model judges, and native-speaker review **only of the flagged
-subset**. The paper must say exactly this and must not claim a full native-speaker validation.
+There was no full human validation. Instead: a reference check, two independent model judges,
+and fixed rules for the small flagged subset (section 4). The paper says exactly this and does not
+claim a native-speaker validation.
 
 ## 1. Gold values (all items)
 - Every gold value is computed from an abstract spec (exact fractions), never from text.
@@ -24,7 +24,7 @@ subset**. The paper must say exactly this and must not claim a full native-speak
   main form; and whether 7 conventions (clock day-parts, paune = hour−1, saadhe ≥3, sawa lakh,
   "pandrah sau", kal/parson by tense, bajne mein) match normal usage.
 - Forms rejected by both judges were removed if they were variants; disputed main forms and
-  disputed conventions went to the native speaker.
+  disputed conventions went to the flagged list (section 4).
 
 (gemini-3-flash-preview was planned as judge 2 but its free-tier quota is 20 requests/day; that
 aborted partial run is kept in `validation/judge/aborted/` and not used.)
@@ -36,16 +36,14 @@ aborted partial run is kept in `validation/judge/aborted/` and not used.)
   would make, a naturalness score (1-3), an ambiguity flag and notes. We compare afterwards.
 - Accepted automatically if both judges reproduce the gold and they do not both flag ambiguity.
   If one or both differ, a third model (gemma-4-31b-it, Gemini API free tier) judges blind; accepted
-  if ≥2 of 3 reproduce the gold. Everything else goes to the native speaker. (gpt-5.5 was used on 3
-  items before the 18 Nov no-paid-spend rule; those judgments are not used in any decision.)
+  if ≥2 of 3 reproduce the gold. Everything else goes to the flagged list (section 4). (gpt-5.5 was tried on 3
+  items; those judgments are not used in any decision.)
 - Every judgment stores a fingerprint of the exact prompt; when generator fixes changed an item,
   its old judgments were ignored and the item was re-judged.
 - Naturalness is averaged per template × script; low-scoring templates were rewritten.
 
-## 4. Flagged residue (13 decisions) - NO native-speaker review
-- Planned: the user (native speaker) reviews only the flagged rows (`validation/CHHOTI_LIST.xlsx`).
-- What actually happened (19 Nov 2026): the user asked Claude to fill the sheet. So these 13
-  decisions were made by explicit rules, **not** by a native speaker:
+## 4. Flagged residue (13 decisions): resolved by rules, no native-speaker review
+The 13 flagged decisions were made by explicit rules, **not** by a native speaker:
   - 2 disputed items: gold re-derived from the lexicon/CLDR (baasath = 62, adtalees = 48) -> kept.
   - 7 Urdu main spellings: the form with more exact-phrase hits on Urdu Wikipedia (19 Nov) is the
     main form (`validation/urdu_spelling_wiki_hits.json`): 63 تریسٹھ, 75 پچہتر, 91 اکیانوے switched;

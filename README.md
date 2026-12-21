@@ -84,4 +84,4 @@ Code: MIT (`LICENSE`). Data and released model outputs: CC BY 4.0 (`LICENSE-DATA
 
 ## Citation
 
-Paper and BibTeX: to be added with the preprint.
+Paper and BibTeX: to be added after peer review.

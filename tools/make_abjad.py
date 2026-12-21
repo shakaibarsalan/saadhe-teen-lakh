@@ -60,8 +60,8 @@ def widen_tables(tex):
     return re.sub(r"\\begin\{table\}.*?\\end\{table\}", one, tex, flags=re.S)
 
 
-# AbjadNLP abstract, at most 200 words counted as round 3 did (whitespace-separated tokens of the LaTeX source; user OK
-# 3 Dec, "B 200 haan"). Same claims and numbers as the ICLR/arXiv abstract, which stays longer. If that abstract changes,
+# AbjadNLP abstract, at most 200 words counted as round 3 did (whitespace-separated tokens of the LaTeX source).
+# Same claims and numbers as the ICLR/arXiv abstract, which stays longer. If that abstract changes,
 # ICLR_ABSTRACT no longer matches and the build stops: update ACL_ABSTRACT to match first.
 ICLR_ABSTRACT = r"""Agents in Pakistan and India must turn number words into tool arguments: \rom{paune do lakh} is 175{,}000, \rom{dopahar saadhe teen baje} is 15:30, and \rom{kal} is yesterday or tomorrow by tense.
 Tool-calling benchmarks give such values mostly as digits or as text to copy.

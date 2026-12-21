@@ -19,5 +19,5 @@ Method: VALIDATION.md. Numbers below are from `validation/agg_items.json` and `a
 - Kept despite a "confusable" flag (realistic Roman usage, asked to the native speaker): chay (6), no (9), saath (60).
 
 ## Flagged residue (13 rows)
-`validation/CHHOTI_LIST.xlsx`: 2 items, 7 Urdu main spellings, 1 convention, 3 Roman spellings.
-Resolved 19 Nov 2026 by explicit rules on the user's instruction, NOT by a native speaker (see VALIDATION.md section 4).
+Flagged list: 2 items, 7 Urdu main spellings, 1 convention, 3 Roman spellings.
+Resolved 19 Nov 2026 by explicit rules, NOT by a native speaker (see VALIDATION.md section 4).

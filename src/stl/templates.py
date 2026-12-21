@@ -1,8 +1,8 @@
 """Tool schemas and request templates in three parallel scripts.
 
 Template i in one script is a translation of template i in the others, so
-items can be paired across scripts. STATUS: drafted by Claude, NOT YET
-VALIDATED for naturalness by the native speaker.
+items can be paired across scripts. Naturalness was checked
+with a reference check and model judges (VALIDATION.md); there was no native-speaker review.
 """
 from __future__ import annotations
 

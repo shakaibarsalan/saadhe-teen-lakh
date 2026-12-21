@@ -1,4 +1,4 @@
-"""Build the items for the few-shot baseline (coordinator 28 Nov: does in-context demonstration do what the adapter does?).
+"""Build the items for the few-shot baseline (question: does in-context demonstration do what the adapter does?).
 
 Items: the 1,200 frontier-subset word items (A1, A4, T2, D1; 300 each), as in tools/make_fixes.py.
 Condition #fewshot: the system prompt ends with five solved items of the same category and script, drawn from the

@@ -52,8 +52,8 @@ def _post(url, headers, body, timeout=200):
 def call(provider, model, system, user, effort="low", max_out=None):
     """Returns (text, in_tokens, out_tokens)."""
     if provider == "openai" and os.environ.get("STL_ALLOW_PAID") != "1":
-        # 18 Nov 2026: the user cannot pay; no paid API calls (COMPUTE.md). Hard stop.
-        raise RuntimeError("paid provider blocked: set STL_ALLOW_PAID=1 only with the user's explicit OK")
+        # Paid providers are off by default. Hard stop.
+        raise RuntimeError("paid provider blocked: set STL_ALLOW_PAID=1 to allow paid API calls")
     if provider in ("openai", "groq"):
         base = "https://api.openai.com/v1" if provider == "openai" else "https://api.groq.com/openai/v1"
         key = os.environ["OPENAI_API_KEY" if provider == "openai" else "GROQ_API_KEY"]
