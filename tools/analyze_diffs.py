@@ -70,8 +70,10 @@ def paired(a, b, ids, items=ITEMS, pair=lambda i: ITEMS[i]["pair_id"], rng=None)
                 m += 1
         draws.append(100.0 * (sb - sa) / m)
     draws.sort()
+    # two-sided bootstrap p-value from the same draws (no extra random numbers, so the intervals are unchanged)
+    p = min(1.0, 2 * min(sum(d <= 0 for d in draws), sum(d >= 0 for d in draws)) / B)
     return {"a": 100.0 * na / n, "b": 100.0 * nb / n, "diff": 100.0 * (nb - na) / n,
-            "lo": draws[int(0.025 * B)], "hi": draws[int(0.975 * B) - 1], "n": n}
+            "lo": draws[int(0.025 * B)], "hi": draws[int(0.975 * B) - 1], "n": n, "p": p}
 
 
 res, rows = {}, []

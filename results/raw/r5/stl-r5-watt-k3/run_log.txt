@@ -1,0 +1,1 @@
+watt-ai/watt-tool-8B	fp16	2938s

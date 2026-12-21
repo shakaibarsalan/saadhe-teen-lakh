@@ -1,0 +1,422 @@
+{
+ "models": [
+  "Qwen/Qwen3-1.7B",
+  "Qwen/Qwen3-4B",
+  "Qwen/Qwen3-8B",
+  "Qwen/Qwen3.5-2B",
+  "Qwen/Qwen3.5-4B",
+  "Qwen/Qwen3.5-9B",
+  "enstazao/Qalb-1.0-8B-Instruct",
+  "google/gemma-4-12B-it",
+  "google/gemma-4-E2B-it",
+  "google/gemma-4-E4B-it",
+  "large-traversaal/Alif-1.0-8B-Instruct",
+  "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct",
+  "unsloth/Llama-3.1-8B-Instruct"
+ ],
+ "outcomes": {
+  "Qwen/Qwen3-1.7B": {
+   "n": 3000,
+   "right": 4.333333333333333,
+   "wrong_call": 95.66666666666667,
+   "no_call": 0.0,
+   "wrong_share_of_errors": 100.0,
+   "money_wrong_n": 3761,
+   "money_x10": 36.18718425950545,
+   "money_over": 32.83701143312949,
+   "money_over2": 21.988832757245415
+  },
+  "Qwen/Qwen3-4B": {
+   "n": 3000,
+   "right": 10.4,
+   "wrong_call": 89.6,
+   "no_call": 0.0,
+   "wrong_share_of_errors": 100.0,
+   "money_wrong_n": 3550,
+   "money_x10": 33.54929577464789,
+   "money_over": 23.887323943661972,
+   "money_over2": 10.169014084507042
+  },
+  "Qwen/Qwen3-8B": {
+   "n": 3000,
+   "right": 25.6,
+   "wrong_call": 74.4,
+   "no_call": 0.0,
+   "wrong_share_of_errors": 100.0,
+   "money_wrong_n": 3173,
+   "money_x10": 35.36085723290262,
+   "money_over": 18.97258115348251,
+   "money_over2": 6.019539867633155
+  },
+  "Qwen/Qwen3.5-2B": {
+   "n": 3000,
+   "right": 2.966666666666667,
+   "wrong_call": 96.93333333333334,
+   "no_call": 0.1,
+   "wrong_share_of_errors": 99.89694263139815,
+   "money_wrong_n": 3787,
+   "money_x10": 42.06495907050436,
+   "money_over": 37.707948243992604,
+   "money_over2": 27.858463163453923
+  },
+  "Qwen/Qwen3.5-4B": {
+   "n": 3000,
+   "right": 9.2,
+   "wrong_call": 90.8,
+   "no_call": 0.0,
+   "wrong_share_of_errors": 100.0,
+   "money_wrong_n": 3475,
+   "money_x10": 35.856115107913666,
+   "money_over": 23.654676258992804,
+   "money_over2": 11.280575539568344
+  },
+  "Qwen/Qwen3.5-9B": {
+   "n": 3000,
+   "right": 23.066666666666666,
+   "wrong_call": 76.93333333333334,
+   "no_call": 0.0,
+   "wrong_share_of_errors": 100.0,
+   "money_wrong_n": 3023,
+   "money_x10": 34.17135296063513,
+   "money_over": 20.046311610982467,
+   "money_over2": 4.168044988422097
+  },
+  "enstazao/Qalb-1.0-8B-Instruct": {
+   "n": 3000,
+   "right": 11.833333333333334,
+   "wrong_call": 87.2,
+   "no_call": 0.9666666666666667,
+   "wrong_share_of_errors": 98.90359168241966,
+   "money_wrong_n": 3356,
+   "money_x10": 41.32896305125149,
+   "money_over": 39.034564958283674,
+   "money_over2": 26.549463647199048
+  },
+  "google/gemma-4-12B-it": {
+   "n": 3000,
+   "right": 61.56666666666667,
+   "wrong_call": 38.43333333333333,
+   "no_call": 0.0,
+   "wrong_share_of_errors": 100.0,
+   "money_wrong_n": 1825,
+   "money_x10": 17.47945205479452,
+   "money_over": 26.246575342465754,
+   "money_over2": 3.6164383561643834
+  },
+  "google/gemma-4-E2B-it": {
+   "n": 3000,
+   "right": 30.133333333333333,
+   "wrong_call": 69.7,
+   "no_call": 0.16666666666666666,
+   "wrong_share_of_errors": 99.7614503816794,
+   "money_wrong_n": 3122,
+   "money_x10": 42.05637411915439,
+   "money_over": 42.56886611146701,
+   "money_over2": 30.204996796925048
+  },
+  "google/gemma-4-E4B-it": {
+   "n": 3000,
+   "right": 41.63333333333333,
+   "wrong_call": 58.36666666666667,
+   "no_call": 0.0,
+   "wrong_share_of_errors": 100.0,
+   "money_wrong_n": 2270,
+   "money_x10": 24.008810572687224,
+   "money_over": 34.27312775330397,
+   "money_over2": 14.845814977973568
+  },
+  "large-traversaal/Alif-1.0-8B-Instruct": {
+   "n": 3000,
+   "right": 11.533333333333333,
+   "wrong_call": 88.46666666666667,
+   "no_call": 0.0,
+   "wrong_share_of_errors": 100.0,
+   "money_wrong_n": 3479,
+   "money_x10": 39.63782696177062,
+   "money_over": 28.398965219890773,
+   "money_over2": 15.981603909169301
+  },
+  "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct": {
+   "n": 3000,
+   "right": 22.4,
+   "wrong_call": 77.56666666666666,
+   "no_call": 0.03333333333333333,
+   "wrong_share_of_errors": 99.95704467353951,
+   "money_wrong_n": 2725,
+   "money_x10": 33.174311926605505,
+   "money_over": 27.26605504587156,
+   "money_over2": 10.752293577981652
+  },
+  "unsloth/Llama-3.1-8B-Instruct": {
+   "n": 3000,
+   "right": 21.3,
+   "wrong_call": 76.43333333333334,
+   "no_call": 2.2666666666666666,
+   "wrong_share_of_errors": 97.11986446421008,
+   "money_wrong_n": 3323,
+   "money_x10": 32.68131206740897,
+   "money_over": 38.82034306349684,
+   "money_over2": 22.870899789346975
+  }
+ },
+ "roman_paired_numbers": {
+  "n_specs": 266,
+  "n_d1": 179,
+  "rom_main": 20.242914979757085,
+  "ur": 25.18796992481203,
+  "diff": -4.945054945054945,
+  "lo": -7.403123192596876,
+  "hi_ci": -2.6315789473684212
+ },
+ "roman_paired_variants": {
+  "n_specs": 1984,
+  "rom": 14.7526364764268,
+  "ur": 27.86910669975186,
+  "diff": -13.116470223325061,
+  "lo": -13.984956575682384,
+  "hi_ci": -12.27512406947891
+ },
+ "roman_paired": {
+  "n_specs": 445,
+  "rom_main": 27.571305099394987,
+  "ur": 27.242869490060503,
+  "hi": 44.89196197061366,
+  "diff": 0.328435609334484,
+  "lo": -1.4347450302506495,
+  "hi_ci": 2.126188418323249,
+  "models_rom_below_ur": 6,
+  "per_model": {
+   "Qwen/Qwen3-1.7B": [
+    10.112359550561798,
+    12.359550561797754
+   ],
+   "Qwen/Qwen3-4B": [
+    21.797752808988765,
+    20.0
+   ],
+   "Qwen/Qwen3-8B": [
+    32.359550561797754,
+    40.2247191011236
+   ],
+   "Qwen/Qwen3.5-2B": [
+    12.584269662921349,
+    6.292134831460674
+   ],
+   "Qwen/Qwen3.5-4B": [
+    24.269662921348313,
+    21.573033707865168
+   ],
+   "Qwen/Qwen3.5-9B": [
+    36.40449438202247,
+    33.03370786516854
+   ],
+   "enstazao/Qalb-1.0-8B-Instruct": [
+    12.808988764044944,
+    20.0
+   ],
+   "google/gemma-4-12B-it": [
+    55.95505617977528,
+    69.43820224719101
+   ],
+   "google/gemma-4-E2B-it": [
+    33.03370786516854,
+    26.06741573033708
+   ],
+   "google/gemma-4-E4B-it": [
+    39.10112359550562,
+    37.52808988764045
+   ],
+   "large-traversaal/Alif-1.0-8B-Instruct": [
+    18.426966292134832,
+    25.168539325842698
+   ],
+   "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct": [
+    31.46067415730337,
+    11.910112359550562
+   ],
+   "unsloth/Llama-3.1-8B-Instruct": [
+    30.1123595505618,
+    30.56179775280899
+   ]
+  }
+ },
+ "template_ci": {
+  "n_templates": 14,
+  "models": {
+   "Qwen/Qwen3-1.7B": {
+    "words": 4.333333333333333,
+    "lo": 0.6429780033840947,
+    "hi": 8.280254777070065,
+    "spec_lo": 3.4,
+    "spec_hi": 5.3,
+    "ratio": 4.019619354571563
+   },
+   "Qwen/Qwen3-4B": {
+    "words": 10.4,
+    "lo": 5.379076662431173,
+    "hi": 15.743440233236152,
+    "spec_lo": 8.933333333333334,
+    "spec_hi": 11.933333333333334,
+    "ratio": 3.4547878569349932
+   },
+   "Qwen/Qwen3-8B": {
+    "words": 25.6,
+    "lo": 17.333333333333332,
+    "hi": 33.333333333333336,
+    "spec_lo": 23.5,
+    "spec_hi": 27.766666666666666,
+    "ratio": 3.7500000000000018
+   },
+   "Qwen/Qwen3.5-2B": {
+    "words": 2.966666666666667,
+    "lo": 0.8094186902133922,
+    "hi": 5.795610425240055,
+    "spec_lo": 2.2666666666666666,
+    "spec_hi": 3.7333333333333334,
+    "ratio": 3.399676182972724
+   },
+   "Qwen/Qwen3.5-4B": {
+    "words": 9.2,
+    "lo": 4.437229437229437,
+    "hi": 14.232209737827715,
+    "spec_lo": 7.633333333333334,
+    "spec_hi": 10.833333333333334,
+    "ratio": 3.0609313439369616
+   },
+   "Qwen/Qwen3.5-9B": {
+    "words": 23.066666666666666,
+    "lo": 15.378872713699142,
+    "hi": 30.825958702064895,
+    "spec_lo": 21.033333333333335,
+    "spec_hi": 25.233333333333334,
+    "ratio": 3.677877616277561
+   },
+   "enstazao/Qalb-1.0-8B-Instruct": {
+    "words": 11.833333333333334,
+    "lo": 8.056580565805659,
+    "hi": 15.982171283030882,
+    "spec_lo": 10.366666666666667,
+    "spec_hi": 13.266666666666667,
+    "ratio": 2.732962316284559
+   },
+   "google/gemma-4-12B-it": {
+    "words": 61.56666666666667,
+    "lo": 53.31149927219796,
+    "hi": 69.08527131782945,
+    "spec_lo": 59.46666666666667,
+    "spec_hi": 63.7,
+    "ratio": 3.726087884794839
+   },
+   "google/gemma-4-E2B-it": {
+    "words": 30.133333333333333,
+    "lo": 21.73913043478261,
+    "hi": 37.75450843513671,
+    "spec_lo": 27.966666666666665,
+    "spec_hi": 32.13333333333333,
+    "ratio": 3.8436907200849824
+   },
+   "google/gemma-4-E4B-it": {
+    "words": 41.63333333333333,
+    "lo": 35.137010058966354,
+    "hi": 47.69520225776105,
+    "spec_lo": 39.6,
+    "spec_hi": 43.63333333333333,
+    "ratio": 3.1136013716019932
+   },
+   "large-traversaal/Alif-1.0-8B-Instruct": {
+    "words": 11.533333333333333,
+    "lo": 6.778476589797345,
+    "hi": 16.978653530377667,
+    "spec_lo": 10.033333333333333,
+    "spec_hi": 13.1,
+    "ratio": 3.3261446545370617
+   },
+   "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct": {
+    "words": 22.4,
+    "lo": 18.52216748768473,
+    "hi": 27.00034048348655,
+    "spec_lo": 20.566666666666666,
+    "spec_hi": 24.0,
+    "ratio": 2.4693707754762584
+   },
+   "unsloth/Llama-3.1-8B-Instruct": {
+    "words": 21.3,
+    "lo": 13.51981351981352,
+    "hi": 30.252100840336134,
+    "spec_lo": 19.5,
+    "spec_hi": 23.266666666666666,
+    "ratio": 4.442200173590076
+   }
+  },
+  "e2b_minus_qwen3_8b": {
+   "diff": 4.533333333333331,
+   "lo": 0.0671366230278636,
+   "hi": 8.850364963503651
+  },
+  "ratio_min": 2.4693707754762584,
+  "ratio_max": 4.442200173590076
+ },
+ "multiplicity_table": {
+  "n": 56,
+  "excluding_zero": 48,
+  "holm_survive": 45
+ },
+ "multiplicity": {
+  "n": 77,
+  "excluding_zero": 63,
+  "holm_survive": 56,
+  "lost": [
+   "Full benchmark Words: Qwen3.5-9B vs Qwen3-8B",
+   "Gemma 4 E2B: +short table vs +table (D1)",
+   "Gemma 4 E2B: +table vs plain (A4)",
+   "Llama-3.1-8B: native tools vs JSON prompt (4 core)",
+   "Nemotron-Mini-Hindi 4B: native tools vs JSON prompt (4 core)",
+   "Qwen3-8B: +short table vs +table (A4)",
+   "Qwen3-8B: +table vs plain (D1)"
+  ]
+ },
+ "ranks": {
+  "tau_full_subset": 0.9743589743589743,
+  "tau_words4_words10": 0.8205128205128205,
+  "max_abs_full_subset": 1.1833333333333336
+ },
+ "native": {
+  "Qwen/Qwen3-8B": {
+   "n": 1200,
+   "called": 1199,
+   "call_rate": 99.91666666666667,
+   "native_given_call": 24.186822351959968,
+   "prompt_same_items": 25.521267723102586
+  },
+  "Qwen/Qwen3.5-9B": {
+   "n": 1200,
+   "called": 1134,
+   "call_rate": 94.5,
+   "native_given_call": 24.426807760141095,
+   "prompt_same_items": 24.426807760141095
+  },
+  "google/gemma-4-E4B-it": {
+   "n": 1200,
+   "called": 953,
+   "call_rate": 79.41666666666667,
+   "native_given_call": 46.06505771248688,
+   "prompt_same_items": 45.64533053515215
+  },
+  "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct": {
+   "n": 1200,
+   "called": 1064,
+   "call_rate": 88.66666666666667,
+   "native_given_call": 24.43609022556391,
+   "prompt_same_items": 25.281954887218046
+  },
+  "unsloth/Llama-3.1-8B-Instruct": {
+   "n": 1200,
+   "called": 1165,
+   "call_rate": 97.08333333333333,
+   "native_given_call": 20.34334763948498,
+   "prompt_same_items": 22.40343347639485
+  }
+ },
+ "native_gap_min": -2.0600858369098702,
+ "native_gap_max": 0.4197271773347353
+}

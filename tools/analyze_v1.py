@@ -33,13 +33,13 @@ STALE = {l.strip() for l in open("data/v1/frontier_rerun_ids.txt", encoding="utf
 SUBSET -= STALE
 CATS = sorted({it["category"] for it in ITEMS.values()})
 SCRIPTS = ("ur", "rom", "hi")
-# (display name, family, size in B params for the x axis; E2B/E4B = effective size as named by Google)
+# (display name, family, size in B params for the x axis; E2B/E4B at their total size with embeddings, 5.1B and 8.0B)
 META = {
     "Qwen/Qwen3-1.7B": ("Qwen3 1.7B", "Qwen3", 1.7), "Qwen/Qwen3-4B": ("Qwen3 4B", "Qwen3", 4.0),
     "Qwen/Qwen3-8B": ("Qwen3 8B", "Qwen3", 8.2),
     "Qwen/Qwen3.5-2B": ("Qwen3.5 2B", "Qwen3.5", 2.0), "Qwen/Qwen3.5-4B": ("Qwen3.5 4B", "Qwen3.5", 4.0),
     "Qwen/Qwen3.5-9B": ("Qwen3.5 9B", "Qwen3.5", 9.0),
-    "google/gemma-4-E2B-it": ("Gemma 4 E2B", "Gemma 4", 2.0), "google/gemma-4-E4B-it": ("Gemma 4 E4B", "Gemma 4", 4.0),
+    "google/gemma-4-E2B-it": ("Gemma 4 E2B", "Gemma 4", 5.1), "google/gemma-4-E4B-it": ("Gemma 4 E4B", "Gemma 4", 8.0),
     "google/gemma-4-12B-it": ("Gemma 4 12B", "Gemma 4", 12.0),
     "Qwen/Qwen3-14B": ("Qwen3 14B (8-bit, MLX; subset only)", "Qwen3", 14.8),
     "enstazao/Qalb-1.0-8B-Instruct": ("Qalb-1.0 8B (Urdu)", "Urdu-tuned", 8.0),
@@ -310,11 +310,11 @@ def main():
     os.makedirs("paper/figs", exist_ok=True)
     from matplotlib.lines import Line2D
     from matplotlib.ticker import NullFormatter
-    # Okabe-Ito colours (colour-blind safe); E2B/E4B at Google's effective sizes; open models only
+    # Okabe-Ito colours (colour-blind safe); E2B/E4B at their total sizes; open models only
     fam_style = {"Qwen3": ("#0072B2", "o"), "Qwen3.5": ("#E69F00", "s"), "Gemma 4": ("#009E73", "^"),
                  "Llama-3.1": ("#56B4E9", "P"), "Urdu-tuned (Llama-3.1)": ("#D55E00", "D"), "Hindi-tuned": ("#CC79A7", "v")}
     grp = lambda m: {"Urdu-tuned": "Urdu-tuned (Llama-3.1)", "Llama-3.1 and Urdu-tuned": "Llama-3.1"}.get(META.get(m, (0, ""))[1], META.get(m, (0, ""))[1])
-    plt.rcParams.update({"font.size": 8})
+    plt.rcParams.update({"font.size": 8, "pdf.fonttype": 42})   # TrueType in the PDF, not Type 3 (PDF format checkers flag Type 3)
     fig, ax = plt.subplots(figsize=(3.3, 2.6))
     handles = []
     for fam, (col, mk) in fam_style.items():

@@ -24,6 +24,8 @@ Usage (from saadhe-teen-lakh/):  export PATH=/Library/TeX/texbin:$PATH; python3 
 import re
 import shutil
 import subprocess
+import os
+import time
 import sys
 from pathlib import Path
 
@@ -40,7 +42,9 @@ NARROW_TABLES = {"tab:cats"}   # stay one column wide; every other table becomes
 
 
 def run(cmd, cwd):
-    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, errors="replace")
+    # anonymous build: PDF timestamps in UTC, so the metadata carries no local time-zone offset
+    env = dict(os.environ, SOURCE_DATE_EPOCH=str(int(time.time())), FORCE_SOURCE_DATE="1", TZ="UTC")
+    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, errors="replace", env=env)
     return r.returncode, r.stdout + r.stderr
 
 
@@ -65,20 +69,20 @@ def widen_tables(tex):
 # ICLR_ABSTRACT no longer matches and the build stops: update ACL_ABSTRACT to match first.
 ICLR_ABSTRACT = r"""Agents in Pakistan and India must turn number words into tool arguments: \rom{paune do lakh} is 175{,}000, \rom{dopahar saadhe teen baje} is 15:30, and \rom{kal} is yesterday or tomorrow by tense.
 Tool-calling benchmarks give such values mostly as digits or as text to copy.
-We present \textsc{Saadhe Teen Lakh}, a grammar-generated benchmark of 9{,}750 tool-call requests in Urdu, Roman Urdu and Hindi (Devanagari) covering irregular numerals, fractional multipliers, lakh/crore scales, clock times and tense-dependent day words, with exact, parser-checked golds.
-Thirteen open 1.7--12B models get 79--98\% of digit controls right but only 3--62\% of values in words, and Roman Urdu is the weakest script for eleven of them.
-On a subset, the open-weight Gemma~4 31B reaches 91.5\%, Gemini 3.6 Flash 98.8\% without thinking, gpt-oss-120b 55.5\%.
-Typical errors are misread numerals, dropped or misapplied fractions, and \rom{kal} resolved as today.
-For small models a reference table or thinking helps with clock times and day words far more than with amounts, although a table that lists only the request's numerals lifts Qwen3-8B's irregular numerals from 24 to 95\% (not Gemma~4 E2B's); an in-vocabulary normaliser, an upper bound, reaches 94--100\%.
-A LoRA adapter trained on a few thousand generated items lifts Qwen3-8B from 25.5 to 94.3\% on same-grammar items (88\% where the number phrase is new), while held-out numerals reach only 23--56\%."""
+We present \textsc{Saadhe Teen Lakh}, a grammar-generated benchmark of 9{,}750 single-turn tool-call requests in Urdu, Roman Urdu and Hindi (Devanagari) that spell out irregular numerals, fractional multipliers, lakh/crore scales, clock times and tense-dependent day words, with exact, parser-checked golds.
+Thirteen open 1.7--12B models get only 3--62\% of these values right; on the number items, rewriting just the quantity in digits lifts them from 9--62 to 93--100\%; Roman Urdu is the weakest script for eleven of them, partly because of its spelling variants.
+On a subset, the open-weight Gemma~4 31B reaches 91.5\%, Gemini 3.6 Flash 98.8\% without thinking, and gpt-oss-120b 55.5\% at the provider's default settings.
+Under a prompt that asks for one call, almost every error is a well-formed call that would run with a wrong value: a misread numeral, a dropped or misapplied fraction, \rom{kal} resolved as today.
+A reference table helps two small general models more with clock times and day words than with amounts, and thinking helps Qwen3 most with day words; listing only the request's numerals lifts Qwen3-8B's irregular numerals from 4 to 95\% (not Gemma~4 E2B's), and an in-vocabulary normaliser, an upper bound, reaches 94--100\%.
+A LoRA adapter trained on a few thousand generated items lifts Qwen3-8B from 25.5 to 94.3\% on same-grammar items, but held-out numerals reach only 51--56\%, so training on the generator inflates the score."""
 ACL_ABSTRACT = r"""Agents in Pakistan and India must turn number words into tool arguments: \rom{paune do lakh} is 175{,}000, \rom{dopahar saadhe teen baje} is 15:30, and \rom{kal} is yesterday or tomorrow by tense.
-Tool-calling benchmarks mostly give such values as digits or copyable text.
-\textsc{Saadhe Teen Lakh} is a grammar-generated benchmark of 9{,}750 tool-call requests in Urdu, Roman Urdu and Hindi (Devanagari) covering irregular numerals, fractions, lakh/crore scales, clock times and tense-dependent day words, with exact, parser-checked golds.
-Thirteen open 1.7--12B models get 79--98\% of digit controls but only 3--62\% of word values right; Roman Urdu is weakest for eleven.
-On a subset, open-weight Gemma~4 31B reaches 91.5\%, Gemini 3.6 Flash 98.8\% without thinking, gpt-oss-120b 55.5\%.
-Typical errors: misread numerals, dropped or misapplied fractions, \rom{kal} read as today.
-A reference table or thinking helps small models far more on clock times and day words than on amounts, although a table that lists only the request's numerals lifts Qwen3-8B's irregular numerals from 24 to 95\% (not Gemma~4 E2B's); an in-vocabulary normaliser, an upper bound, reaches 94--100\%.
-LoRA training on a few thousand generated items lifts Qwen3-8B from 25.5 to 94.3\% on same-grammar items (88\% on new number phrases); held-out numerals reach only 23--56\%."""
+Tool-calling benchmarks give such values as digits or copyable text.
+\textsc{Saadhe Teen Lakh} is a grammar-generated benchmark of 9{,}750 single-turn tool-call requests in Urdu, Roman Urdu and Hindi spelling out irregular numerals, fractions, lakh/crore scales, clock times and tense-dependent day words, with exact, parser-checked golds.
+Thirteen open 1.7--12B models get 3--62\% of these values right; digits instead of words lift number items from 9--62 to 93--100\%; Roman Urdu is weakest for eleven, partly through spelling variants.
+On a subset, open-weight Gemma~4 31B reaches 91.5\%, Gemini 3.6 Flash 98.8\% without thinking, gpt-oss-120b 55.5\% by default.
+Asked for one call, models err with well-formed calls.
+A reference table helps two small models more on clock times and day words than amounts, thinking helps Qwen3 most on day words, and listing only the request's numerals lifts Qwen3-8B's irregular numerals from 4 to 95\% (not Gemma~4 E2B's); an in-vocabulary normaliser reaches 94--100\%.
+LoRA training on generated items lifts Qwen3-8B from 25.5 to 94.3\% on same-grammar items, but held-out numerals reach only 51--56\%."""
 
 
 def make_abjad(tex):
@@ -108,7 +112,7 @@ def make_abjad(tex):
     assert n == 1
     tex = rep(tex, "The benchmark, the generator and every raw model output are released so that other normalisers and training on real speech can be tested on the same items.",
               "We will release the benchmark, generator and raw outputs.")
-    tex = rep(tex, "\\newcommand{\\todo}[1]{\\textcolor{red}{[TODO: #1]}}\n", "")
+    tex = rep(tex, "\\newcommand{\\todo}[1]{}\n", "")
     # figure: one column
     tex = rep(tex, "\\includegraphics[width=0.8\\linewidth]{figs/scaling_v1.pdf}", "\\includegraphics[width=\\columnwidth]{figs/scaling_v1.pdf}")
     tex = widen_tables(tex)

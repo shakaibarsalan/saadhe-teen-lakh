@@ -1,0 +1,2 @@
+Salesforce/Llama-xLAM-2-8b-fc-r	fp16	1052s
+Team-ACE/ToolACE-2-Llama-3.1-8B	fp16	1139s

@@ -1,0 +1,1 @@
+Team-ACE/ToolACE-2-Llama-3.1-8B	fp16	2660s

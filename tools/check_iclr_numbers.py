@@ -553,6 +553,94 @@ check("... Qwen3-1.7B and Nemotron near 50% both ways, all within 45-60 (1)", 1,
       int(all(45 <= _da[(m, x)] <= 60 for m in ("Qwen/Qwen3-1.7B", "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct") for x in (True, False))), 0.5)
 check("... Qwen3.5-2B past (92)", 92, round(_da[("Qwen/Qwen3.5-2B", True)]), 0.5); check("... future (70)", 70, round(_da[("Qwen/Qwen3.5-2B", False)]), 0.5)
 check("... Qalb past (70)", 70, round(_da[("enstazao/Qalb-1.0-8B-Instruct", True)]), 0.5); check("... future (96)", 96, round(_da[("enstazao/Qalb-1.0-8B-Instruct", False)]), 0.5)
+# 19 Dec: trivial D1 baseline (tense ignored, always the future date) vs the open models (results/v1/analysis.json, data/v1/items.jsonl.gz)
+_d1 = [it for it in _items if it["id"].startswith("D1")]
+check("D1 items in the future tense, % (50)", 50, 100.0 * sum(it["gold"]["arguments"]["date"] > it["ref_date"] for it in _d1) / len(_d1))
+_d1m = {m: sum(v["cells"][c] for c in v["cells"] if c.startswith("D1")) / 3 for m, v in r["complete"].items()}
+_below = sorted(m for m in _d1m if _d1m[m] < 50)
+check("D1: open models below the always-future rule (12)", 12, len(_below), 0.5); check("... of 13 (13)", 13, len(_d1m), 0.5)
+check("... their min (9.1)", 9.1, round(min(_d1m[m] for m in _below), 1)); check("... their max (44.3)", 44.3, round(max(_d1m[m] for m in _below), 1))
+check("... the one above is Gemma 4 12B at 79.3", 79.3, round(_d1m["google/gemma-4-12B-it"], 1))
+# 19 Dec: Words intervals for the subset-table models (tools/analyze_r5.py, results/v1/r5.json)
+with contextlib.redirect_stdout(io.StringIO()):
+    _rp.run_path("tools/analyze_r5.py", run_name="__main__")
+R5 = json.load(open("results/v1/r5.json", encoding="utf-8"))
+_sc = R5["subset_ci"]
+for _m, _lo, _hi in (("Qwen/Qwen3-14B", 27.0, 33.7), ("gemini:gemma-4-31b-it", 89.6, 93.5), ("kaggle:gpt-oss-120b", 51.4, 59.7),
+                     ("kaggle:google/gemini-3.5-flash-lite", 89.2, 92.8), ("kaggle:google/gemini-3.6-flash (no thinking)", 97.9, 99.4),
+                     ("kaggle:google/gemini-3.6-flash", 99.8, 100)):
+    check(f"subset interval {_m} lo ({_lo})", _lo, round(_sc[_m]["ci"][0], 1)); check(f"... hi ({_hi})", _hi, round(_sc[_m]["ci"][1], 1))
+# 19 Dec: function-calling fine-tunes of Llama-3.1-8B-Instruct on the frontier subset (stl-r5-*, results/v1/r5.json)
+_T = ("xLAM-2-8b-fc-r", "ToolACE-2-8B", "watt-tool-8B")
+check("tool-tuned: base Llama-3.1-8B words on the subset (22.1)", 22.1, round(R5["Llama-3.1-8B-Instruct"]["words"], 1))
+check("tool-tuned: words min (17.5)", 17.5, round(min(R5[m]["words"] for m in _T), 1)); check("... max (21.0)", 21.0, round(max(R5[m]["words"] for m in _T), 1))
+check("tool-tuned: none beats the base (1)", 1, int(all(R5[m]["words"] < R5["Llama-3.1-8B-Instruct"]["words"] for m in _T)), 0.5)
+check("tool-tuned: paired diff, smallest drop (-1.1)", -1.1, round(max(R5[m]["diff_words"] for m in _T), 1)); check("... largest drop (-4.6)", -4.6, round(min(R5[m]["diff_words"] for m in _T), 1))
+check("tool-tuned: only ToolACE-2's interval includes zero (1)", 1, int([m for m in _T if R5[m]["diff_ci"][0] <= 0 <= R5[m]["diff_ci"][1]] == ["ToolACE-2-8B"]), 0.5)
+check("tool-tuned: digits min (77.8)", 77.8, round(min(R5[m]["digits"] for m in _T), 1)); check("... max (85.7)", 85.7, round(max(R5[m]["digits"] for m in _T), 1))
+check("... base digits (85.8)", 85.8, round(R5["Llama-3.1-8B-Instruct"]["digits"], 1))
+check("ToolACE-2 Python-style calls (226)", 226, R5["ToolACE-2-8B"]["pycall"], 0.5); check("watt-tool Python-style calls (186)", 186, R5["watt-tool-8B"]["pycall"], 0.5)
+check("watt-tool JSON keyed by tool name (507)", 507, R5["watt-tool-8B"]["keyform"], 0.5)
+check("... base uses neither (0)", 0, R5["Llama-3.1-8B-Instruct"]["pycall"] + R5["Llama-3.1-8B-Instruct"]["keyform"], 0.5)
+check("watt-tool: no tool call, % of items (8.5)", 8.5, round(100 - R5["watt-tool-8B"]["call_rate"], 1))
+check("native: xLAM-2 (17.5)", 17.5, round(R5["native"]["xLAM-2-8b-fc-r"]["words"], 1)); check("native: ToolACE-2 (15.3)", 15.3, round(R5["native"]["ToolACE-2-8B"]["words"], 1))
+check("native: Llama-3.1-8B (19.8)", 19.8, round(R5["native"]["Llama-3.1-8B-Instruct"]["words"], 1))
+check("native templates: models that do no better than our prompt (7 = 5 + 2)", 7, len(R3["native"]) + sum(R5["native"][m]["words"] < R5[m]["words"] for m in ("xLAM-2-8b-fc-r", "ToolACE-2-8B")), 0.5)
+_ov = [(a, b) for a in _sc for b in _sc if a < b and _sc[a]["ci"][0] <= _sc[b]["ci"][1] and _sc[b]["ci"][0] <= _sc[a]["ci"][1]]
+check("subset intervals: only Gemma 4 31B and Flash-Lite overlap (1)", 1, int(_ov == [("gemini:gemma-4-31b-it", "kaggle:google/gemini-3.5-flash-lite")]), 0.5)
+# 22 Dec: outcomes, Roman main spellings, template intervals, multiplicity, ranks, native given a call
+with contextlib.redirect_stdout(io.StringIO()):
+    _rp.run_path("tools/analyze_r6.py", run_name="__main__")
+R6 = json.load(open("results/v1/r6.json", encoding="utf-8"))
+_o = R6["outcomes"]; _r = lambda k: (round(min(v[k] for v in _o.values()), 1), round(max(v[k] for v in _o.values()), 1))
+check("errors that are well-formed calls, min (97.1)", 97.1, _r("wrong_share_of_errors")[0]); check("... max (100)", 100, _r("wrong_share_of_errors")[1])
+check("items without a usable call, min (0)", 0, _r("no_call")[0]); check("... max (2.3)", 2.3, _r("no_call")[1])
+check("wrong amounts off by 10x or more, min (17.5)", 17.5, _r("money_x10")[0]); check("... max (42.1)", 42.1, _r("money_x10")[1])
+check("wrong amounts sending more, min (19.0)", 19.0, _r("money_over")[0]); check("... max (42.6)", 42.6, _r("money_over")[1])
+check("wrong amounts at least twice, min (3.6)", 3.6, _r("money_over2")[0]); check("... max (30.2)", 30.2, _r("money_over2")[1])
+_rp6 = R6["roman_paired"]
+check("Roman main-spelling specifications (445)", 445, _rp6["n_specs"], 0.5)
+check("... Roman (27.6)", 27.6, round(_rp6["rom_main"], 1)); check("... Urdu (27.2)", 27.2, round(_rp6["ur"], 1)); check("... Devanagari (44.9)", 44.9, round(_rp6["hi"], 1))
+check("... Roman minus Urdu (+0.3)", 0.3, round(_rp6["diff"], 1)); check("... lo (-1.4)", -1.4, round(_rp6["lo"], 1)); check("... hi (2.1)", 2.1, round(_rp6["hi_ci"], 1))
+_rn = R6["roman_paired_numbers"]
+check("Roman main-spelling number specifications (266)", 266, _rn["n_specs"], 0.5); check("... day-word specifications (179)", 179, _rn["n_d1"], 0.5)
+check("... Roman (20.2)", 20.2, round(_rn["rom_main"], 1)); check("... Urdu (25.2)", 25.2, round(_rn["ur"], 1))
+check("... Roman minus Urdu (-4.9)", -4.9, round(_rn["diff"], 1)); check("... lo (-7.4)", -7.4, round(_rn["lo"], 1)); check("... hi (-2.6)", -2.6, round(_rn["hi_ci"], 1))
+from stl.lexicon import NUM as _NUM6, WORD as _WORD6
+_VARIANT6 = {f.lower() for _t in (_NUM6, _WORD6) for _v in _t.values() for f in _v["rom"]} - {_v["rom"][0].lower() for _t in (_NUM6, _WORD6) for _v in _t.values()}
+_rv = R6["roman_paired_variants"]
+check("Roman number specifications with a variant (1,984)", 1984, _rv["n_specs"], 0.5)
+check("... Roman (14.8)", 14.8, round(_rv["rom"], 1)); check("... Urdu (27.9)", 27.9, round(_rv["ur"], 1))
+check("... Roman minus Urdu (-13.1)", -13.1, round(_rv["diff"], 1)); check("... lo (-14.0)", -14.0, round(_rv["lo"], 1)); check("... hi (-12.3)", -12.3, round(_rv["hi_ci"], 1))
+_tg = sorted(v["all"]["new"] - v["all"]["base"] for v in R3["twins"].values())
+check("word-vs-twin gap, min (38)", 38, round(_tg[0]), 0.5); check("... max (86)", 86, round(_tg[-1]), 0.5)
+_tw0 = sorted(v["all"]["base"] for v in R3["twins"].values())
+check("abstract: twin word baseline 9-62 (9)", 9, round(_tw0[0]), 0.5); check("... (62)", 62, round(_tw0[-1]), 0.5)
+check("abstract: twins 93-100 (93)", 93, round(min(v["all"]["new"] for v in R3["twins"].values())), 0.5)
+_kp = {"kal": [0, 0], "parson": [0, 0]}
+for _it in _items:
+    if _it["script"] == "rom" and _it["id"].startswith("D1"):
+        _w = re.findall(r"[a-z]+", _it["meta"].get("quantity", "").lower())
+        _k = "kal" if "kal" in _w else "parson"
+        _kp[_k][0] += 1; _kp[_k][1] += int(not any(x in _VARIANT6 for x in _w))
+check("D1 kal specifications, all main spelling (126)", 126, _kp["kal"][1], 0.5); check("... of (126)", 126, _kp["kal"][0], 0.5)
+check("D1 parson specifications in main spelling (53)", 53, _kp["parson"][1], 0.5); check("... of (124)", 124, _kp["parson"][0], 0.5)
+_mt = R6["multiplicity_table"]
+check("table of paired comparisons: rows (56)", 56, _mt["n"], 0.5); check("... excluding zero (48)", 48, _mt["excluding_zero"], 0.5); check("... surviving Holm (45)", 45, _mt["holm_survive"], 0.5)
+check("comparisons not in the table (21)", 21, R6["multiplicity"]["n"] - _mt["n"], 0.5)
+check("Roman items with a variant, mean (14.5)", 14.5, round(json.load(open("results/v1/extra.json", encoding="utf-8"))["roman_spelling_mean"]["variant"], 1))
+_tc = R6["template_ci"]
+check("templates (14)", 14, _tc["n_templates"], 0.5); check("template intervals wider, min (2.5x)", 2.5, round(_tc["ratio_min"], 1)); check("... max (4.4x)", 4.4, round(_tc["ratio_max"], 1))
+_ed = _tc["e2b_minus_qwen3_8b"]
+check("E2B - Qwen3-8B with templates (+4.5)", 4.5, round(_ed["diff"], 1)); check("... lo (0.1)", 0.1, round(_ed["lo"], 1)); check("... hi (8.9)", 8.9, round(_ed["hi"], 1))
+_mu = R6["multiplicity"]
+check("paired comparisons (77)", 77, _mu["n"], 0.5); check("... excluding zero (63)", 63, _mu["excluding_zero"], 0.5); check("... surviving Holm (56)", 56, _mu["holm_survive"], 0.5)
+check("... Qwen3.5-9B vs Qwen3-8B and native Llama/Nemotron among those lost (1)", 1, int({"Full benchmark Words: Qwen3.5-9B vs Qwen3-8B", "Llama-3.1-8B: native tools vs JSON prompt (4 core)", "Nemotron-Mini-Hindi 4B: native tools vs JSON prompt (4 core)"} <= set(_mu["lost"])), 0.5)
+check("Kendall tau full vs subset (0.97)", 0.97, round(R6["ranks"]["tau_full_subset"], 2), 0.0051); check("... largest difference (1.2)", 1.2, round(R6["ranks"]["max_abs_full_subset"], 1))
+check("Kendall tau Words vs ten categories (0.82)", 0.82, round(R6["ranks"]["tau_words4_words10"], 2), 0.0051)
+check("native given a call minus prompt, min (-2.1)", -2.1, round(R6["native_gap_min"], 1)); check("... max (+0.4)", 0.4, round(R6["native_gap_max"], 1))
+check("Gemma 4 E2B irregular numerals with the short table (28.3)", 28.3, round(DF["Gemma 4 E2B: +short table vs +table (A1)"]["b"], 1))
+check("abstract: Qwen3-8B irregular numerals plain (4)", 4, round(DF["Qwen3-8B: +table vs plain (A1)"]["a"]), 0.5); check("... with the short table (95)", 95, round(DF["Qwen3-8B: +short table vs +table (A1)"]["b"]), 0.5)
 # round 3 GPU (3 Dec): native tool calling (stl-r3-native; results/v1/r3.json + raw outputs for the question share)
 _nt = R3["native"]
 _NM = {"Qwen/Qwen3-8B": (24.2, 25.5), "Qwen/Qwen3.5-9B": (23.1, 23.3), "google/gemma-4-E4B-it": (36.6, 42.2),
