@@ -1,6 +1,6 @@
 # Saadhe Teen Lakh
 
-A grammar-generated benchmark that asks whether an LLM tool-calling agent turns Hindustani number
+A grammar-generated benchmark that asks whether an LLM turns Hindustani number
 words, money amounts, clock times and deictic days into the right tool argument:
 *"Ali ko paune do lakh bhej do"* must become `send_money(amount=175000)`, and
 *"kal shaam paune saat baje"* must become `set_reminder(time="18:45")` with tomorrow's date.
